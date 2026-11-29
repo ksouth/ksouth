@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feed archive – @ksouth</title>
+<style>
+  :root {
+    --bg: #fff;
+    --fg: #111;
+    --muted: #6b6b6b;
+    --rule: #e3e3e3;
+    --strong: #c9c9c9;
+    --accent: #0000C8;
+    --field: #fafafa;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e0e0e;
+      --fg: #e9e9e9;
+      --muted: #9b9b9b;
+      --rule: #2b2b2b;
+      --strong: #3a3a3a;
+      --accent: #1800F8;
+      --field: #161616;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 13px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+  main { max-width: 900px; margin: 0 auto; padding: 28px 20px 56px; }
+  header { padding-bottom: 15px; border-bottom: 1px solid var(--strong); }
+  h1 { margin: 0 0 5px; font-size: 23px; font-weight: 600; line-height: 1.2; }
+  p { margin: 0; }
+  .meta { color: var(--muted); font-size: 12px; }
+  .meta a, footer a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent); }
+  .controls { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; padding: 18px 0 12px; }
+  label { display: grid; gap: 5px; color: var(--muted); font-size: 11px; }
+  input, select {
+    width: 100%; min-height: 34px; padding: 6px 8px; border: 1px solid var(--strong); border-radius: 3px;
+    background: var(--field); color: var(--fg); font: inherit; font-size: 13px;
+  }
+  input:focus, select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .status { min-height: 18px; color: var(--muted); font-size: 12px; }
+  .weeks { margin-top: 6px; border-top: 1px solid var(--strong); }
+  .week { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--rule); }
+  .week[hidden] { display: none; }
+  .week a { color: var(--fg); font-size: 15px; font-weight: 550; text-decoration: none; border-bottom: 1px solid var(--strong); }
+  .week a:hover { border-bottom-color: var(--fg); }
+  .week-count { color: var(--muted); font-size: 12px; white-space: nowrap; }
+  .matches { margin-top: 22px; }
+  .matches h2 { margin: 0 0 8px; font-size: 14px; font-weight: 600; }
+  .match { padding: 10px 0; border-top: 1px solid var(--rule); }
+  .match-top { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: baseline; }
+  .match-date, .match-actor, .match-type { color: var(--muted); font-size: 11px; }
+  .match-date a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--strong); }
+  .match-repo { color: var(--fg); font-weight: 550; text-decoration: none; border-bottom: 1px solid var(--strong); }
+  .match-description { margin-top: 3px; color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+  .empty { padding: 16px 0; color: var(--muted); }
+  .empty[hidden] { display: none; }
+  footer { margin-top: 24px; padding-top: 12px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 11px; }
+  @media (max-width: 600px) {
+    main { padding: 20px 14px 40px; }
+    .controls { grid-template-columns: 1fr; gap: 9px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Feed archive</h1>
+    <p class="meta"><a href="../index.html">Current rolling feed</a> · <a href="../../index.html">Public dashboard</a></p>
+  </header>
+
+  <section class="controls" aria-label="Choose and search the archive">
+    <label for="month">Month
+      <select id="month"><option value="2026-11" selected>November 2026</option></select>
+    </label>
+    <label for="date">Find a date
+      <input id="date" type="date" min="2026-11-20" max="2026-11-26">
+    </label>
+    <label for="search">Search this month
+      <input id="search" type="search" placeholder="Repository, person, language or description" autocomplete="off">
+    </label>
+  </section>
+
+  <p class="status" id="status" aria-live="polite"></p>
+  <section class="weeks" id="weeks" aria-label="Available archived weeks"><article class="week" data-month="2026-11" data-start="2026-11-20" data-end="2026-11-26"><a href="../2026-11-20/">2026-11-20 to 2026-11-26</a><span class="week-count">1319 items</span></article></section>
+  <section class="matches" id="matches" aria-live="polite" hidden>
+    <h2>Matching activity</h2>
+    <div id="match-results"></div>
+  </section>
+  <p class="empty" id="empty" hidden>No archived week matches that date.</p>
+
+  <footer>
+    Search loads only the selected month's archived week data. Weeks are Friday to Thursday and belong to the month in which they start.
+  </footer>
+</main>
+<script type="application/json" id="week-data">[{"start":"2026-11-20","end":"2026-11-26","month":"2026-11","count":1319}]</script>
+<script>
+(function () {
+  var weeks = JSON.parse(document.getElementById("week-data").textContent);
+  var month = document.getElementById("month");
+  var date = document.getElementById("date");
+  var search = document.getElementById("search");
+  var status = document.getElementById("status");
+  var weekNodes = Array.from(document.querySelectorAll(".week"));
+  var empty = document.getElementById("empty");
+  var matches = document.getElementById("matches");
+  var results = document.getElementById("match-results");
+  var cachedMonth = "";
+  var cachedRecords = [];
+  var searchVersion = 0;
+  var searchTimer;
+  var visibleWeeks = weeks.filter(function (week) { return week.month === month.value; });
+
+  function escapeHtml(value) {
+    return String(value == null ? "" : value).replace(/[&<>\"]/g, function (character) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[character];
+    });
+  }
+
+  function weekStart(value) {
+    var day = new Date(value + "T00:00:00Z");
+    day.setUTCDate(day.getUTCDate() - ((day.getUTCDay() + 2) % 7));
+    return day.toISOString().slice(0, 10);
+  }
+
+  function renderWeeks() {
+    var selectedDate = date.value;
+    var shown = 0;
+    weekNodes.forEach(function (node) {
+      var inMonth = node.dataset.month === month.value;
+      var includesDate = !selectedDate || (node.dataset.start <= selectedDate && node.dataset.end >= selectedDate);
+      node.hidden = !(inMonth && includesDate);
+      if (!node.hidden) shown++;
+    });
+    empty.hidden = shown !== 0;
+    return shown;
+  }
+
+  async function loadMonth(selected, version) {
+    if (cachedMonth === selected) return cachedRecords;
+    var archivedStarts = new Set(weeks.filter(function (week) { return week.month === selected; }).map(function (week) { return week.start; }));
+    if (!archivedStarts.size) {
+      cachedMonth = selected;
+      cachedRecords = [];
+      return cachedRecords;
+    }
+    status.textContent = "Loading " + month.options[month.selectedIndex].text + " activity…";
+    try {
+      var response = await fetch("../data/" + selected + ".jsonl");
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      var manifestText = await response.text();
+      var files = manifestText.split(/\r?\n/).filter(Boolean).map(function (line) { return JSON.parse(line); }).filter(function (week) { return archivedStarts.has(week.start); });
+      var recordSets = await Promise.all(files.map(async function (week) {
+        var weekResponse = await fetch(week.file);
+        if (!weekResponse.ok) throw new Error("HTTP " + weekResponse.status);
+        var weekText = await weekResponse.text();
+        return weekText.split(/\r?\n/).filter(Boolean).map(function (line) { return JSON.parse(line); });
+      }));
+      var relevant = [].concat.apply([], recordSets);
+      if (version === searchVersion) {
+        cachedMonth = selected;
+        cachedRecords = relevant;
+      }
+      return relevant;
+    } catch (error) {
+      if (version === searchVersion) status.textContent = "Could not load this month's public feed data.";
+      return null;
+    }
+  }
+
+  function renderMatches(records) {
+    var query = search.value.trim().toLocaleLowerCase();
+    var selectedWeek = date.value ? weekStart(date.value) : "";
+    if (!query) {
+      matches.hidden = true;
+      results.innerHTML = "";
+      return;
+    }
+    var found = records.filter(function (record) {
+      if (selectedWeek && weekStart(record.logged_date) !== selectedWeek) return false;
+      var searchable = [record.repo, record.actor, record.description, record.language, record.parent, record.stream, record.name, record.nameWithOwner].join(" ").toLocaleLowerCase();
+      return searchable.indexOf(query) !== -1;
+    });
+    matches.hidden = false;
+    status.textContent = found.length + (found.length === 1 ? " matching item" : " matching items") + (found.length > 100 ? "; showing the first 100" : "");
+    if (!found.length) {
+      results.innerHTML = '<p class="empty">No matching activity in this month.</p>';
+      return;
+    }
+    results.innerHTML = found.slice(0, 100).map(function (record) {
+      var repoName = record.stream === "repos" ? record.name : record.nameWithOwner;
+      var week = weekStart(record.logged_date);
+      var href = "../" + week + "/";
+      return '<article class="match"><div class="match-top"><span class="match-date"><a href="' + href + '">' + escapeHtml(record.logged_date) + '</a></span>' +
+        '<a class="match-repo" href="' + escapeHtml(record.url) + '" target="_blank" rel="noopener">' + escapeHtml(repoName || record.repo) + '</a>' +
+        '<span class="match-actor">' + escapeHtml(record.actor) + '</span><span class="match-type">' + escapeHtml(record.stream === "repos" ? (record.type || "repo") : "star") + '</span></div>' +
+        (record.description ? '<p class="match-description">' + escapeHtml(record.description) + '</p>' : "") + '</article>';
+    }).join("");
+  }
+
+  async function updateSearch() {
+    var version = ++searchVersion;
+    var selected = month.value;
+    if (!search.value.trim()) {
+      matches.hidden = true;
+      status.textContent = visibleWeeks.length + (visibleWeeks.length === 1 ? " archived week" : " archived weeks");
+      return;
+    }
+    var records = await loadMonth(selected, version);
+    if (records && version === searchVersion && selected === month.value) renderMatches(records);
+  }
+
+  function queueSearch() {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(updateSearch, 180);
+  }
+
+  month.addEventListener("change", function () {
+    clearTimeout(searchTimer);
+    date.value = "";
+    visibleWeeks = weeks.filter(function (week) { return week.month === month.value; });
+    renderWeeks();
+    updateSearch();
+  });
+  date.addEventListener("change", function () {
+    clearTimeout(searchTimer);
+    if (date.value) {
+      var start = weekStart(date.value);
+      var week = weeks.find(function (item) { return item.start === start; });
+      if (week) month.value = week.month;
+      visibleWeeks = weeks.filter(function (item) { return item.month === month.value; });
+    }
+    renderWeeks();
+    updateSearch();
+  });
+  search.addEventListener("input", queueSearch);
+  renderWeeks();
+  status.textContent = visibleWeeks.length + (visibleWeeks.length === 1 ? " archived week" : " archived weeks");
+})();
+</script>
+</body>
+</html>
