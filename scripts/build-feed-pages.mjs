@@ -8,6 +8,7 @@ const OUTPUT_DIR = path.join(ROOT, 'docs', 'repos', 'feed');
 const TEMPLATE_PATH = path.join(ROOT, 'scripts', 'feed.template.html');
 const ARCHIVE_TEMPLATE_PATH = path.join(ROOT, 'scripts', 'feed-archive.template.html');
 const TIME_ZONE = 'Australia/Melbourne';
+const FEED_LAYOUT_VERSION = 5;
 const MAX_ROWS = 1700;
 const MAX_BYTES = 650_000;
 
@@ -79,17 +80,16 @@ function renderRow(item, descriptionLimit) {
   const description = String(item.description || '').replace(/\s+/g, ' ').trim();
   const renderedDescription = descriptionLimit && description.length > descriptionLimit
     ? `${description.slice(0, descriptionLimit - 1)}…`
-    : description || '—';
-  const parent = item.parent ? `forked from ${item.parent}` : '—';
+    : description;
+  const parentOwner = String(item.parent || '').split('/')[0] || String(item.parent_url || '').match(/^https?:\/\/github\.com\/([^/]+)(?:\/|$)/i)?.[1] || '';
   const type = item.stream === 'repos' ? item.type : 'star';
   const stars = starsOf(item);
   const created = item.created_at || '';
   const typeAttribute = item.stream === 'repos' ? ` data-type="${esc(type)}"` : '';
   const cells = [
     `<td>${esc(item.actor)}</td>`,
-    `<td><div class="repo"><a href="${esc(item.url)}" target="_blank" rel="noopener">${esc(repoName)}</a></div></td>`,
-    `<td>${esc(renderedDescription)}</td>`,
-    `<td>${esc(parent)}</td>`,
+    `<td><div class="repo"><a href="${esc(item.url)}" target="_blank" rel="noopener">${esc(repoName)}</a></div>${renderedDescription ? `<div class="description">${esc(renderedDescription)}</div>` : ''}</td>`,
+    `<td>${parentOwner ? `<a href="https://github.com/${esc(parentOwner)}" target="_blank" rel="noopener">${esc(parentOwner)}</a>` : ''}</td>`,
     `<td data-sort-value="${stars}">${formatStars(stars)} ★</td>`,
     `<td>${esc(item.language || '—')}</td>`,
     `<td>${esc(created || '—')}</td>`,
@@ -110,8 +110,8 @@ function renderDays(records, descriptionLimit) {
     const label = items.length === 1 ? 'update' : 'updates';
     const peopleLabel = people === 1 ? 'person' : 'people';
     const rows = items.map((item) => renderRow(item, descriptionLimit)).join('');
-    return `<section class="day" data-date="${date}"><div class="day-head"><h2>${date}</h2><span class="day-count">${items.length} ${label} from ${people} ${peopleLabel}</span></div><div class="table-wrap"><table class="day-table"><colgroup><col class="owner-column"><col class="repo-column"><col class="description-column"><col class="forked-column"><col class="stars-column"><col class="language-column"><col class="created-column"></colgroup><thead><tr>${[
-      sortHeading('owner', 'OWNER'), sortHeading('repo', 'REPO'), sortHeading('description', 'DESCRIPTION'), sortHeading('forked', 'FORKED FROM'),
+    return `<section class="day" data-date="${date}"><div class="day-head"><h2>${date}</h2><span class="day-count">${items.length} ${label} from ${people} ${peopleLabel}</span></div><div class="table-wrap"><table class="day-table"><colgroup><col class="owner-column"><col class="repo-column"><col class="forked-column"><col class="stars-column"><col class="language-column"><col class="created-column"></colgroup><thead><tr>${[
+      sortHeading('owner', 'OWNER'), sortHeading('repo', 'REPO'), sortHeading('forked', 'FORKED FROM'),
       sortHeading('stars', 'STARS'), sortHeading('language', 'LANGUAGE'), sortHeading('created', 'CREATED'),
     ].join('')}</tr></thead><tbody>${rows}</tbody></table></div></section>`;
   }).join('');
@@ -126,6 +126,7 @@ function buildHtml({ title, range, nav, archiveLink, dashboardLink, records }) {
     const html = template
       .replaceAll('__PAGE_TITLE__', esc(title))
       .replaceAll('__PAGE_RANGE__', esc(range))
+      .replaceAll('__FEED_LAYOUT_VERSION__', String(FEED_LAYOUT_VERSION))
       .replaceAll('__PAGE_NAV__', nav)
       .replaceAll('__COUNT_ALL__', String(records.length))
       .replaceAll('__COUNT_REPOS__', String(repoCount))
@@ -190,6 +191,10 @@ function updateWeekNavigation(filename, nav, archiveLink) {
   }
 }
 
+function readWeekData(filename) {
+  return fs.readFileSync(filename, 'utf8').split('\n').filter(Boolean).map((line) => JSON.parse(line));
+}
+
 function writeWeekData(start, records) {
   const filename = path.join(OUTPUT_DIR, start, 'feed.jsonl');
   const content = records.map((record) => JSON.stringify(record)).join('\n');
@@ -229,8 +234,27 @@ if (records.length) {
     if (fs.existsSync(filename) && isTracked(filename)) {
       const existingBytes = fs.statSync(filename).size;
       console.log(`Preserved completed week ${start} to ${end}: ${existingBytes} bytes.`);
-      // Navigation may be repaired on a fixed page; its completed data rows must never be regenerated.
-      updateWeekNavigation(filename, weekNavigation(completedWeeks, index), '<a href="../archive/">feed archive</a>');
+      const existing = fs.readFileSync(filename, 'utf8');
+      if (!existing.includes(`name="feed-layout-version" content="${FEED_LAYOUT_VERSION}"`)) {
+        const frozenDataPath = path.join(OUTPUT_DIR, start, 'feed.jsonl');
+        if (!fs.existsSync(frozenDataPath)) throw new Error(`Missing frozen data for completed week ${start}.`);
+        const frozenRecords = readWeekData(frozenDataPath);
+        const page = buildHtml({
+          title: `Things people I follow make and star – ${start} to ${end}`,
+          range: `Friday to Thursday: ${start} to ${end}`,
+          nav: weekNavigation(completedWeeks, index),
+          archiveLink: '<a href="../archive/">feed archive</a>',
+          dashboardLink: '../../index.html',
+          records: frozenRecords,
+        });
+        const existingRows = [...existing.matchAll(/<tr data-stream="/g)].length;
+        if (page.rows !== existingRows) throw new Error(`Frozen week ${start} has ${frozenRecords.length} data records but ${existingRows} rendered rows.`);
+        fs.writeFileSync(filename, page.html);
+        console.log(`Updated table layout from ${frozenRecords.length} frozen records in ${path.relative(ROOT, filename)}.`);
+      } else {
+        // Navigation and layout may change; completed-week data must come from its frozen snapshot, never live retention.
+        updateWeekNavigation(filename, weekNavigation(completedWeeks, index), '<a href="../archive/">feed archive</a>');
+      }
     } else {
       if (!weekRecords.length) continue;
       writePage(filename, {

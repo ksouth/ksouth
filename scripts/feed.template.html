@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="feed-layout-version" content="__FEED_LAYOUT_VERSION__">
 <title>__PAGE_TITLE__</title>
 <style>
   :root {
@@ -54,11 +55,12 @@
   .value { margin-top: 2px; font-size: 21px; font-weight: 500; }
   .controls { display: grid; gap: 9px; padding: 16px 0 12px; }
   .row { display: flex; gap: 8px; flex-wrap: wrap; }
-  select {
+  input[type="search"], select {
     min-height: 30px; padding: 5px 7px; border: 1px solid var(--strong); border-radius: 3px;
     background: var(--field); color: var(--fg); font: inherit; font-size: 12.5px;
   }
-  select:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  input[type="search"] { flex: 1 1 260px; min-width: 0; }
+  input[type="search"]:focus, select:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
   .view-buttons, .chips { display: flex; flex-wrap: wrap; gap: 6px; }
   .view-button {
     min-height: 36px; padding: 7px 12px; border: 1px solid var(--strong); border-radius: 0; cursor: pointer;
@@ -78,23 +80,26 @@
   .day-count { color: var(--muted); font-size: 12px; }
   .table-wrap { overflow-x: auto; }
   .day-table { width: 100%; min-width: 760px; table-layout: fixed; border-collapse: collapse; }
-  .day-table col.owner-column { width: 16%; }
-  .day-table col.repo-column { width: 32%; }
-  .day-table col.description-column { width: 16%; }
-  .day-table col.forked-column { width: 12%; }
+  .day-table col.owner-column { width: 17%; }
+  .day-table col.repo-column { width: 33%; }
+  .day-table col.forked-column { width: 14%; }
   .day-table col.stars-column { width: 8%; }
-  .day-table col.language-column { width: 8%; }
-  .day-table col.created-column { width: 8%; }
+  .day-table col.language-column { width: 14%; }
+  .day-table col.created-column { width: 14%; }
   .day-table th, .day-table td { padding: 8px 8px 8px 0; border-top: 1px solid var(--rule); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
   .day-table th { color: var(--muted); font-size: 10px; font-weight: 500; text-transform: uppercase; letter-spacing: .05em; }
   .day-table td { font-size: 12.5px; }
-  .repo { font-weight: 500; overflow-wrap: anywhere; }
-  .repo a { color: var(--fg); text-decoration: none; border-bottom: 1px solid var(--strong); overflow-wrap: anywhere; }
+  .day-table td:nth-child(1) { color: var(--muted); font-size: 14px; font-weight: 500; white-space: nowrap; overflow-wrap: normal; }
+  .repo { font-weight: 600; overflow-wrap: anywhere; }
+  .repo a { color: var(--fg); font-size: 14px; font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--strong); overflow-wrap: anywhere; }
   .repo a:hover { border-bottom-color: var(--fg); }
-  .day-table td:nth-child(1) { color: var(--muted); font-weight: 400; white-space: nowrap; overflow-wrap: normal; }
-  .day-table td:nth-child(3) { color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
-  .day-table td:nth-child(n+4) { color: var(--muted); }
-  .day-table td:nth-child(7) { white-space: nowrap; }
+  .description { margin-top: 3px; color: var(--muted); font-size: 12px; font-weight: 400; overflow-wrap: anywhere; }
+  .day-table td:nth-child(n+3) { color: var(--muted); }
+  .day-table td:nth-child(3) a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--strong); }
+  .day-table td:nth-child(3) a:hover { border-bottom-color: var(--fg); }
+  .day-table th:nth-child(5), .day-table td:nth-child(5) { white-space: nowrap; overflow-wrap: normal; }
+  .day-table th:nth-child(6), .day-table td:nth-child(6) { text-align: right; white-space: nowrap; overflow-wrap: normal; }
+  .day-table th:nth-child(6) .sort-button { justify-content: flex-end; text-align: right; }
   .sort-button { all: unset; display: inline-flex; align-items: center; gap: 4px; width: 100%; cursor: pointer; }
   .sort-button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
   .sort-arrow { color: var(--accent); font-size: 9px; }
@@ -110,6 +115,7 @@
     h1, .day-head h2 { font-size: 21px; }
     .day-table th, .day-table td { padding-right: 5px; font-size: 11.5px; }
     .day-table th { font-size: 9px; }
+    .day-table td:nth-child(1), .repo a { font-size: 13px; }
   }
 </style>
 </head>
@@ -134,6 +140,7 @@ __PAGE_NAV__
       <button type="button" class="view-button" data-stream="stars" aria-pressed="false">View Stars <span class="count">__COUNT_STARS__</span></button>
     </div>
     <div class="row">
+      <input type="search" id="search" placeholder="Search repo name, owner/user, language, or description" aria-label="Search repo name, owner or user, language, or description">
       <select id="person" aria-label="Filter by person"><option value="">All people</option></select>
     </div>
     <div class="chips" id="type-chips" role="group" aria-label="Filter by repo type"></div>
@@ -150,7 +157,7 @@ __PAGE_NAV__
 <script>
 (function () {
   var stream = "all";
-  var filters = { person: "", type: "all" };
+  var filters = { search: "", person: "", type: "all" };
   var sort = { key: "", direction: 1 };
   var daysNode = document.getElementById("days");
   var empty = document.getElementById("empty");
@@ -160,10 +167,11 @@ __PAGE_NAV__
   var peopleTotal = document.getElementById("total-people");
   var dayTotal = document.getElementById("total-days");
   var people = document.getElementById("person");
+  var search = document.getElementById("search");
   var count = document.getElementById("result-count");
   var chips = document.getElementById("type-chips");
   var streamChips = document.getElementById("stream-chips");
-  var columnIndex = { owner: 0, repo: 1, description: 2, forked: 3, stars: 4, language: 5, created: 6 };
+  var columnIndex = { owner: 0, repo: 1, forked: 2, stars: 3, language: 4, created: 5 };
 
   function esc(value) {
     return String(value == null ? "" : value).replace(/[&<>\"]/g, function (ch) {
@@ -180,11 +188,17 @@ __PAGE_NAV__
 
   function actorOf(row) { return row.cells[0].textContent.trim(); }
 
+  function matchesSearch(row) {
+    if (!filters.search) return true;
+    return [row.cells[0].textContent, row.cells[1].textContent, row.cells[2].textContent, row.cells[4].textContent]
+      .join(" ").toLocaleLowerCase().includes(filters.search);
+  }
+
   function visible(row) {
     if (stream !== "all" && row.dataset.stream !== stream) return false;
     if (filters.person && actorOf(row) !== filters.person) return false;
     if (stream === "repos" && filters.type !== "all" && row.dataset.type !== filters.type) return false;
-    return true;
+    return matchesSearch(row);
   }
 
   function sortRows() {
@@ -195,8 +209,8 @@ __PAGE_NAV__
         dayRows.sort(function (a, b) {
           var leftCell = a.cells[columnIndex[sort.key]];
           var rightCell = b.cells[columnIndex[sort.key]];
-          var left = sort.key === "stars" ? leftCell.dataset.sortValue : leftCell.textContent.trim();
-          var right = sort.key === "stars" ? rightCell.dataset.sortValue : rightCell.textContent.trim();
+          var left = sort.key === "stars" ? leftCell.dataset.sortValue : sort.key === "repo" ? leftCell.querySelector(".repo a").textContent.trim() : leftCell.textContent.trim();
+          var right = sort.key === "stars" ? rightCell.dataset.sortValue : sort.key === "repo" ? rightCell.querySelector(".repo a").textContent.trim() : rightCell.textContent.trim();
           if (!left) return right ? 1 : 0;
           if (!right) return -1;
           var comparison = sort.key === "stars" ? Number(left) - Number(right) : left.localeCompare(right, undefined, { sensitivity: "base" });
@@ -221,7 +235,7 @@ __PAGE_NAV__
     var visibleRows = streamRows.filter(visible);
     rows.forEach(function (row) { row.hidden = !visible(row); });
     daySections.forEach(function (section) {
-      var dayRows = Array.from(section.querySelectorAll("tr")).filter(function (row) { return !row.hidden; });
+      var dayRows = Array.from(section.querySelectorAll("tbody tr")).filter(function (row) { return !row.hidden; });
       section.hidden = dayRows.length === 0;
       var owners = new Set(dayRows.map(actorOf));
       var label = stream === "repos" ? "new repo" : stream === "stars" ? "new star" : "update";
@@ -236,7 +250,7 @@ __PAGE_NAV__
     count.textContent = visibleRows.length + " of " + streamRows.length + (stream === "repos" ? " repos" : stream === "stars" ? " stars" : " updates");
     empty.hidden = visibleRows.length !== 0;
 
-    var repoRows = rows.filter(function (row) { return row.dataset.stream === "repos" && (!filters.person || actorOf(row) === filters.person); });
+    var repoRows = rows.filter(function (row) { return row.dataset.stream === "repos" && (!filters.person || actorOf(row) === filters.person) && matchesSearch(row); });
     var typeCounts = {
       all: repoRows.length,
       source: repoRows.filter(function (row) { return row.dataset.type === "source"; }).length,
@@ -261,6 +275,7 @@ __PAGE_NAV__
   }
 
   people.addEventListener("change", function (event) { filters.person = event.target.value; render(); });
+  search.addEventListener("input", function (event) { filters.search = event.target.value.trim().toLocaleLowerCase(); render(); });
   daysNode.addEventListener("click", function (event) {
     var button = event.target.closest("button[data-sort]");
     if (!button || !daysNode.contains(button)) return;
