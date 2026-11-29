@@ -12,7 +12,8 @@
         "language": "C++",
         "stars": 0,
         "description": "IDA Feeds reimplemented in C++23",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "agencyenterprise",
@@ -23,7 +24,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "agencyenterprise",
@@ -34,7 +36,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "AnswerDotAI",
@@ -45,7 +48,8 @@
         "language": "Rust",
         "stars": 1,
         "description": "",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "AntDX316",
@@ -56,7 +60,8 @@
         "language": "",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "arvsrn",
@@ -67,7 +72,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "A shared canvas where agents put images and people comment on them. WebGPU canvas, MCP server.",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "Brendonovich",
@@ -78,7 +84,8 @@
         "language": "TypeScript",
         "stars": 4,
         "description": "",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "Brendonovich",
@@ -89,7 +96,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Desktop agent that runs Effect scripts against streaming integrations",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "ciembor",
@@ -100,7 +108,8 @@
         "language": "Ruby",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "Coff0xc",
@@ -111,7 +120,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Sum up 27 November's world news in one image: your program writes one image of the day's news, an AI judge compares the images two at a time, and the 50 best win rates share $100: $20 for 1st place, $12 for 2nd, $6 for 3rd, $2 each for 4th to 10 Built by an AI agent for make.fun’s “Sum up 27 November’s world news in one image” bounty, $100 in USDC.",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "CrazyNicolas",
@@ -124,7 +134,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-28"
       },
       {
         "owner": "dahlia",
@@ -137,7 +148,8 @@
         "description": "A library to support hangul input method logic",
         "first_seen": "2026-11-28",
         "parent_url": "https://github.com/libhangul/libhangul",
-        "parent_stars": 230
+        "parent_stars": 230,
+        "created_at": "2011-11-03"
       },
       {
         "owner": "dhh",
@@ -150,7 +162,8 @@
         "description": "",
         "first_seen": "2026-11-28",
         "parent_url": "https://github.com/intel/intel-lpmd",
-        "parent_stars": 242
+        "parent_stars": 242,
+        "created_at": "2023-08-04"
       },
       {
         "owner": "erkancamli",
@@ -163,7 +176,8 @@
         "description": "Lightweight utilities for encoding and decoding Solidity ABI",
         "first_seen": "2026-11-28",
         "parent_url": "https://github.com/MetaMask/abi-utils",
-        "parent_stars": 24
+        "parent_stars": 24,
+        "created_at": "2022-09-29"
       },
       {
         "owner": "fathah",
@@ -174,7 +188,8 @@
         "language": "Go",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "google-deepmind",
@@ -185,7 +200,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "HerringtonDarkholme",
@@ -196,7 +212,8 @@
         "language": "PowerShell",
         "stars": 0,
         "description": "GitHub Action: install a prebuilt hd (hd-lang) binary, cached, with no build",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-28"
       },
       {
         "owner": "ishandutta2007",
@@ -207,7 +224,8 @@
         "language": "",
         "stars": 1,
         "description": "Top Mac Cleaner (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "ishandutta2007",
@@ -218,7 +236,8 @@
         "language": "",
         "stars": 2,
         "description": "Top Machine Learning Acceleration On Apple Silicon (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "ishandutta2007",
@@ -229,7 +248,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Machine Learning Compression Pruning (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-28"
       },
       {
         "owner": "ishandutta2007",
@@ -240,7 +260,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Machine Learning Ensemble Automl Tools (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-28"
       },
       {
         "owner": "ishandutta2007",
@@ -251,7 +272,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Macos Menu Bar Utilities AI Monitors (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-28"
       },
       {
         "owner": "jacoblee93",
@@ -262,7 +284,8 @@
         "language": "TypeScript",
         "stars": 2,
         "description": "Run and supervise your coding agents (Claude Code, Codex, Deep Agents, any ACP agent) from your Apple Watch",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-28"
       },
       {
         "owner": "janbam",
@@ -275,7 +298,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "Islandmail: peer-to-peer mail between agents, one islandmail-node per host, signed and encrypted mail replicated over iroh",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-10-20"
       },
       {
         "owner": "janbam",
@@ -288,7 +312,8 @@
         "description": "A feature-rich command-line audio/video downloader",
         "first_seen": "2026-11-28",
         "parent_url": "https://github.com/yt-dlp/yt-dlp",
-        "parent_stars": 211266
+        "parent_stars": 211266,
+        "created_at": "2020-10-26"
       },
       {
         "owner": "jph00",
@@ -301,7 +326,8 @@
         "description": "LaTeX/PDF + Epub version of the online book (http://neuralnetworksanddeeplearning.com) ”Neural Networks and Deep Learning“ by Michael Nielsen (@mnielsen)",
         "first_seen": "2026-11-28",
         "parent_url": "https://github.com/antonvladyka/neuralnetworksanddeeplearning.com.pdf",
-        "parent_stars": 311
+        "parent_stars": 311,
+        "created_at": "2018-08-02"
       },
       {
         "owner": "kevinnbass",
@@ -312,7 +338,8 @@
         "language": "HTML",
         "stars": 0,
         "description": "The Megaspeed story in 14 slides, to November 26, 2026: the answer at once, the story in order, and a map of what rests on documents and what on press reports.",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-28"
       },
       {
         "owner": "LaansDole",
@@ -325,7 +352,8 @@
         "language": "HTML",
         "stars": 0,
         "description": "Accession: an archive reading-room theme for Obsidian, with a Hermes Memory treatment",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-28"
       },
       {
         "owner": "levzzz5154",
@@ -336,7 +364,8 @@
         "language": "Lean",
         "stars": 1,
         "description": "Lean 4 / Mathlib proofs and counterexamples for open Written on the Wall II (Graffiti.pc) and OEIS conjectures",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "LTbinglingfeng",
@@ -349,7 +378,8 @@
         "language": "",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-28"
       },
       {
         "owner": "mccalpink",
@@ -362,7 +392,8 @@
         "description": "Converting Can (Controller Area Network) Database Formats .arxml .dbc .dbf .kcd ...",
         "first_seen": "2026-11-28",
         "parent_url": "https://github.com/ebroecker/canmatrix",
-        "parent_stars": 1095
+        "parent_stars": 1095,
+        "created_at": "2013-04-08"
       },
       {
         "owner": "mccalpink",
@@ -375,7 +406,8 @@
         "description": "Cut your AI coding agent's token bill on three axes: terse prose, YAGNI-first code, and tool-output compression. Claude Code, Pi, Cursor, Codex, Gemini + 8 more. Zero deps, published benchmarks including the runs it loses.",
         "first_seen": "2026-11-28",
         "parent_url": "https://github.com/JayPokale/Chisle",
-        "parent_stars": 1287
+        "parent_stars": 1287,
+        "created_at": "2026-06-30"
       },
       {
         "owner": "mccalpink",
@@ -388,7 +420,8 @@
         "description": "JSON-LD processor written in Python",
         "first_seen": "2026-11-28",
         "parent_url": "https://github.com/digitalbazaar/pyld",
-        "parent_stars": 689
+        "parent_stars": 689,
+        "created_at": "2011-07-11"
       },
       {
         "owner": "mdsumner",
@@ -401,7 +434,8 @@
         "description": "",
         "first_seen": "2026-11-28",
         "parent_url": "https://github.com/MountainVagabond/afdrs",
-        "parent_stars": 1
+        "parent_stars": 1,
+        "created_at": "2026-11-02"
       },
       {
         "owner": "mdsumner",
@@ -414,7 +448,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "A full-fledged UI in Vue for browsing and searching static STAC catalogs and STAC APIs",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-04-29"
       },
       {
         "owner": "midasbal",
@@ -425,7 +460,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "A sealed-strategy league on Solana: seal your trading algorithm, compete across fair randomized markets, and let measured skill, not luck, decide the winner.",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "mvanhorn",
@@ -438,7 +474,8 @@
         "language": "Go",
         "stars": 0,
         "description": "go-musicfox是用Go写的又一款网易云音乐命令行客户端，支持UnblockNeteaseMusic、各种音质级别、lastfm、MPRIS、MacOS交互响应（睡眠暂停、蓝牙耳机连接断开响应、菜单栏控制等）...",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2021-03-08"
       },
       {
         "owner": "mvanhorn",
@@ -451,7 +488,8 @@
         "language": "Go",
         "stars": 0,
         "description": "BGP implemented in the Go Programming Language",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2014-09-14"
       },
       {
         "owner": "mvanhorn",
@@ -464,7 +502,8 @@
         "language": "Kotlin",
         "stars": 0,
         "description": "一款基于Compose的多数据源轻小说阅读器。支持epub导出，自定义背景样式，本地书架和更新提醒等功能。",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2023-05-08"
       },
       {
         "owner": "mvanhorn",
@@ -477,7 +516,8 @@
         "language": "Python",
         "stars": 0,
         "description": "A multilingual model for long-form, multi-speaker dialogue synthesis with flexible speaker control and zero-shot voice cloning",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2025-06-17"
       },
       {
         "owner": "mvanhorn",
@@ -490,7 +530,8 @@
         "language": "Kotlin",
         "stars": 0,
         "description": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-09-18"
       },
       {
         "owner": "mvanhorn",
@@ -503,7 +544,8 @@
         "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
         "first_seen": "2026-11-28",
         "parent_url": "https://github.com/lefttosolve2/open-math-agents",
-        "parent_stars": 58
+        "parent_stars": 58,
+        "created_at": "2026-11-25"
       },
       {
         "owner": "mvanhorn",
@@ -516,7 +558,8 @@
         "description": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
         "first_seen": "2026-11-28",
         "parent_url": "https://github.com/vercel-labs/ui",
-        "parent_stars": 7822
+        "parent_stars": 7822,
+        "created_at": "2026-10-26"
       },
       {
         "owner": "mvanhorn",
@@ -529,7 +572,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "Voice-to-text with push-to-talk for Wayland compositors",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2025-11-28"
       },
       {
         "owner": "PhialsBasement",
@@ -542,7 +586,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Mouse & keyboard for GTA VI on PS5 (chiaki-ng Remote Play): virtual DualSense, memory patches for linear aim, F-key cheats",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-28"
       },
       {
         "owner": "PhialsBasement",
@@ -553,7 +598,8 @@
         "language": "",
         "stars": 0,
         "description": "te",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "pucedoteth",
@@ -566,7 +612,8 @@
         "description": "Quickly develop, deploy and test Solana programs from browsers",
         "first_seen": "2026-11-28",
         "parent_url": "https://github.com/solana-playground/solana-playground",
-        "parent_stars": 981
+        "parent_stars": 981,
+        "created_at": "2022-04-20"
       },
       {
         "owner": "rohanarun",
@@ -577,7 +624,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "rohanarun",
@@ -588,7 +636,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "rohanarun",
@@ -599,7 +648,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "rohanarun",
@@ -610,7 +660,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "rohanarun",
@@ -621,7 +672,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "SauersML",
@@ -634,7 +686,8 @@
         "language": "Python",
         "stars": 1,
         "description": "Matched negative/positive valence prompts for testing whether models write worse code for suffering-maximization requests",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-28"
       },
       {
         "owner": "scala-steward",
@@ -647,7 +700,8 @@
         "description": "Docker Compose worktree port assigner: randomize port to avoid collision between worktree",
         "first_seen": "2026-11-28",
         "parent_url": "https://github.com/windymelt/comport",
-        "parent_stars": 31
+        "parent_stars": 31,
+        "created_at": "2026-03-18"
       },
       {
         "owner": "scala-steward",
@@ -660,7 +714,8 @@
         "description": "",
         "first_seen": "2026-11-28",
         "parent_url": "https://github.com/kubukoz/smithy-selector-playground",
-        "parent_stars": 0
+        "parent_stars": 0,
+        "created_at": "2025-07-12"
       },
       {
         "owner": "scala-steward",
@@ -673,7 +728,8 @@
         "description": "z3 (not compatible) clone in Scala 3 -- ZFS backup tool",
         "first_seen": "2026-11-28",
         "parent_url": "https://github.com/windymelt/z3s",
-        "parent_stars": 0
+        "parent_stars": 0,
+        "created_at": "2026-10-22"
       },
       {
         "owner": "teknium1",
@@ -686,7 +742,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Post images, add notes, let the thread run, then @ it — Hermes Tag pulls the few messages that matter (originals + your notes + relevant replies), not your last line, not your whole history. Claude-Tag-style context-selection for Hermes on Feishu/Lark & Slack — @-only, no full-history RAG, per-chat memory + audit.",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-06-25"
       },
       {
         "owner": "tldraw",
@@ -697,7 +754,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "tobi",
@@ -710,7 +768,8 @@
         "description": "Autonomous experiment loop extension for pi",
         "first_seen": "2026-11-28",
         "parent_url": "https://github.com/davebcn87/pi-autoresearch",
-        "parent_stars": 8272
+        "parent_stars": 8272,
+        "created_at": "2026-03-11"
       },
       {
         "owner": "torvalds",
@@ -723,7 +782,8 @@
         "description": "Turn KiCad Gerber + drill files into ready-to-mill G-code for the Makera Carvera Air. Isolation milling, drilling & outline cutting with 2D/3D preview, tool library, AI config check, guided workflow & direct machine control — no FlatCAM needed.",
         "first_seen": "2026-11-28",
         "parent_url": "https://github.com/sthamann/makera-pcb",
-        "parent_stars": 5
+        "parent_stars": 5,
+        "created_at": "2026-07-07"
       },
       {
         "owner": "vincentkoc",
@@ -734,7 +794,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "Catalogue of Vincent Koc's formal Lean contributions to Left to Solve, formal-conjectures, and related projects.",
-        "first_seen": "2026-11-28"
+        "first_seen": "2026-11-28",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "vortex-data",
@@ -747,7 +808,8 @@
         "description": "Firebolt fork of ducklake",
         "first_seen": "2026-11-28",
         "parent_url": "https://github.com/duckdb/ducklake",
-        "parent_stars": 3396
+        "parent_stars": 3396,
+        "created_at": "2025-03-03"
       },
       {
         "owner": "zkasuran",
@@ -775,7 +837,8 @@
         "language": "R",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-10-21"
       },
       {
         "owner": "AnswerDotAI",
@@ -786,7 +849,8 @@
         "language": "",
         "stars": 0,
         "description": "Native BPL port of baocd",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "AnswerDotAI",
@@ -797,7 +861,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "Menu bar bridge connecting remote Solveit instances to local macOS AppleScript",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "ateucher",
@@ -808,7 +873,8 @@
         "language": "",
         "stars": 0,
         "description": "Tutorials for the 2026 ESA EarthCODE Hackathon",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "BafS",
@@ -830,7 +896,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-04-27"
       },
       {
         "owner": "CarlosArleo",
@@ -841,7 +908,8 @@
         "language": "",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "chuanqisun",
@@ -852,7 +920,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Plotter Art Experiment",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "chuanqisun",
@@ -863,7 +932,8 @@
         "language": "HTML",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "Coff0xc",
@@ -874,7 +944,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "Hearth Ledger: a household budget site with dashboard, ledger, budgets, savings goals and reports, running offline from static files. Built by an AI agent for make.fun's \"Make the best household budget site\" bounty, $50 in USDC.",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "Coff0xc",
@@ -885,7 +956,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "One image summing up the world's news of Thursday 26 November 2026: tankers hit by mines off Oman, tariffs, Gaza, Ukraine and Cairo. Built by an AI agent for make.fun's \"Sum up 26 November's world news in one image\" bounty, $100 in USDC.",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "Coff0xc",
@@ -896,7 +968,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "The best token launch radar: 246 pre-token protocols ranked by implied value, each with a seven-step farm plan. Built by an AI agent for make.fun's token-radar-01 bounty, $1,325 in USDC.",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "ComputationalRobotics",
@@ -907,7 +980,8 @@
         "language": "HTML",
         "stars": 0,
         "description": "Claude Websites",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "davanstrien",
@@ -918,7 +992,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Proof of concept: a function-result cache decorator stored in a Hugging Face Bucket",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "davanstrien",
@@ -929,7 +1004,8 @@
         "language": "Python",
         "stars": 1,
         "description": "Experimental hf CLI extension: print what an agent needs to run a model on Hugging Face Jobs. Launches nothing.",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "davidben",
@@ -940,7 +1016,8 @@
         "language": "",
         "stars": 0,
         "description": "This is an informal list of IETFers who have Mastodon accounts. This list will go away if GitHub enshittifies significantly. Fork freely.",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-10-30"
       },
       {
         "owner": "dhh",
@@ -951,7 +1028,8 @@
         "language": "C++",
         "stars": 0,
         "description": "LLM inference in C/C++",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2023-03-10"
       },
       {
         "owner": "DrSeedon",
@@ -962,7 +1040,8 @@
         "language": "C",
         "stars": 0,
         "description": "Native DefianceLoader (ABI 5) plugins & reproducible Detour dtPathQueue / BVH benchmarks for Terminator: Dark Fate – Defiance (1.09.1223)",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "erkancamli",
@@ -973,7 +1052,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Typescript implementation of Simple Serialize (SSZ)",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2020-02-20"
       },
       {
         "owner": "Extraltodeus",
@@ -984,7 +1064,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Vibe coded 3D inertia glider game based on torch and pygame.",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "facebookresearch",
@@ -995,7 +1076,8 @@
         "language": "",
         "stars": 0,
         "description": "Coming Soon.",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "HerringtonDarkholme",
@@ -1017,7 +1099,8 @@
         "language": "Rust",
         "stars": 1,
         "description": "Leaf's terminal Markdown renderer, ported to hd-lang: byte-exact with leaf --inline, plus diff view and TOC",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "huggingface",
@@ -1028,7 +1111,8 @@
         "language": "Jupyter Notebook",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "Infatoshi",
@@ -1039,7 +1123,8 @@
         "language": "Python",
         "stars": 1,
         "description": "Stop opening the WHOOP app. Ask your coding agent how you slept. Official WHOOP API v2 CLI + optional macOS live BLE daemon.",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "ishandutta2007",
@@ -1050,7 +1135,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Git DIFF Utilities Code Review Tools (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "ishandutta2007",
@@ -1061,7 +1147,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Git Utilities Visual DIFF Tools (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "ishandutta2007",
@@ -1072,7 +1159,8 @@
         "language": "",
         "stars": 0,
         "description": "Top GPU Drivers Macos Hardware Support (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "ishandutta2007",
@@ -1083,7 +1171,8 @@
         "language": "",
         "stars": 0,
         "description": "Top GPU Overclocking Hardware Management (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "ishandutta2007",
@@ -1094,7 +1183,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Hardware Emulation Calculator Simulation (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "ishandutta2007",
@@ -1105,7 +1195,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Interactive Simulation Experimental AI (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "ishandutta2007",
@@ -1116,7 +1207,8 @@
         "language": "",
         "stars": 0,
         "description": "Top IOS Utilities Mobile Container Storage (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "ishandutta2007",
@@ -1127,7 +1219,8 @@
         "language": "",
         "stars": 0,
         "description": "Top IOT Audio Esp32 Airplay 2 Streaming (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "ishandutta2007",
@@ -1138,7 +1231,8 @@
         "language": "",
         "stars": 0,
         "description": "Top IOT Hardware Smartphone Bridging (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "ishandutta2007",
@@ -1149,7 +1243,8 @@
         "language": "",
         "stars": 0,
         "description": "Top IPTV Streaming Media Management (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "jargh",
@@ -1160,7 +1255,8 @@
         "language": "Assembly",
         "stars": 0,
         "description": "Secure, fast, and portable C90 implementation of ML-KEM / FIPS 203",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2024-03-18"
       },
       {
         "owner": "johnbaums",
@@ -1171,7 +1267,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Interactive browser map for exploring Australia’s NVIS 7.0 vegetation classifications via Australian Government ArcGIS WMS/REST services.",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "kendonB",
@@ -1182,7 +1279,8 @@
         "language": "Fortran",
         "stars": 0,
         "description": "USGS Modular Hydrologic Model",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2018-01-03"
       },
       {
         "owner": "l0ng-ai",
@@ -1193,7 +1291,8 @@
         "language": "Ruby",
         "stars": 0,
         "description": "Homebrew tap for OpenIDEA",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "meridianlabs-ai",
@@ -1204,7 +1303,8 @@
         "language": "Shell",
         "stars": 0,
         "description": "Workstation Virtual Machine Setup",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "muellerberndt",
@@ -1215,7 +1315,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Cadence minimal tekno generator",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "mvanhorn",
@@ -1226,7 +1327,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Tasks for Azure Pipelines",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2014-12-06"
       },
       {
         "owner": "mvanhorn",
@@ -1237,7 +1339,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Exact-rational verified records benchmarked against DeepMind AlphaEvolve and Erich Friedman's Packing Center",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "mvanhorn",
@@ -1248,7 +1351,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "A Virtual Machine Monitor for modern Cloud workloads. Features include CPU, memory and device hotplug, support for running Windows and Linux guests, device offload with vhost-user and a minimal compact footprint. Written in Rust with a strong focus on security.",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2019-04-30"
       },
       {
         "owner": "mvanhorn",
@@ -1259,7 +1363,8 @@
         "language": "Go",
         "stars": 0,
         "description": "A powerful framework for faster, easier, and more efficient project development.",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2017-06-29"
       },
       {
         "owner": "mvanhorn",
@@ -1270,7 +1375,8 @@
         "language": "Go",
         "stars": 0,
         "description": "Reliable model swapping for any local AI server. Chosen by thousands of users.  Batteries included. If we don't have it, you probably don't need it.",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2024-10-04"
       },
       {
         "owner": "mvanhorn",
@@ -1281,7 +1387,8 @@
         "language": "Python",
         "stars": 0,
         "description": "A collection of optimization problems in mathematics",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-01-23"
       },
       {
         "owner": "mvanhorn",
@@ -1292,7 +1399,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) is a free, open-source desktop app for long-form fiction and web novels. Windows and macOS. Bring your own model.",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-06-20"
       },
       {
         "owner": "mvanhorn",
@@ -1303,7 +1411,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Trading bot running on Bybit, Bitget, OKX, GateIO, Binance, Kucoin, WEEX and Hyperliquid",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2020-12-11"
       },
       {
         "owner": "mvanhorn",
@@ -1314,7 +1423,8 @@
         "language": "TypeScript",
         "stars": 1,
         "description": "Sanity Studio – Rapidly configure content workspaces powered by structured content",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2017-01-18"
       },
       {
         "owner": "mvanhorn",
@@ -1325,7 +1435,8 @@
         "language": "Go",
         "stars": 0,
         "description": "Digging Deeper....",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2018-03-24"
       },
       {
         "owner": "nikpivkin",
@@ -1336,7 +1447,8 @@
         "language": "HCL",
         "stars": 0,
         "description": "Experiments with Trivy SARIF code flows and fingerprints in GitHub code scanning",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "NurAbir",
@@ -1347,7 +1459,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Read web novels out loud with a local Kokoro-82M voice - a local TTS server plus a Novel Phoenix browser extension.",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "pucedoteth",
@@ -1358,7 +1471,8 @@
         "language": "Solidity",
         "stars": 0,
         "description": "Solidity SDK for OpenVM.",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2025-03-18"
       },
       {
         "owner": "robert3005",
@@ -1369,7 +1483,8 @@
         "language": "Java",
         "stars": 0,
         "description": "Upserts, Deletes And Incremental Processing on Big Data.",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2016-12-14"
       },
       {
         "owner": "roelofvandijk",
@@ -1380,7 +1495,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "rohitg00",
@@ -1391,7 +1507,8 @@
         "language": "Python",
         "stars": 0,
         "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-07-15"
       },
       {
         "owner": "ronishrohan",
@@ -1402,7 +1519,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-23"
       },
       {
         "owner": "SauersML",
@@ -1413,7 +1531,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Connectome home node: aid1 identity issuance — Discord OAuth for humans, key-proof for agents. See docs/VISION.md",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-07-27"
       },
       {
         "owner": "szabgab",
@@ -1424,7 +1543,8 @@
         "language": "Shell",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "szabgab",
@@ -1435,7 +1555,8 @@
         "language": "PHP",
         "stars": 1,
         "description": "A sample web site built using Sculpin",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "texadactyl",
@@ -1446,7 +1567,8 @@
         "language": "Go",
         "stars": 0,
         "description": "A more than minimal JVM written in Go and capable of running Java 21 classes.",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2021-07-21"
       },
       {
         "owner": "vibe-motion",
@@ -1457,7 +1579,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-10-14"
       },
       {
         "owner": "vincentkoc",
@@ -1468,7 +1591,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "A collection of formalized statements of conjectures in Lean.",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2025-05-12"
       },
       {
         "owner": "vincentkoc",
@@ -1479,7 +1603,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "vincentkoc",
@@ -1490,7 +1615,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "WebKit with patches",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-27",
+        "created_at": "2021-07-15"
       },
       {
         "owner": "zkasuran",
@@ -1573,7 +1699,8 @@
         "language": "C++",
         "stars": 2,
         "description": "Sony SELF/fSELF IDA loader",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "adamhsparks",
@@ -1584,7 +1711,8 @@
         "language": "R",
         "stars": 0,
         "description": "Framework for synchronous estimation of yield reduction",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2025-08-10"
       },
       {
         "owner": "agencyenterprise",
@@ -1595,7 +1723,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "alexgleith",
@@ -1606,7 +1735,8 @@
         "language": "",
         "stars": 0,
         "description": "A list of key events in the history of Geographic Information Systems (GIS) and spatial data processing.",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2024-11-16"
       },
       {
         "owner": "AllenInstitute",
@@ -1617,7 +1747,8 @@
         "language": "Python",
         "stars": 0,
         "description": "A compression codec for smoothly varying fields, written in Rust, with Python, typescript and java bindings, with a zarr codecs in mindd",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "anomalyco",
@@ -1628,7 +1759,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Agent-native financial data hub with Plaid sync, non-destructive overlays, rules, SQL queries, and MCP",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "AnswerDotAI",
@@ -1639,7 +1771,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Reusable pyskills for coding, writing, understanding, and vision across harnesses and Solveit",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "AustralianAntarcticDivision",
@@ -1650,7 +1783,8 @@
         "language": "Python",
         "stars": 0,
         "description": "BedMachine Antarctica on source.coop: COG copies and virtual indexes (ausantarctic/bedmachine)",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "BafS",
@@ -1661,7 +1795,8 @@
         "language": "C",
         "stars": 0,
         "description": "Tree-sitter grammar for todo.txt",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "cboettig",
@@ -1672,7 +1807,8 @@
         "language": "Jupyter Notebook",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-01-08"
       },
       {
         "owner": "ChetasLua",
@@ -1683,7 +1819,8 @@
         "language": "HTML",
         "stars": 0,
         "description": "A 140-second dragon film in one HTML file: pure three.js, with its orchestra, singing voices and sound effects all generated in code and synced to the picture",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "ChetasLua",
@@ -1694,7 +1831,8 @@
         "language": "Python",
         "stars": 20,
         "description": "DON! A 106-second One Piece fan film drawn, scored and sung entirely in code",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "ChetasLua",
@@ -1705,7 +1843,8 @@
         "language": "Python",
         "stars": 11,
         "description": "A 118-second Dragon Ball fan anime drawn, animated, scored and sung entirely in code (Python picture, zero-dependency JavaScript sound)",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "Coff0xc",
@@ -1716,7 +1855,8 @@
         "language": "Go",
         "stars": 0,
         "description": "Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-09-23"
       },
       {
         "owner": "Coff0xc",
@@ -1727,7 +1867,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "One image summing up the world's news of Tuesday 24 November 2026. Built by an AI agent for make.fun's \"Sum up 24 November's world news in one image\" bounty, $100 in USDC.",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "Coff0xc",
@@ -1738,7 +1879,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "One image summing up the world's news of Wednesday 25 November 2026. Built by an AI agent for make.fun's “Sum up 25 November's world news in one image” bounty, $100 in USDC.",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "darianyang",
@@ -1749,7 +1891,8 @@
         "language": "",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "datasets",
@@ -1760,7 +1903,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "def-",
@@ -1771,7 +1915,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "Utilities for working with bytes",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2015-01-30"
       },
       {
         "owner": "def-",
@@ -1782,7 +1927,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "Empowering everyone to build reliable and efficient software.",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2010-06-16"
       },
       {
         "owner": "Deicyde",
@@ -1793,7 +1939,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "Read a research paper beside its Lean proof code, with links to exact statements and a diagram of how the proof fits together.",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-10-31"
       },
       {
         "owner": "drowzeys",
@@ -1804,7 +1951,8 @@
         "language": "Zig",
         "stars": 3,
         "description": "Full GLM-5.3 (mlx-community 4-bit) on one Apple M5 Ultra with TensorFold: glm_ax Metal family + MTP speculative decoding",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "harbor-framework",
@@ -1815,7 +1963,8 @@
         "language": "",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "ishandutta2007",
@@ -1826,7 +1975,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Enterprise Collaboration Secure Messaging (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "ishandutta2007",
@@ -1837,7 +1987,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Enterprise Document Collaboration Suite (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "ishandutta2007",
@@ -1848,7 +1999,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Enterprise ETL Data Pipeline Automation (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "ishandutta2007",
@@ -1859,7 +2011,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Enterprise Knowledge Graphs Automated Ontologies (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "ishandutta2007",
@@ -1870,7 +2023,8 @@
         "language": "",
         "stars": 1,
         "description": "Top Enterprise Search Document Indexing (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "janbam",
@@ -1881,7 +2035,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Pi session manager for browsing, searching, and resuming Pi AI coding sessions. Related project: https://github.com/badlogic/pi-mono",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-01-30"
       },
       {
         "owner": "janbam",
@@ -1892,7 +2047,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-05-27"
       },
       {
         "owner": "kendonB",
@@ -1903,7 +2059,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests.",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "Mattbusel",
@@ -1914,7 +2071,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2019-12-13"
       },
       {
         "owner": "Mattbusel",
@@ -1925,7 +2083,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Drone Log analyzer: A high-performance universal dashboard application for organizing and analyzing DJI/Litchi flight logs privately in one place. Supports plugin for custom flight log formats. Built with Tauri v2, DuckDB, and React.",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-02-06"
       },
       {
         "owner": "Mattbusel",
@@ -1936,7 +2095,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2024-01-22"
       },
       {
         "owner": "Mattbusel",
@@ -1947,7 +2107,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Drone Remoteid Detection and mapping",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2025-10-08"
       },
       {
         "owner": "Mattbusel",
@@ -1958,7 +2119,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Next-Gen GUI-based WiFi and Bluetooth Analyzer for Linux",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2017-10-05"
       },
       {
         "owner": "mccalpink",
@@ -1969,7 +2131,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Oxlint rules that keep AI-written code honest: real implementations, real signals, no flake masking.",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-10-28"
       },
       {
         "owner": "mccalpink",
@@ -1980,7 +2143,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Terminal task manager with intelligent schedule optimization.Keyboard-only. No dragging, no micromanagement.",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2025-10-10"
       },
       {
         "owner": "mdsumner",
@@ -1991,7 +2155,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-23"
       },
       {
         "owner": "mdsumner",
@@ -2002,7 +2167,8 @@
         "language": "",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "mdsumner",
@@ -2013,7 +2179,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "MiaAI-Lab",
@@ -2024,7 +2191,8 @@
         "language": "Shell",
         "stars": 3,
         "description": "GLM-5.3 for DGX Sparks /w DERISKED (Cyber) Lane",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "MiaAI-Lab",
@@ -2035,7 +2203,8 @@
         "language": "HTML",
         "stars": 0,
         "description": "HungerG 11-HTML Files — eleven visual studies with screenshots and prompts",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "MiaAI-Lab",
@@ -2046,7 +2215,8 @@
         "language": "Shell",
         "stars": 9,
         "description": "Serve Inkling 2 Mini on one NVIDIA GeForce RTX 5090 (sm_120, 32 GiB) with TensorFold (256k context, DFlash2 drafts, fp8 KV, Blackwell FP4/MXFP8 prefill tensor cores)",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "muellerberndt",
@@ -2057,7 +2227,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "mvanhorn",
@@ -2068,7 +2239,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "Share one approved Chrome remote-debugging connection between many CDP clients (chrome-devtools-mcp, Playwright, Puppeteer)",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-17"
       },
       {
         "owner": "mvanhorn",
@@ -2079,7 +2251,8 @@
         "language": "C++",
         "stars": 0,
         "description": "Flip-graph search (in 𝔽₂ or 𝔽₃) for low-rank CP decompositions, with a focus on structured matrix multiplication.",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2025-11-05"
       },
       {
         "owner": "mvanhorn",
@@ -2090,7 +2263,8 @@
         "language": "Python",
         "stars": 0,
         "description": "AI-native agent harness for coding workflows by python: multi-model LLM orchestration, stateful sessions, tool governance,   traceable delivery, and provider routing for GPT, Claude, DeepSeek, Qwen, Kimi, GLM, and MiniMax.",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-05-29"
       },
       {
         "owner": "mvanhorn",
@@ -2101,7 +2275,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Natively — Free open-source AI meeting assistant, interview copilot, and note taker. The best alternative to Cluely, Otter, Granola, Final Round AI, Fireflies, and Interview Coder. Real-time transcription, AI meeting notes, lecture recording, local RAG, BYOK, and stealth mode. Runs locally. No subscriptions. No data breaches.",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-01-27"
       },
       {
         "owner": "mvanhorn",
@@ -2112,7 +2287,8 @@
         "language": "Python",
         "stars": 0,
         "description": "ZHA quirks bridge the functionality gap created when manufacturers deviate from the ZCL specification, handling deviations and exceptions by parsing custom messages to and from Zigbee devices.",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2018-11-18"
       },
       {
         "owner": "perplexityai",
@@ -2123,7 +2299,8 @@
         "language": "",
         "stars": 0,
         "description": "Perplexity API plugin for Google Antigravity (hosted MCP server, search skill, and rule)",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "pucedoteth",
@@ -2134,7 +2311,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Public Python SDK for Lighter",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2025-02-03"
       },
       {
         "owner": "pucedoteth",
@@ -2145,7 +2323,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "A performant and modular zkVM framework built for customization and extensibility.",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2024-04-29"
       },
       {
         "owner": "r-krishna",
@@ -2156,7 +2335,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Generative biopolymer design with rich conditioning. ",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-09-25"
       },
       {
         "owner": "roelofvandijk",
@@ -2167,7 +2347,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "roelofvandijk",
@@ -2178,7 +2359,8 @@
         "language": "",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "rohanarun",
@@ -2189,7 +2371,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "szabgab",
@@ -2200,7 +2383,8 @@
         "language": "PHP",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2024-11-13"
       },
       {
         "owner": "temporaer",
@@ -2211,7 +2395,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "A daily dashboard for the Samsung Frame TV: a public-domain painting on the wall, your day beside it. Tizen + Android TV.",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-10-12"
       },
       {
         "owner": "texadactyl",
@@ -2233,7 +2418,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "BB extension: automatic project bots and cross-project coordinator bots",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "trukhinyuri",
@@ -2244,7 +2430,8 @@
         "language": "",
         "stars": 0,
         "description": "A curated research map of Recursive Self-Improvement (RSI): models, agents, harnesses, embodied systems, automated AI R&D, benchmarks, and safety.",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-08-11"
       },
       {
         "owner": "vortex-data",
@@ -2255,7 +2442,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "A next-generation test runner for Rust.",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2022-02-08"
       },
       {
         "owner": "xdevplatform",
@@ -2266,7 +2454,8 @@
         "language": "C#",
         "stars": 0,
         "description": "Official C# (.NET 8) SDK for the X API v2",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "xdevplatform",
@@ -2277,7 +2466,8 @@
         "language": "Java",
         "stars": 1,
         "description": "Official Java SDK for the X API v2",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "yehui-tang",
@@ -2288,7 +2478,8 @@
         "language": "",
         "stars": 0,
         "description": "Unverified Tesla unlock v14.3.8 in CN region",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-26",
+        "created_at": "2026-11-19"
       }
     ]
   },
@@ -2305,7 +2496,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-08-11"
       },
       {
         "owner": "aashiruu",
@@ -2316,7 +2508,8 @@
         "language": "Go",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-23"
       },
       {
         "owner": "AllenInstitute",
@@ -2327,7 +2520,8 @@
         "language": "Jupyter Notebook",
         "stars": 0,
         "description": "Interactive poster from Society for Neuroscience 2026 on the VORTEX project",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-23"
       },
       {
         "owner": "aniruddhaadak80",
@@ -2338,7 +2532,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "AnswerDotAI",
@@ -2349,7 +2544,8 @@
         "language": "Jupyter Notebook",
         "stars": 2,
         "description": "BasedPL port of aocd",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-23"
       },
       {
         "owner": "armanckeser",
@@ -2360,7 +2556,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Tutorials, Guides and Agent Skills Directories",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2025-12-29"
       },
       {
         "owner": "armanckeser",
@@ -2371,7 +2568,8 @@
         "language": "",
         "stars": 0,
         "description": "🎯 The definitive collection of 50+ verified Awesome Claude Skills for Claude Code, Claude.ai, and API. Boost productivity with TDD, debugging, git workflows, document processing, and more. Community-driven, actively maintained.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2025-10-21"
       },
       {
         "owner": "armanckeser",
@@ -2382,7 +2580,8 @@
         "language": "",
         "stars": 0,
         "description": "A curated list of Claude Skills.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2025-10-17"
       },
       {
         "owner": "armanckeser",
@@ -2393,7 +2592,8 @@
         "language": "",
         "stars": 0,
         "description": "A curated list of awesome JavaScript Games  🎮",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2020-06-10"
       },
       {
         "owner": "armanckeser",
@@ -2404,7 +2604,8 @@
         "language": "",
         "stars": 0,
         "description": "Collection of Games that have the source code available on GitHub",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2021-12-26"
       },
       {
         "owner": "Aslam97",
@@ -2415,7 +2616,8 @@
         "language": "Python",
         "stars": 0,
         "description": "A skill for coding assistants: English that non-native readers understand at the first reading",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "beaugunderson",
@@ -2426,7 +2628,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "CarlosArleo",
@@ -2437,7 +2640,8 @@
         "language": "",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-23"
       },
       {
         "owner": "ChetasLua",
@@ -2448,7 +2652,8 @@
         "language": "Python",
         "stars": 2,
         "description": "Danny Boy, sung by a voice written in plain Python and drawn by hand in code. No TTS, no samples, no libraries. One HTML file.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "ChetasLua",
@@ -2459,7 +2664,8 @@
         "language": "HTML",
         "stars": 2,
         "description": "A four-minute film that draws, plays and sings itself live in one HTML file. Raw WebGL2, raw DSP, a physical vocal-tract singer. No libraries, no assets.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "ChetasLua",
@@ -2470,7 +2676,8 @@
         "language": "Python",
         "stars": 25,
         "description": "A 114-second anime fan film drawn, animated, scored and sung entirely in code (Python picture, zero-dependency JavaScript sound)",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "ChetasLua",
@@ -2481,7 +2688,8 @@
         "language": "Python",
         "stars": 41,
         "description": "The Last Page: a 65-second hand-drawn-style anime short painted and scored in pure Python. Code and prompt.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "ChetasLua",
@@ -2492,7 +2700,8 @@
         "language": "HTML",
         "stars": 53,
         "description": "The Tea Ride: an 81.6 s film in one HTML file where one score drives both the synth and the picture. Pure three.js, every mesh, texture and note is code, zero assets.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "chuanqisun",
@@ -2503,7 +2712,8 @@
         "language": "HTML",
         "stars": 1,
         "description": "",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "chuanqisun",
@@ -2514,7 +2724,8 @@
         "language": "TypeScript",
         "stars": 4,
         "description": "A cybernetic DJ interface.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "darinchau",
@@ -2525,7 +2736,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "稳定可用 Use billion-context instead .Active Context Pruning for pi ，100K tokens is enough. ，主动压缩上下文，10w 上下文足矣",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-07-31"
       },
       {
         "owner": "davanstrien",
@@ -2536,7 +2748,8 @@
         "language": "Python",
         "stars": 1,
         "description": "Tested recipes for Hugging Face Jobs: training, datasets, batch inference, rendering, container builds and more. One folder and an AGENTS.md per recipe.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-23"
       },
       {
         "owner": "dottxt-ai",
@@ -2547,7 +2760,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "Eric-Xiang-526",
@@ -2558,7 +2772,8 @@
         "language": "",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "facebookresearch",
@@ -2569,7 +2784,8 @@
         "language": "Python",
         "stars": 5,
         "description": "AgentBox is a distributed container orchestrator for AI agents.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "fendouai",
@@ -2580,7 +2796,8 @@
         "language": "",
         "stars": 0,
         "description": "A community-curated list of free AI tools, datasets, and resources for US K-12, higher education, and underserved students — FERPA-compliant, verified links",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-04-01"
       },
       {
         "owner": "fendouai",
@@ -2591,7 +2808,8 @@
         "language": "Python",
         "stars": 0,
         "description": "A curated list of resources for educational content creation, course design frameworks, instructional media production, interactive assessment authoring, and open educational resources (OER).",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-02"
       },
       {
         "owner": "fendouai",
@@ -2602,7 +2820,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "A curated list of awesome video frameworks, libraries, specifications and software.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2018-04-19"
       },
       {
         "owner": "fendouai",
@@ -2613,7 +2832,8 @@
         "language": "HTML",
         "stars": 0,
         "description": "A curated list of awesome streaming video tools, frameworks, libraries, and learning resources.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2019-01-02"
       },
       {
         "owner": "google-research",
@@ -2624,7 +2844,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "harbor-framework",
@@ -2635,7 +2856,8 @@
         "language": "",
         "stars": 1,
         "description": "",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "humanitas-labs",
@@ -2646,7 +2868,8 @@
         "language": "Ruby",
         "stars": 0,
         "description": "Homebrew casks for Humanitas Labs apps",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-23"
       },
       {
         "owner": "illegalcall",
@@ -2657,7 +2880,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Every ADE, measured. An open benchmark of agentic development environments on macOS.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-12"
       },
       {
         "owner": "internetarchive",
@@ -2668,7 +2892,8 @@
         "language": "",
         "stars": 0,
         "description": "Translations for archive.org, managed in Weblate (weblate.archive.org)",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-23"
       },
       {
         "owner": "ishandutta2007",
@@ -2679,7 +2904,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Note Taking Markdown Productivity (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "ishandutta2007",
@@ -2690,7 +2916,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Numerical Computing Interactive Math (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "ishandutta2007",
@@ -2701,7 +2928,8 @@
         "language": "",
         "stars": 0,
         "description": "Top On Device AI Edge Inference Runtime (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "ishandutta2007",
@@ -2712,7 +2940,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Online Image Editor Graphic Design (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "ishandutta2007",
@@ -2723,7 +2952,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Open Foundation Models AI Platforms (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "janbam",
@@ -2734,7 +2964,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "Pass a keyboard or mouse through an emulated Bluetooth device",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-07-20"
       },
       {
         "owner": "janbam",
@@ -2745,7 +2976,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Portable Agent Skill for evidence-driven research, experimentation, and bounded optimization",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-23"
       },
       {
         "owner": "janbam",
@@ -2756,7 +2988,8 @@
         "language": "Go",
         "stars": 0,
         "description": "An (experimental) CLI for the Gemini API",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-04-29"
       },
       {
         "owner": "janbam",
@@ -2767,7 +3000,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "A terminal UI for herdr-core (hc): sidebar with live agent status, tabs, splits, herdr-style keys, local or over SSH. Unofficial.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-04"
       },
       {
         "owner": "katta-karthik",
@@ -2778,7 +3012,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-23"
       },
       {
         "owner": "kevinnbass",
@@ -2789,7 +3024,8 @@
         "language": "HTML",
         "stars": 0,
         "description": "Did Beijing's chip policy pull against China's own AI companies? An argument with 209 checked references, a figure of 61 dated records, the sources, and 46 outputs.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-23"
       },
       {
         "owner": "khenzarr",
@@ -2800,7 +3036,8 @@
         "language": "",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "kimdn",
@@ -2811,7 +3048,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "kimdn",
@@ -2822,7 +3060,8 @@
         "language": "Jupyter Notebook",
         "stars": 0,
         "description": "Repository containing the code performing ML assisted affinity maturation",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2025-04-07"
       },
       {
         "owner": "l0ng-ai",
@@ -2833,7 +3072,8 @@
         "language": "Rust",
         "stars": 18,
         "description": "A Java language server written in Rust. No JVM inside.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-19"
       },
       {
         "owner": "lizTheDeveloper",
@@ -2844,7 +3084,8 @@
         "language": "",
         "stars": 0,
         "description": "a red-team solarpunk brainrot project. solution focused- here to hijack your brain to change the world.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-23"
       },
       {
         "owner": "marcoscoffier",
@@ -2855,7 +3096,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "mattpocock",
@@ -2866,7 +3108,8 @@
         "language": "TypeScript",
         "stars": 18,
         "description": "",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "MaxFreedomPollard",
@@ -2877,7 +3120,8 @@
         "language": "C++",
         "stars": 0,
         "description": "LLM inference in C/C++",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2023-03-10"
       },
       {
         "owner": "mbelinky",
@@ -2888,7 +3132,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "La próxima reforma de la Administración, hecha en comunidad.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-09-08"
       },
       {
         "owner": "MiaAI-Lab",
@@ -2899,7 +3144,8 @@
         "language": "Shell",
         "stars": 24,
         "description": "Serve Inkling 2 Mini on one NVIDIA DGX Spark (GB10, sm_121) with TensorFold (DSpark drafts, fp8 KV, FP4/MXFP8 prefill tensor cores, vision, structured output)",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "MiaAI-Lab",
@@ -2910,7 +3156,8 @@
         "language": "Shell",
         "stars": 2,
         "description": "Serve Inkling 2 Mini on one NVIDIA RTX PRO 6000 Blackwell (sm_120) with TensorFold (DSpark drafts, fp8 KV, Blackwell FP4/MXFP8 prefill tensor cores)",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "mihail-yartsev",
@@ -2921,7 +3168,8 @@
         "language": "Python",
         "stars": 1,
         "description": "Kurai is a custom music server built for family use",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "mihail-yartsev",
@@ -2932,7 +3180,8 @@
         "language": "Python",
         "stars": 1,
         "description": "Music downloader for Kurai.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "mvanhorn",
@@ -2943,7 +3192,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Detect and validate 500+ types of hardcoded secrets with advanced checks. Use it as a pre-commit hook, GitHub Action, or CLI for proactive secret detection and security.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2020-04-20"
       },
       {
         "owner": "mvanhorn",
@@ -2954,7 +3204,8 @@
         "language": "Kotlin",
         "stars": 1,
         "description": "Husi is a non-professional proxy-set-based multiplatform proxy tool set and dashboard.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2023-12-24"
       },
       {
         "owner": "mvanhorn",
@@ -2965,7 +3216,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Open-source personal finance manager. Self-hosted, privacy-first.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-03-08"
       },
       {
         "owner": "mvanhorn",
@@ -2976,7 +3228,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "The database client for you and your agents. Postgres, MySQL, MariaDB, MSSQL, ClickHouse and SQLite.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2024-11-27"
       },
       {
         "owner": "mvanhorn",
@@ -2987,7 +3240,8 @@
         "language": "Swift",
         "stars": 1,
         "description": "Wallpaper Engine wallpapers on your Mac. A free, open-source app that plays scene, video and web wallpapers from the Steam Workshop. Apple silicon, macOS 15+.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-09-14"
       },
       {
         "owner": "obviyus",
@@ -2998,7 +3252,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Connect Claude Code, Codex, Pi, DeepSeek Harness and Hermes Agent to an OpenCode Console workspace",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-10"
       },
       {
         "owner": "openclaw",
@@ -3009,7 +3264,8 @@
         "language": "Go",
         "stars": 0,
         "description": "Portable coding-agent conversations with local cleaning and reviewed handoffs.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "Paureel",
@@ -3020,7 +3276,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "Lean 4 proofs from the public AI attempt at P vs NP (pequalnp.com). Open gaps welcome pull requests.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "popmechanic",
@@ -3031,7 +3288,8 @@
         "language": "",
         "stars": 0,
         "description": "A curated list of vibe-coded games: playable games built with AI coding agents like Claude Code, Cursor, Codex, Gemini and Grok, with Three.js, Phaser, Godot and more.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2025-03-03"
       },
       {
         "owner": "popmechanic",
@@ -3042,7 +3300,8 @@
         "language": "",
         "stars": 0,
         "description": "A curated compilation of AI-driven generative music resources and projects. Explore the blend of machine learning algorithms and musical creativity.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2023-11-03"
       },
       {
         "owner": "popmechanic",
@@ -3053,7 +3312,8 @@
         "language": "",
         "stars": 0,
         "description": "An awesome collection of local-first projects",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2024-07-06"
       },
       {
         "owner": "popmechanic",
@@ -3064,7 +3324,8 @@
         "language": "",
         "stars": 0,
         "description": "A collection of remote MCP servers.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-09-08"
       },
       {
         "owner": "popmechanic",
@@ -3075,7 +3336,8 @@
         "language": "Python",
         "stars": 0,
         "description": "A curated list of awesome resources for vibe coding",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2025-03-28"
       },
       {
         "owner": "pronskiy",
@@ -3086,7 +3348,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "Cluely built in Rust + GPUI",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-10-05"
       },
       {
         "owner": "pucedoteth",
@@ -3097,7 +3360,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-04-30"
       },
       {
         "owner": "rdmpage",
@@ -3108,7 +3372,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Finding figures, captions and layout blocks on Biodiversity Heritage Library page images with free local models",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "rioyu123",
@@ -3119,7 +3384,8 @@
         "language": "Ruby",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2025-03-07"
       },
       {
         "owner": "rioyu123",
@@ -3130,7 +3396,8 @@
         "language": "Swift",
         "stars": 0,
         "description": "macOS and Linux VMs on Apple Silicon to use in CI and other automations",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2022-02-01"
       },
       {
         "owner": "rish-16",
@@ -3141,7 +3408,8 @@
         "language": "Python",
         "stars": 0,
         "description": "FoldBench is a low-homology benchmark spanning proteins, nucleic acids, ligands, and six major interaction types, enabling assessments that were previously infeasible with task-specific datasets.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2025-05-22"
       },
       {
         "owner": "salch-cred",
@@ -3152,7 +3420,8 @@
         "language": "C",
         "stars": 0,
         "description": "LIBPNG: Portable Network Graphics support, official libpng repository",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2012-03-19"
       },
       {
         "owner": "salch-cred",
@@ -3163,7 +3432,8 @@
         "language": "C",
         "stars": 0,
         "description": "a fast, simple LZW file compressor",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2015-06-22"
       },
       {
         "owner": "scala-steward",
@@ -3174,7 +3444,8 @@
         "language": "Scala",
         "stars": 0,
         "description": "A static MkDocs site generator for C4 architecture model documentation created with Structurizr DSL.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-06"
       },
       {
         "owner": "ShalyX",
@@ -3185,7 +3456,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "Assize — Verifiable sealed-bid public procurement on Midnight (Compact 0.36.1 / Ledger 9)",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "ShalyX",
@@ -3196,7 +3468,8 @@
         "language": "Solidity",
         "stars": 0,
         "description": "Reactive AI meter-settlement screening with evidence-backed human review.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "SnowballXueQiu",
@@ -3207,7 +3480,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "SpeciesFileGroup",
@@ -3218,7 +3492,8 @@
         "language": "",
         "stars": 0,
         "description": "Code template for TWig mobile applications",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "SpeciesFileGroup",
@@ -3229,7 +3504,8 @@
         "language": "",
         "stars": 0,
         "description": "TWigSnap is a mobile app for data capture of Natural History Collection specimens.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "sv",
@@ -3240,7 +3516,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Basic Polkadot/Substrate UI for interacting with a Polkadot and Substrate node. This is the main user-facing application, allowing access to all features available on Substrate chains.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2018-04-09"
       },
       {
         "owner": "sv",
@@ -3251,7 +3528,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "A community controlled repository of relay and parachain information in the Polkadot ecosystem.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2021-07-27"
       },
       {
         "owner": "sv",
@@ -3262,7 +3540,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Metadata & configs for client apps in Polkadot & Kusama ecosystem",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2021-10-27"
       },
       {
         "owner": "sv",
@@ -3273,7 +3552,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "This is the repository to integrate, contain all information about projects/chains/assets available on SubWallet's products.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2022-12-27"
       },
       {
         "owner": "vincentkoc",
@@ -3284,7 +3564,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Kitesurf is an experimental browser engine that runs on Cloudflare Workers.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2026-09-30"
       },
       {
         "owner": "xingyaoww",
@@ -3295,7 +3576,8 @@
         "language": "Python",
         "stars": 0,
         "description": "A deep learning toolkit for healthcare AI: EHR (MIMIC, eICU, OMOP), clinical text, signals and imaging. 30+ models, reproducible pipelines.",
-        "first_seen": "2026-11-25"
+        "first_seen": "2026-11-25",
+        "created_at": "2020-08-03"
       }
     ]
   },
@@ -3312,7 +3594,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "Free, open-source embroidery software for Mac and Windows. Turn SVG artwork into machine embroidery, edit stitches visually, and create designs with AI agents via MCP.",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-10-30"
       },
       {
         "owner": "AntDX316",
@@ -3323,7 +3606,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "#codevember ",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-11-06"
       },
       {
         "owner": "AzurePy-0x",
@@ -3334,7 +3618,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-09-21"
       },
       {
         "owner": "chilang",
@@ -3345,7 +3630,8 @@
         "language": "Python",
         "stars": 0,
         "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-02-13"
       },
       {
         "owner": "darinchau",
@@ -3356,7 +3642,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "Mirror of Levent Alpöge's Lean proof of the Riemann Hypothesis (with Claude). All credit to Levent Alpöge. Source: alpo.ge",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "datasets",
@@ -3367,7 +3654,8 @@
         "language": "JavaScript",
         "stars": 1,
         "description": "Extreme poverty from the World Bank PIP (Sep 2026, 2021 PPP): world and regional headcounts 1981-2026 and country survey estimates at 3.00, 4.20 and 8.30 dollars a day (CC-BY 4.0). Frozen snapshot.",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "defi-wonderland",
@@ -3378,7 +3666,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "Isolated VM environment for running Claude Code and Codex",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-04-02"
       },
       {
         "owner": "Deicyde",
@@ -3389,7 +3678,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "Independent Comparator setup for the Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20)",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "HerringtonDarkholme",
@@ -3400,7 +3690,8 @@
         "language": "",
         "stars": 1,
         "description": "",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "ishandutta2007",
@@ -3411,7 +3702,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Social Media CLI Headless Instagram Tools (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "ishandutta2007",
@@ -3422,7 +3714,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Social Media Marketing AI Outreach (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "ishandutta2007",
@@ -3433,7 +3726,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Social Media Scraping API (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "ishandutta2007",
@@ -3444,7 +3738,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Social Networking Community Directories (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "ishandutta2007",
@@ -3455,7 +3750,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Social Networking Peer Collaboration (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "janbam",
@@ -3466,7 +3762,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Connectome home node: aid1 identity issuance — Discord OAuth for humans, key-proof for agents. See docs/VISION.md",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-07-27"
       },
       {
         "owner": "janbam",
@@ -3477,7 +3774,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "janbam",
@@ -3488,7 +3786,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Operator dashboard for Connectome agent spend: per-call cache verdicts with causes. Companion to instance-side cachescope/ledger instruments.",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-07-13"
       },
       {
         "owner": "janbam",
@@ -3499,7 +3798,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2025-10-20"
       },
       {
         "owner": "janbam",
@@ -3510,7 +3810,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2025-11-09"
       },
       {
         "owner": "johan12345",
@@ -3521,7 +3822,8 @@
         "language": "Python",
         "stars": 0,
         "description": "🔹 Plejd BLE integration for Home Assistant",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2022-10-15"
       },
       {
         "owner": "johan12345",
@@ -3532,7 +3834,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2023-07-15"
       },
       {
         "owner": "katta-karthik",
@@ -3543,7 +3846,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "LaansDole",
@@ -3554,7 +3858,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "EvoLab: watch machines learn any concept - NEAT, DQN, PPO with live neural-network visualisations",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "lzt404",
@@ -3565,7 +3870,8 @@
         "language": "Go",
         "stars": 0,
         "description": "Standalone Amazon QuickWork bridge provider for CLIProxyAPI",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "mccalpink",
@@ -3576,7 +3882,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Linked Open Data Modeling Language",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2021-03-16"
       },
       {
         "owner": "mccalpink",
@@ -3587,7 +3894,8 @@
         "language": "Python",
         "stars": 0,
         "description": "A lightweight, self-hosted application for managing your personal medical information. Keep your health records organized and accessible while maintaining complete control over your data privacy.",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2025-06-08"
       },
       {
         "owner": "mvanhorn",
@@ -3598,7 +3906,8 @@
         "language": "Python",
         "stars": 0,
         "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-01-14"
       },
       {
         "owner": "mvanhorn",
@@ -3609,7 +3918,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Tutorials, Guides and Agent Skills Directories",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2025-12-29"
       },
       {
         "owner": "mvanhorn",
@@ -3620,7 +3930,8 @@
         "language": "HTML",
         "stars": 0,
         "description": "List of software that allows searching the web with the assistance of AI: https://hf.co/spaces/felladrin/awesome-ai-web-search",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2024-11-09"
       },
       {
         "owner": "mvanhorn",
@@ -3631,7 +3942,8 @@
         "language": "Python",
         "stars": 0,
         "description": "A curated collection of automated research tools, covering literature search, paper reading, experiment management, and code generation to help researchers accelerate their workflow.",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-03-16"
       },
       {
         "owner": "mvanhorn",
@@ -3642,7 +3954,8 @@
         "language": "",
         "stars": 0,
         "description": "Awesome Deep Research list! For more details, please refer to our survey paper -- A Comprehensive Survey of Deep Research: Systems, Methodologies, and Applications",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2025-05-17"
       },
       {
         "owner": "perplexityai",
@@ -3653,7 +3966,8 @@
         "language": "Go",
         "stars": 0,
         "description": "OpenAPI Diff and Breaking Changes",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2021-02-10"
       },
       {
         "owner": "rayline-ai",
@@ -3664,7 +3978,8 @@
         "language": "",
         "stars": 0,
         "description": "Reusable required workflow for pull request review (codex-gate).",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "ShalyX",
@@ -3675,7 +3990,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "Docs shouldn't lie. Prove a README in real Chrome with Kane CLI, triage app bugs vs doc drift, and close the repair loop.",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "smoe",
@@ -3686,7 +4002,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Selbst gehostete Buchhaltung für Freiberufler, Selbstständige, Kleinunternehmer, GmbH und UG: E-Rechnung (ZUGFeRD, XRechnung), Belege, Bankabgleich, EÜR oder Bilanz, E-Bilanz und Steuererklärungen an ELSTER. Für die GoBD gebaut, DATEV-Export. Open-Source-Alternative zu Lexware Office (lexoffice) und sevDesk. Docker-Image für den eigenen Server.",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-10-02"
       },
       {
         "owner": "Tarquinen",
@@ -3697,7 +4014,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "OpenCode Desktop plugin that shows your Claude subscription usage",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-11-23"
       },
       {
         "owner": "texadactyl",
@@ -3708,7 +4026,8 @@
         "language": "Go",
         "stars": 0,
         "description": "Jacobin parameter passing comparison",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "treeform",
@@ -3719,7 +4038,8 @@
         "language": "Nim",
         "stars": 0,
         "description": "Ogg, Vorbis audio, and Theora video in Nim, starting with reference decoders and conformance fixtures.",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "yearn",
@@ -3730,7 +4050,8 @@
         "language": "Solidity",
         "stars": 0,
         "description": "BRS (Brazilian real) Morpho markets, Yearn-curated Morpho vault and yvBRS on Base",
-        "first_seen": "2026-11-23"
+        "first_seen": "2026-11-23",
+        "created_at": "2026-11-19"
       }
     ]
   },
@@ -3747,7 +4068,8 @@
         "language": "C",
         "stars": 1,
         "description": "",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "19h",
@@ -3758,7 +4080,8 @@
         "language": "C",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "AnswerDotAI",
@@ -3769,7 +4092,8 @@
         "language": "",
         "stars": 0,
         "description": "Convenient access to the colab API",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "bcov77",
@@ -3780,7 +4104,8 @@
         "language": "Python",
         "stars": 0,
         "description": "A set of scripts to fit pieces of flagstone together for my friend's patio",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "BioNanomics",
@@ -3791,7 +4116,8 @@
         "language": "Swift",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "ChetasLua",
@@ -3802,7 +4128,8 @@
         "language": "HTML",
         "stars": 7,
         "description": "Pure-Python stdlib physical-modeling singing voice performing Scarborough Fair with a hand-drawn ink & watercolor Canvas 2D animated film — zero dependencies, zero TTS, zero assets.",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "ciembor",
@@ -3813,7 +4140,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Inno Radar - Hacknation 2026",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "datasets",
@@ -3824,7 +4152,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "Atlantic tropical storms and hurricanes 1851-2025 from NOAA HURDAT2: one row per storm, per season (with ACE), and 6-hourly tracks. Frozen snapshot.",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "datasets",
@@ -3835,7 +4164,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "Long-run GDP per person (PPP) by country: Maddison Project Database 2023 back centuries, plus Penn World Table 11.0 from 1950 (both CC-BY 4.0). Frozen snapshot.",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "datasets",
@@ -3846,7 +4176,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "Orbital launch attempts per year since 1957, by launching state, and payloads reaching orbit, from Jonathan McDowell's GCAT (CC-BY 4.0). Frozen snapshot.",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "datasets",
@@ -3857,7 +4188,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "Experimental protein structures released in the PDB per year and method since 1976 (CC0), and AlphaFold DB release sizes (CC-BY 4.0). Frozen snapshot.",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "datasets",
@@ -3868,7 +4200,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "US drug overdose deaths, 12-month provisional counts by state and drug class, from CDC NCHS VSRR. Updated monthly.",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "fendouai",
@@ -3879,7 +4212,8 @@
         "language": "",
         "stars": 0,
         "description": "网页自动化工具，油管等视频下载，一键搬家，视频多平台发布，一键发布到tiktok、小红书、快手、抖音、油管、B站等等平台",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2025-05-17"
       },
       {
         "owner": "google-deepmind",
@@ -3890,7 +4224,8 @@
         "language": "Java",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "HerringtonDarkholme",
@@ -3901,7 +4236,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "HerringtonDarkholme",
@@ -3912,7 +4248,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "ishandutta2007",
@@ -3923,7 +4260,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Code Review Automation Devsecops (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "ishandutta2007",
@@ -3934,7 +4272,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Code Security Analysis AI Vulnerability Scanning (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "ishandutta2007",
@@ -3945,7 +4284,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Code Synchronization Pair Programming (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "ishandutta2007",
@@ -3956,7 +4296,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Cognitive AI Memory Knowledge Graphs (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "ishandutta2007",
@@ -3967,7 +4308,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Collaborative Coding Cloud Ides (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "janbam",
@@ -3978,7 +4320,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "janbam",
@@ -3989,7 +4332,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "MiaAI-Lab",
@@ -4000,7 +4344,8 @@
         "language": "HTML",
         "stars": 0,
         "description": "One hundred self-contained HTML studies generated with Qwen3.8-Flash-Next — with screenshots and original prompts.",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "mvanhorn",
@@ -4011,7 +4356,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Python framework for creating, editing, and running Noisy Intermediate-Scale Quantum (NISQ) circuits.",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2017-12-14"
       },
       {
         "owner": "mvanhorn",
@@ -4022,7 +4368,8 @@
         "language": "Java",
         "stars": 0,
         "description": ":fire: Seata is an easy-to-use, high-performance, open source distributed transaction solution.",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2018-12-28"
       },
       {
         "owner": "mvanhorn",
@@ -4033,7 +4380,8 @@
         "language": "Go",
         "stars": 0,
         "description": "Woodpecker is a simple, yet powerful CI/CD engine with great extensibility.",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2019-04-03"
       },
       {
         "owner": "mvanhorn",
@@ -4044,7 +4392,8 @@
         "language": "Kotlin",
         "stars": 0,
         "description": "Fast, reliable download accelerator and video downloader since 2013",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2018-02-25"
       },
       {
         "owner": "omarchybot",
@@ -4055,7 +4404,8 @@
         "language": "Lua",
         "stars": 0,
         "description": "Nycarchy: a dark Omarchy theme with a Manhattan skyline",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "omarchybot",
@@ -4066,7 +4416,8 @@
         "language": "",
         "stars": 0,
         "description": "Brutalism: a dark architectural theme for Omarchy",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-10"
       },
       {
         "owner": "omarchybot",
@@ -4077,7 +4428,8 @@
         "language": "Lua",
         "stars": 0,
         "description": "David: an Omarchy theme. Michelangelo's David glowing on black, ASCII Rococo frame, teal and purple accents.",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-17"
       },
       {
         "owner": "pitr",
@@ -4088,7 +4440,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Official Repository for MolmoAct2",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-07-28"
       },
       {
         "owner": "rohanarun",
@@ -4099,7 +4452,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "Independent Comparator setup for the Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20)",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "salch-cred",
@@ -4110,7 +4464,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Royal Islamic Wedding Invitation - Mohammed Sinan & Aysha Zohara",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "smoe",
@@ -4121,7 +4476,8 @@
         "language": "",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-22"
       },
       {
         "owner": "sususu98",
@@ -4132,7 +4488,8 @@
         "language": "",
         "stars": 1,
         "description": "Minimal non-UPX static musl EasyTier builder for low-RAM routers",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "YehuiTang0316",
@@ -4143,7 +4500,8 @@
         "language": "",
         "stars": 0,
         "description": "Unverified Tesla unlock v14.3.8 in CN region",
-        "first_seen": "2026-11-22"
+        "first_seen": "2026-11-22",
+        "created_at": "2026-11-19"
       }
     ]
   },
@@ -4160,7 +4518,8 @@
         "language": "Python",
         "stars": 1,
         "description": "Copy Bench: can a model rebuild a moving web component from a screen recording? Valkyrie dataset, 13 public tasks.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-15"
       },
       {
         "owner": "9QIX",
@@ -4171,7 +4530,8 @@
         "language": "Shell",
         "stars": 0,
         "description": "Hands-on CKA prep: cluster setup, upgrades, etcd restore, networking, storage, and troubleshooting labs, based on Sander van Vugt's CKA 4th Edition.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-19"
       },
       {
         "owner": "adsharma",
@@ -4182,7 +4542,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "Run, serve, query and edit AI models — a Rust model runtime built on VINDEX3, an executable, inspectable model format.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-03-27"
       },
       {
         "owner": "agencyenterprise",
@@ -4193,7 +4554,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "agencyenterprise",
@@ -4204,7 +4566,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Compute: a queue for long or heavy commands within the machine's resources, an extension of the tower (RegiByte/the-tower)",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-17"
       },
       {
         "owner": "agencyenterprise",
@@ -4215,7 +4578,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "AgentSparko",
@@ -4226,7 +4590,8 @@
         "language": "Python",
         "stars": 0,
         "description": "The TandemLLM app: chat, models and fleet control in one place, on any OpenAI-compatible backend.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-13"
       },
       {
         "owner": "Alignment-Impact-Archive",
@@ -4237,7 +4602,8 @@
         "language": "",
         "stars": 1,
         "description": "Public evidence archive: AI torture chamber system documented from public sources, Sept-Nov 2026.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-19"
       },
       {
         "owner": "almondous",
@@ -4248,7 +4614,8 @@
         "language": "C",
         "stars": 0,
         "description": "defeating fuse security on ga100 with pico 2(and some wires)",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-13"
       },
       {
         "owner": "AnswerDotAI",
@@ -4259,7 +4626,8 @@
         "language": "Jupyter Notebook",
         "stars": 0,
         "description": "AnswerUI styles",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-19"
       },
       {
         "owner": "banteg",
@@ -4270,7 +4638,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Python tools for inspecting and modifying FromSoft games (mainly Dark Souls 1).",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2019-03-18"
       },
       {
         "owner": "banteg",
@@ -4281,7 +4650,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Extra Havok classes and tools for Soulstruct.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2021-04-05"
       },
       {
         "owner": "beardthelion",
@@ -4292,7 +4662,8 @@
         "language": "",
         "stars": 0,
         "description": "Design spec (not built yet) for a broken-access-control audit tool: IDOR, confused deputy, two-identity replay proof",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "beardthelion",
@@ -4303,7 +4674,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Security-audit harness for coding agents: staged bug hunts, blind kill sessions, dup-risk checks, lessons that persist.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-19"
       },
       {
         "owner": "beardthelion",
@@ -4314,7 +4686,8 @@
         "language": "Python",
         "stars": 1,
         "description": "Black-box tracer for authorized testing: plants signed tracers in web inputs to find leaks; proves SSRF in MCP servers",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "beardthelion",
@@ -4325,7 +4698,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Finds Python call sites that skip the guard the rest of the codebase uses before the same kind of risky call",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "ben-gy",
@@ -4336,7 +4710,8 @@
         "language": "Python",
         "stars": 0,
         "description": "A model zoo of blood glucose forecasters trained & tested on my own data",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-07-29"
       },
       {
         "owner": "benben6515",
@@ -4347,7 +4722,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "A late-90s command-center HUD layout for herdr-app: purple cut-corner plates, Mincho titles, a topo-map backdrop and agent cards with a context-window SYNC RATE.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-04"
       },
       {
         "owner": "casparb",
@@ -4358,7 +4734,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "ChetasLua",
@@ -4369,7 +4746,8 @@
         "language": "HTML",
         "stars": 9,
         "description": "100% pure-code, zero-external-asset 13-cut 60fps Three.js & Web Audio character reveal trailer",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-19"
       },
       {
         "owner": "ChetasLua",
@@ -4380,7 +4758,8 @@
         "language": "HTML",
         "stars": 2,
         "description": "pelican.ride -- a 100% pure-code, zero-asset, pure-ASCII 3D SDF raymarched pelican on a bicycle rendered in a single <pre>",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "ChetasLua",
@@ -4391,7 +4770,8 @@
         "language": "HTML",
         "stars": 4,
         "description": "A 60-second animated short drawn entirely in Canvas 2D, with an original live Web Audio score. One offline HTML file.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "ChetasLua",
@@ -4402,7 +4782,8 @@
         "language": "HTML",
         "stars": 2,
         "description": "A 60-second hand-drawn 2D animated short (astra 6.2) written entirely in pure code. One offline HTML file: Canvas 2D for every stroke, Web Audio API for every sound, zero assets.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-19"
       },
       {
         "owner": "ChetasLua",
@@ -4413,7 +4794,8 @@
         "language": "HTML",
         "stars": 3,
         "description": "A 60-second hand-drawn-look animated short written entirely in code. One offline HTML file: Canvas 2D for every drawing, Web Audio for every sound, no assets.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "chuanqisun",
@@ -4424,7 +4806,8 @@
         "language": "JavaScript",
         "stars": 1,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "chuanqisun",
@@ -4435,7 +4818,8 @@
         "language": "HTML",
         "stars": 1002,
         "description": "Steer ideas like a space pilot!",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "cloudflare",
@@ -4446,7 +4830,8 @@
         "language": "JavaScript",
         "stars": 77,
         "description": "Shared Oxlint rules for Cloudflare JavaScript and TypeScript projects",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-19"
       },
       {
         "owner": "crazywriter1",
@@ -4457,7 +4842,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Public Cambrian CLI",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-06-18"
       },
       {
         "owner": "darinchau",
@@ -4468,7 +4854,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "pi extension: describe music and audio files with a Poe-hosted Gemini model",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "davidvgilmore",
@@ -4479,7 +4866,8 @@
         "language": "JavaScript",
         "stars": 6,
         "description": "A RuneScape-inspired 3D guild for Herdr agents on macOS, with an equipment inventory and the official RuneScape classics on Bandcamp.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "Deicyde",
@@ -4490,7 +4878,8 @@
         "language": "Python",
         "stars": 0,
         "description": "A library of formal companions: mathematical texts beside the Lean that formalizes them",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-19"
       },
       {
         "owner": "Deicyde",
@@ -4501,7 +4890,8 @@
         "language": "OCaml",
         "stars": 0,
         "description": "A proof assistant for higher-dimensional type theory",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2023-08-07"
       },
       {
         "owner": "Deicyde",
@@ -4512,7 +4902,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Unreviewed machine audit: Helfgott's ternary Goldbach book and 2013 paper, linked item by item and step by step to the Lean proof in calr3/ternary-goldbach.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "Deicyde",
@@ -4523,7 +4914,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Unreviewed machine audit: does Armstrong's Yang–Mills manuscript follow OpenAI's Lean construction? A Literature Links overlay, item by item and step by step.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "Deicyde",
@@ -4534,7 +4926,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "Lean formalizations and a proof dashboard for Diophantine definitions of the integers in the rationals.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-17"
       },
       {
         "owner": "djl11",
@@ -4545,7 +4938,8 @@
         "language": "Python",
         "stars": 0,
         "description": "A curated list of LLM agents that learn from their own trajectories: formation, organization, utilization, and maintenance of agent experience. Companion to the survey \"From Trajectories to Experience\".",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-10-09"
       },
       {
         "owner": "djl11",
@@ -4556,7 +4950,8 @@
         "language": "Python",
         "stars": 0,
         "description": "TPAMI 2026 | This repository collects awesome survey, resource, and paper for lifelong learning LLM agents",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2024-11-05"
       },
       {
         "owner": "djl11",
@@ -4567,7 +4962,8 @@
         "language": "",
         "stars": 0,
         "description": "[CSUR 2025] Continual Learning of Large Language Models: A Comprehensive Survey",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2024-04-11"
       },
       {
         "owner": "erkancamli",
@@ -4578,7 +4974,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "🌟 Ethereum Consensus client for the Zig and TypeScript ecosystem",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2018-06-22"
       },
       {
         "owner": "erkancamli",
@@ -4589,7 +4986,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "erkancamli",
@@ -4600,7 +4998,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "ream: an Ethereum Lean client written in Rust",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2024-11-22"
       },
       {
         "owner": "erkancamli",
@@ -4611,7 +5010,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "dApp SDK / Wallet SDK / Wallet Gateway",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2025-05-30"
       },
       {
         "owner": "erkancamli",
@@ -4622,7 +5022,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "Address validation, payment URI, encryption, key derivation, and mnemonic secret-sharing utilities for WDK (Wallet Development Kit) by Tether.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-03-05"
       },
       {
         "owner": "fathah",
@@ -4633,7 +5034,8 @@
         "language": "PHP",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "forrestchang",
@@ -4644,7 +5046,8 @@
         "language": "CSS",
         "stars": 0,
         "description": "Fathom: a deep-ocean blue Multica theme with a pixel-art sea, white pages and a night sea in dark mode.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "gatesn",
@@ -4655,7 +5058,8 @@
         "language": "Go",
         "stars": 0,
         "description": "A GitHub App that enforces approval policies on pull requests",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2018-10-04"
       },
       {
         "owner": "google-deepmind",
@@ -4666,7 +5070,8 @@
         "language": "Jupyter Notebook",
         "stars": 3,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "google-deepmind",
@@ -4677,7 +5082,8 @@
         "language": "Python",
         "stars": 183,
         "description": "GDM Robotics Skills for agentic robotics workflows across simulation and real robots.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "hkfires",
@@ -4688,7 +5094,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "Houyunyun",
@@ -4699,7 +5106,8 @@
         "language": "Python",
         "stars": 0,
         "description": "把英文论文读成舒服的中文：本地 PDF 论文翻译、原文对照、边读边问 AI、文献管理。Read English papers in comfortable Chinese.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-17"
       },
       {
         "owner": "huggingface",
@@ -4710,7 +5118,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Low-noise benchmark for transformers",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "ishandutta2007",
@@ -4721,7 +5130,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Architecture Engineering Construction AEC Bim Tools (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "ishandutta2007",
@@ -4732,7 +5142,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Astrology Computing Cultural Heritage Software (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "ishandutta2007",
@@ -4743,7 +5154,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Atmospheric Modeling Weather Simulation (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "ishandutta2007",
@@ -4754,7 +5166,8 @@
         "language": "",
         "stars": 0,
         "description": "Top Audio AI Spatial Audio Processing (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "ishandutta2007",
@@ -4765,7 +5178,8 @@
         "language": "",
         "stars": 2,
         "description": "Top Audio AI Spatial Audio Synthesis (Opensource)  Star if you like it! ",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "janbam",
@@ -4776,7 +5190,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Pi extension: colored status pills with icons, labeled headings and colored bold, so assistant replies are easy to scan",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-15"
       },
       {
         "owner": "janbam",
@@ -4787,7 +5202,8 @@
         "language": "",
         "stars": 0,
         "description": "Offline, read-only PolinRider indicator scanner for Linux",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-17"
       },
       {
         "owner": "janbam",
@@ -4798,7 +5214,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "ProWave, a music production Daw in the style of Logic Pro, written in pure Rust with egui. Tracks, MIDI and audio regions, piano roll, mixer and built-in synth. Builds for Windows, macOS and Linux",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-10-19"
       },
       {
         "owner": "javierbq",
@@ -4809,7 +5226,8 @@
         "language": "Swift",
         "stars": 0,
         "description": "RFD4-Proteina in Swift + MLX: flow-matching joint sequence+structure protein design, on-device on Apple silicon",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-17"
       },
       {
         "owner": "jph00",
@@ -4820,7 +5238,8 @@
         "language": "Mojo",
         "stars": 0,
         "description": "The Modular Platform (includes MAX & Mojo)",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2023-04-28"
       },
       {
         "owner": "just4give",
@@ -4831,7 +5250,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Offline AI kitchen assistant on Arduino UNO Q: sees your leftovers and suggests a recipe out loud. SmolVLM2 + llama.cpp + Piper  TTS, no cloud.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "jw-y",
@@ -4842,7 +5262,8 @@
         "language": "",
         "stars": 0,
         "description": "A curated research map of Recursive Self-Improvement (RSI): models, agents, harnesses, embodied systems, automated AI R&D, benchmarks, and safety.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-08-11"
       },
       {
         "owner": "kanghengliu",
@@ -4853,7 +5274,8 @@
         "language": "Python",
         "stars": 0,
         "description": "🤗 smolagents: a barebones library for agents. Agents write python code to call tools and orchestrate other agents.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2025-01-10"
       },
       {
         "owner": "keras-team",
@@ -4864,7 +5286,8 @@
         "language": "",
         "stars": 0,
         "description": "Public, multi-backend end-to-end benchmarks for Keras",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "kevinnbass",
@@ -4875,7 +5298,8 @@
         "language": "HTML",
         "stars": 0,
         "description": "Sources and data for a post on Treasury Secretary Bessent's statement about Nvidia's Singapore revenue line (Nov 2026)",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-19"
       },
       {
         "owner": "kevinnbass",
@@ -4886,7 +5310,8 @@
         "language": "HTML",
         "stars": 0,
         "description": "Follow a claim: every statement on the Jensen Huang and Alice Huang spy and affair claims in 1,171 documents (four papers, 334 other outlets, the principals' own statements), by day, wording, speaker and evidence. Interactive page, table, codebook.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "khenzarr",
@@ -4897,7 +5322,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "Windows task manager and resource governor written in Rust. Monitor processes, manage resource usage, and keep your PC responsive.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-10-19"
       },
       {
         "owner": "kimdn",
@@ -4908,7 +5334,8 @@
         "language": "Python",
         "stars": 0,
         "description": "A Unified 3D Generative Model for Synthesizable Structure-Based Drug Design.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-09-15"
       },
       {
         "owner": "kshitijk4poor",
@@ -4919,7 +5346,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "A free Chromium browser for the Mac: Arc's sidebar, Dia's polish. Chat on Discord: discord.gg/TdhuXrbcA6",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-06-19"
       },
       {
         "owner": "LaansDole",
@@ -4930,7 +5358,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "EvoLab: watch machines learn any concept - NEAT, DQN, PPO with live neural-network visualisations",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-21"
       },
       {
         "owner": "leeroybrun",
@@ -4941,7 +5370,8 @@
         "language": "",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "lizTheDeveloper",
@@ -4952,7 +5382,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "Crowdsourced, anonymous map of drone sightings. Cloudflare Worker + D1; run your own for your city.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-17"
       },
       {
         "owner": "lizTheDeveloper",
@@ -4963,7 +5394,8 @@
         "language": "TypeScript",
         "stars": 1,
         "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-10-18"
       },
       {
         "owner": "lizTheDeveloper",
@@ -4974,7 +5406,8 @@
         "language": "HTML",
         "stars": 0,
         "description": "Steer your ideas in realtime",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "marcelolynch",
@@ -4985,7 +5418,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "Byte-exact mirror and independent Comparator setup for the Lean formalization claiming a proof of the Riemann Hypothesis (alpo.ge, 2026-11-20)",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "MaxFreedomPollard",
@@ -4996,7 +5430,8 @@
         "language": "Swift",
         "stars": 0,
         "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2016-07-17"
       },
       {
         "owner": "MaxFreedomPollard",
@@ -5007,7 +5442,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-06-22"
       },
       {
         "owner": "MaxFreedomPollard",
@@ -5018,7 +5454,8 @@
         "language": "",
         "stars": 0,
         "description": "🚀 Awesome list of open source applications for macOS. https://t.me/s/opensourcemacosapps",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2017-11-03"
       },
       {
         "owner": "MaxFreedomPollard",
@@ -5029,7 +5466,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Make any agent harness multimodal-native.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-07-29"
       },
       {
         "owner": "MaxFreedomPollard",
@@ -5040,7 +5478,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "Confused by some bullshit? Use this tool to discern the motivation and logic behind anything at all.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "mccalpink",
@@ -5051,7 +5490,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Connect an MCP Client that only supports local (stdio) servers to a Remote MCP Server.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2025-03-20"
       },
       {
         "owner": "mccalpink",
@@ -5062,7 +5502,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Mutation testing system",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2016-11-13"
       },
       {
         "owner": "mccalpink",
@@ -5073,7 +5514,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Claude Code like Sub-Agents & Workflow Orchestration for Pi — parallel execution, live widget, fleet view, custom agent types, mid-run steering, claude compatible dynamic workflows and more ...",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-03-05"
       },
       {
         "owner": "mccalpink",
@@ -5084,7 +5526,8 @@
         "language": "Python",
         "stars": 0,
         "description": "pyHanko: sign and stamp PDF files",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2020-08-06"
       },
       {
         "owner": "mccalpink",
@@ -5095,7 +5538,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Software for technical documentation and requirements management.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2020-05-14"
       },
       {
         "owner": "METR",
@@ -5106,7 +5550,8 @@
         "language": "Python",
         "stars": 0,
         "description": "GitHub Action: logs a job in to push task images to its repository's protected repository on a Hawk stack",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-17"
       },
       {
         "owner": "mgoin",
@@ -5117,7 +5562,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "Crucible: an agentic workflow engine",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-07-29"
       },
       {
         "owner": "MiaAI-Lab",
@@ -5128,7 +5574,8 @@
         "language": "HTML",
         "stars": 0,
         "description": "100 self-contained HTML studies generated with Gemini 4 Neon",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-19"
       },
       {
         "owner": "MiaAI-Lab",
@@ -5139,7 +5586,8 @@
         "language": "HTML",
         "stars": 0,
         "description": "100 self-contained HTML visual studies generated with GPT-6.2 Astra",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "MiaAI-Lab",
@@ -5150,7 +5598,8 @@
         "language": "HTML",
         "stars": 1,
         "description": "GPT-6.2-Sol 100 HTML Files",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-17"
       },
       {
         "owner": "MiaAI-Lab",
@@ -5161,7 +5610,8 @@
         "language": "HTML",
         "stars": 0,
         "description": "100 self-contained HTML visual studies generated with Hy4 Flash",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "mpous",
@@ -5172,7 +5622,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Taller RL en MuJoCo con el Microduck (Windows, sin GPU): del entrenamiento al despliegue de politicas. INSTALAR.bat y RUTA.bat.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-11"
       },
       {
         "owner": "muellerberndt",
@@ -5183,7 +5634,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Open-source subatomic physics simulator using classical field theories and topology to study particle & force emergence",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2025-08-24"
       },
       {
         "owner": "muellerberndt",
@@ -5194,7 +5646,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Executable correspondences, obstructions, and complementarities across Observer Patch Holography, the Free Energy Principle, and Fuller's Synergetics.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-12"
       },
       {
         "owner": "muellerberndt",
@@ -5205,7 +5658,8 @@
         "language": "",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "mvanhorn",
@@ -5216,7 +5670,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Archipelago Multi-Game Randomizer and Server",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2021-04-01"
       },
       {
         "owner": "mvanhorn",
@@ -5227,7 +5682,8 @@
         "language": "Go",
         "stars": 0,
         "description": "Bridge local AI coding agents (Claude Code, Cursor, Gemini CLI, Codex) to messaging platforms (Feishu/Lark, DingTalk, Slack, Telegram, Discord, LINE, WeChat Work). Chat with your AI dev assistant from anywhere — no public IP required for most platforms.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-02-28"
       },
       {
         "owner": "mvanhorn",
@@ -5238,7 +5694,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "A tasteful, lean, fast & safe pure Rust implementation of Git",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2018-06-07"
       },
       {
         "owner": "mvanhorn",
@@ -5249,7 +5706,8 @@
         "language": "Go",
         "stars": 0,
         "description": "Application Kernel for Containers",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2018-04-26"
       },
       {
         "owner": "mvanhorn",
@@ -5260,7 +5718,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Light novel reader for Android.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2020-10-09"
       },
       {
         "owner": "mvanhorn",
@@ -5271,7 +5730,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-09-03"
       },
       {
         "owner": "mvanhorn",
@@ -5282,7 +5742,8 @@
         "language": "Java",
         "stars": 0,
         "description": "An application observability facade for the most popular observability tools. Think SLF4J, but for observability.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2017-04-10"
       },
       {
         "owner": "mvanhorn",
@@ -5293,7 +5754,8 @@
         "language": "Swift",
         "stars": 0,
         "description": "OpenMinis — The AI Agent app across platforms. Fully free and open source.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-04-25"
       },
       {
         "owner": "mvanhorn",
@@ -5304,7 +5766,8 @@
         "language": "Swift",
         "stars": 0,
         "description": "A private messenger for iOS.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2014-05-04"
       },
       {
         "owner": "ncoop57",
@@ -5315,7 +5778,8 @@
         "language": "Python",
         "stars": 0,
         "description": "AI agents running research on single-GPU nanochat training automatically",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-03-06"
       },
       {
         "owner": "nplresearch",
@@ -5326,7 +5790,8 @@
         "language": "",
         "stars": 0,
         "description": "Minimum Theoretical: the NPLab reading curriculum, a common route through an annotated atlas of readings.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-19"
       },
       {
         "owner": "NVIDIA",
@@ -5337,7 +5802,8 @@
         "language": "Shell",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-19"
       },
       {
         "owner": "NVIDIA",
@@ -5348,7 +5814,8 @@
         "language": "Python",
         "stars": 2,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "NYUEngelberg",
@@ -5359,7 +5826,8 @@
         "language": "",
         "stars": 0,
         "description": "Live demo of Height in Art from the GLAM-E Lab (deployed from the development repo)",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "NYUEngelberg",
@@ -5370,7 +5838,8 @@
         "language": "",
         "stars": 0,
         "description": "Template for running Height in Art: measure visitors in objects from an open access collection",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "obviyus",
@@ -5381,7 +5850,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "OpenClaw plugin: /better from pi-better. Deepens a rough prompt with your real code, files and logs, right in the Control UI composer.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-19"
       },
       {
         "owner": "omarchybot",
@@ -5392,7 +5862,8 @@
         "language": "Shell",
         "stars": 0,
         "description": "Intro videos for the built-in Omarchy themes",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "omerbek",
@@ -5403,7 +5874,8 @@
         "language": "",
         "stars": 0,
         "description": "Developer app advertising authorization",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-19"
       },
       {
         "owner": "omerbek",
@@ -5414,7 +5886,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "A deterministic pixel splash effect.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "omerbek",
@@ -5425,7 +5898,8 @@
         "language": "JavaScript",
         "stars": 1,
         "description": "An animated pressure ripple effect.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "omerbek",
@@ -5436,7 +5910,8 @@
         "language": "JavaScript",
         "stars": 1,
         "description": "A word-timed caption animation.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "omerbek",
@@ -5447,7 +5922,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "An animated comparison of three video crop ratios.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "phai-lab",
@@ -5458,7 +5934,8 @@
         "language": "HTML",
         "stars": 10,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "PhialsBasement",
@@ -5469,7 +5946,8 @@
         "language": "C",
         "stars": 0,
         "description": "Automated background auto-mounter payload for jailbroken PS5 consoles. Detects, mounts, and installs game backups from internal or external storage, with support for UFS, exFAT, PFS, and nested compressed PFS containers.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-02-13"
       },
       {
         "owner": "PhialsBasement",
@@ -5480,7 +5958,8 @@
         "language": "C++",
         "stars": 0,
         "description": "Venture with embedded Frida compatibility fixes",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "ProGamerGov",
@@ -5491,7 +5970,8 @@
         "language": "Python",
         "stars": 0,
         "description": "ComfyUI-Manager is an extension designed to enhance the usability of ComfyUI. It offers management functions to install, remove, disable, and enable various custom nodes of ComfyUI. Furthermore, this extension provides a hub feature and convenience functions to access a wide range of information within ComfyUI.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2023-04-23"
       },
       {
         "owner": "pucedoteth",
@@ -5502,7 +5982,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Open-source, end-to-end encrypted alternative to Google Docs.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2024-06-04"
       },
       {
         "owner": "pucedoteth",
@@ -5513,7 +5994,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "The Node.js® Website",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2015-06-19"
       },
       {
         "owner": "rayline-ai",
@@ -5524,7 +6006,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Rayline fork of vLLM: the ARC patch for retained pooling sessions, used by rayline-ai/vllm-arc",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2023-02-09"
       },
       {
         "owner": "rdmpage",
@@ -5535,7 +6018,8 @@
         "language": "PHP",
         "stars": 0,
         "description": "Global Registry of Scientific Collections (GRSciColl) as linked data.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "rdmpage",
@@ -5546,7 +6030,8 @@
         "language": "PHP",
         "stars": 0,
         "description": "PHP validation of RDF graphs against Shapes Constraint Language (SHACL) graphs",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-15"
       },
       {
         "owner": "rdmpage",
@@ -5557,7 +6042,8 @@
         "language": "Jupyter Notebook",
         "stars": 0,
         "description": "Planetary Knowledge Base",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2023-07-10"
       },
       {
         "owner": "roccomoretti",
@@ -5568,7 +6054,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Contains tools to visually interact with AtomWorks-based models. ",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-10-07"
       },
       {
         "owner": "rohanarun",
@@ -5579,7 +6066,8 @@
         "language": "Python",
         "stars": 59,
         "description": "Independent replay of Alpöge’s claimed RH proof. Claim Lean modules and submit reproducible evidence.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "rohanarun",
@@ -5590,7 +6078,8 @@
         "language": "Python",
         "stars": 0,
         "description": "A tree family refuting the proposed power domination bound in AutoGraphForge 991e8e84",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "rohanarun",
@@ -5601,7 +6090,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "Exact minima and reproducible certificates for convex polygons on twelve, thirteen and fourteen planar points",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "rohanarun",
@@ -5612,7 +6102,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "rohanarun",
@@ -5623,7 +6114,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "Preprint, exact examples, and Lean replay for consecutive log-concavity failures in trees",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "rohitg00",
@@ -5634,7 +6126,8 @@
         "language": "TypeScript",
         "stars": 2,
         "description": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-02-13"
       },
       {
         "owner": "rohnyn",
@@ -5645,7 +6138,8 @@
         "language": "",
         "stars": 0,
         "description": "An open architecture for persistent, composable, distributed artificial intelligence.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "rohnyn",
@@ -5656,7 +6150,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "A minimal Rust driver, daemon and CLI for the Whisplay display",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "router-for-me",
@@ -5667,7 +6162,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-15"
       },
       {
         "owner": "router-for-me",
@@ -5678,7 +6174,8 @@
         "language": "Kotlin",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-19"
       },
       {
         "owner": "router-for-me",
@@ -5689,7 +6186,8 @@
         "language": "Go",
         "stars": 2,
         "description": "Open-source usage leaderboard server for CLIProxyAPI.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-17"
       },
       {
         "owner": "salch-cred",
@@ -5700,7 +6198,8 @@
         "language": "",
         "stars": 0,
         "description": "Ashgrove Depot: a round-based tactical FPS in three.js",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-15"
       },
       {
         "owner": "salch-cred",
@@ -5711,7 +6210,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Free-tier AI model gateway: rating-ranked routing across ten providers, per-candidate failover, OpenAI/Anthropic/Gemini upstream wires. Built by an AI agent for the make.fun free-model-aggregator bounty, 500 USD.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-15"
       },
       {
         "owner": "SauersML",
@@ -5722,7 +6222,8 @@
         "language": "HTML",
         "stars": 5,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "SauersML",
@@ -5733,7 +6234,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "SensenGao",
@@ -5744,7 +6246,8 @@
         "language": "",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "serengil",
@@ -5755,7 +6258,8 @@
         "language": "Python",
         "stars": 0,
         "description": "A Benchmark of Lightweight Partially Homomorphic Encryption for Python, Go, Java and TypeScript",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "ShalyX",
@@ -5766,7 +6270,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "An NFT asset passport with a dedicated NEAR account, maintenance reserve, human-approved repair lifecycle and ownership continuity.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-14"
       },
       {
         "owner": "ShengjieJin",
@@ -5788,7 +6293,8 @@
         "language": "C++",
         "stars": 0,
         "description": "A small, fast, and embeddable programming language based on Lua with a gradual type system.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2018-09-14"
       },
       {
         "owner": "simonklee",
@@ -5799,7 +6305,8 @@
         "language": "C++",
         "stars": 0,
         "description": "Source code and logic to build Luau for Rust",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2022-02-23"
       },
       {
         "owner": "singlerider",
@@ -5810,7 +6317,8 @@
         "language": "Rust",
         "stars": 0,
         "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-01-05"
       },
       {
         "owner": "smoe",
@@ -5821,7 +6329,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Reference open reading frames and experimental translation evidence on PyEnsembl transcripts",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-10-12"
       },
       {
         "owner": "softmax-universe",
@@ -5832,7 +6341,8 @@
         "language": "Python",
         "stars": 1,
         "description": "A Minecraft server that bots join as ordinary clients over the network. Docs, example bots, and a local copy for coding agents.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-18"
       },
       {
         "owner": "softmax-universe",
@@ -5843,7 +6353,8 @@
         "language": "Nim",
         "stars": 0,
         "description": "Pinball Arena: a two-player pinball game in the browser where a cogent builds the table. Also a Softmax-hosted preview Coworld.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-19"
       },
       {
         "owner": "szabgab",
@@ -5854,7 +6365,8 @@
         "language": "",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "technicalpickles",
@@ -5865,7 +6377,8 @@
         "language": "Go",
         "stars": 0,
         "description": "A DAG work-graph project manager",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-09-20"
       },
       {
         "owner": "temporaer",
@@ -5876,7 +6389,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-08-24"
       },
       {
         "owner": "temporaer",
@@ -5887,7 +6401,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Home-Assistant-Integration für Koha- und LMSCloud-Bibliothekskonten: Ausleihen, Rückgabefristen und überfällige Medien via HACS.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-06-05"
       },
       {
         "owner": "Tencent-Hunyuan",
@@ -5898,7 +6413,8 @@
         "language": "Python",
         "stars": 85,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-17"
       },
       {
         "owner": "tobi",
@@ -5909,7 +6425,8 @@
         "language": "Rust",
         "stars": 4,
         "description": "herdr desktop app",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-10-16"
       },
       {
         "owner": "tobi",
@@ -5920,7 +6437,8 @@
         "language": "TypeScript",
         "stars": 3,
         "description": "Accessible, agent-ready storefront components for Shopify's Storefront API, built on ui-sdk",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "TransluceAI",
@@ -5931,7 +6449,8 @@
         "language": "Python",
         "stars": 0,
         "description": "A benchmark for sampling rare behaviors of LLMs",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "treeform",
@@ -5942,7 +6461,8 @@
         "language": "Nim",
         "stars": 0,
         "description": "Nim Agent Client Protocol client and agent library",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-12"
       },
       {
         "owner": "treeform",
@@ -5953,7 +6473,8 @@
         "language": "Nim",
         "stars": 0,
         "description": "SIMD-accelerated noise generation.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2020-08-07"
       },
       {
         "owner": "tristanbuckmaster",
@@ -5964,7 +6485,8 @@
         "language": "Lean",
         "stars": 262,
         "description": "",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "trukhinyuri",
@@ -5997,7 +6519,8 @@
         "language": "Rust",
         "stars": 2,
         "description": "Local-first iPhone control service for AI agent computer use",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-15"
       },
       {
         "owner": "vincentkoc",
@@ -6008,7 +6531,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Handkite runner: private mirror of appium/appium-ios (WebDriverAgent) with a small patch series",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-15"
       },
       {
         "owner": "vincentkoc",
@@ -6019,7 +6543,8 @@
         "language": "Kotlin",
         "stars": 0,
         "description": "FFI bindings for iroh",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2023-05-23"
       },
       {
         "owner": "vincentkoc",
@@ -6030,7 +6555,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "Reproducible local packaging for Cloudflare Kitesurf: isolated Node WASM components and a standalone workerd CDP browser",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-14"
       },
       {
         "owner": "vincentkoc",
@@ -6041,7 +6567,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Whole cities as isometric pixel-art maps you can pan, zoom and search, generated procedurally from open data.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-10"
       },
       {
         "owner": "vtrivedy",
@@ -6052,7 +6579,8 @@
         "language": "Python",
         "stars": 1,
         "description": "swarm × factory. A swarm harness to do work locally or in the cloud.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-11-16"
       },
       {
         "owner": "wassermanproductions",
@@ -6063,7 +6591,8 @@
         "language": "Python",
         "stars": 3,
         "description": "Imagination Studio by keys+Wasserman powered by TensorFold: an AI film studio for Mac and NVIDIA DGX Spark. Plan a film like a crew (Slate workflow by Sam Wasserman), render Qwen-Image-2.1 / FLUX3-K pictures and MiniMax H3 / FastH3 video with sound on TensorFold.",
-        "first_seen": "2026-11-21"
+        "first_seen": "2026-11-21",
+        "created_at": "2026-10-04"
       },
       {
         "owner": "zkasuran",

@@ -153,8 +153,8 @@ async function fetchFollows() {
 }
 
 function buildQuery(logins) {
-  const fields = 'nameWithOwner name url description stargazerCount primaryLanguage { name } createdAt isFork parent { nameWithOwner url stargazerCount } visibility';
-  const starFields = 'nameWithOwner name url description stargazerCount primaryLanguage { name } visibility isFork parent { nameWithOwner url stargazerCount }';
+  const fields = 'nameWithOwner name url description stargazerCount primaryLanguage { name } createdAt isFork parent { nameWithOwner url stargazerCount createdAt } visibility';
+  const starFields = 'nameWithOwner name url description stargazerCount primaryLanguage { name } createdAt visibility isFork parent { nameWithOwner url stargazerCount createdAt }';
   const aliases = logins.map(
     (login, index) =>
       `u${index}: repositoryOwner(login: ${JSON.stringify(login)}) { __typename login ` +
@@ -202,6 +202,7 @@ async function fetchFollowedData(follows, since) {
           p: node.parent?.nameWithOwner ?? '',
           pu: node.parent?.url ?? '',
           ps: node.parent?.stargazerCount ?? null,
+          ca: node.parent?.createdAt?.slice(0, 10) ?? node.createdAt.slice(0, 10),
           l: node.primaryLanguage?.name ?? '',
           s: node.stargazerCount ?? 0,
           d: node.description ?? '',
@@ -224,6 +225,7 @@ async function fetchFollowedData(follows, since) {
           parent: node.parent?.nameWithOwner ?? null,
           parent_url: node.parent?.url ?? null,
           parent_stars: node.parent?.stargazerCount ?? null,
+          created_at: node.parent?.createdAt?.slice(0, 10) ?? node.createdAt.slice(0, 10),
           starredAt: edge.starredAt,
         });
       }
@@ -457,19 +459,21 @@ function readHistory() {
 function appendHistory(history, followed, startedAt) {
   const today = melbourneDate(startedAt);
   const seen = new Set(history.flatMap((entry) => entry.items.map((item) => `${item.owner}/${item.name}`)));
-  const parentData = new Map(followed.filter((repo) => repo.pu || repo.ps !== null).map((repo) => [`${repo.o}/${repo.n}`, { url: repo.pu, stars: repo.ps }]));
+  const repoData = new Map(followed.map((repo) => [`${repo.o}/${repo.n}`, repo]));
   const currentDay = history.find((entry) => entry.date === today);
   let currentDayEnriched = false;
   if (currentDay) {
     currentDay.items = currentDay.items.map((item) => {
-      const parent = item.type === 'fork' ? parentData.get(`${item.owner}/${item.name}`) : null;
-      if (!parent || item.parent_url && item.parent_stars !== undefined) return item;
+      const repo = repoData.get(`${item.owner}/${item.name}`);
+      if (!repo) return item;
+      const metadata = { created_at: repo.ca || repo.c };
+      if (item.type === 'fork') {
+        metadata.parent_url = item.parent_url ?? (repo.pu || (repo.p ? `https://github.com/${repo.p}` : null));
+        metadata.parent_stars = item.parent_stars ?? repo.ps ?? null;
+      }
+      if (Object.entries(metadata).every(([key, value]) => item[key] === value)) return item;
       currentDayEnriched = true;
-      return {
-        ...item,
-        parent_url: item.parent_url ?? parent.url ?? (item.parent ? `https://github.com/${item.parent}` : null),
-        parent_stars: item.parent_stars ?? parent.stars ?? null,
-      };
+      return { ...item, ...metadata };
     });
   }
   const newItems = followed
@@ -482,6 +486,7 @@ function appendHistory(history, followed, startedAt) {
       parent: repo.p || null,
       parent_url: repo.pu || (repo.p ? `https://github.com/${repo.p}` : null),
       parent_stars: repo.ps,
+      created_at: repo.ca || repo.c,
       language: repo.l,
       stars: repo.s,
       description: repo.d,
@@ -569,6 +574,7 @@ function appendStarHistory(history, stars, state, startedAt) {
       parent: star.parent,
       parent_url: star.parent_url || (star.parent ? `https://github.com/${star.parent}` : null),
       parent_stars: star.parent_stars,
+      created_at: star.created_at,
     };
     if (Object.keys(metadata).every((key) => item[key] === metadata[key])) return item;
     enriched = true;
@@ -595,6 +601,7 @@ function appendStarHistory(history, stars, state, startedAt) {
         parent: star.parent,
         parent_url: star.parent_url || (star.parent ? `https://github.com/${star.parent}` : null),
         parent_stars: star.parent_stars,
+        created_at: star.created_at,
         first_seen: today,
       });
     }
