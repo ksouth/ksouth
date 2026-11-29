@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__PAGE_TITLE__</title>
+<style>
+  :root {
+    --bg: #fff;
+    --fg: #111;
+    --muted: #6b6b6b;
+    --rule: #e3e3e3;
+    --strong: #c9c9c9;
+    --accent: #0000C8;
+    --field: #fafafa;
+    --on: #111;
+    --onfg: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e0e0e;
+      --fg: #e9e9e9;
+      --muted: #9b9b9b;
+      --rule: #2b2b2b;
+      --strong: #3a3a3a;
+      --accent: #1800F8;
+      --field: #161616;
+      --on: #e9e9e9;
+      --onfg: #111;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 13px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+  main { max-width: 900px; margin: 0 auto; padding: 28px 20px 56px; }
+  header { padding-bottom: 15px; border-bottom: 1px solid var(--strong); }
+  h1 { margin: 0 0 3px; font-size: 23px; font-weight: 600; line-height: 1.2; }
+  .page-range { display: block; margin-top: 4px; color: var(--muted); font-size: 13px; font-weight: 500; }
+  h1 a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--strong); }
+  h2 { margin: 0; font-size: 13px; font-weight: 600; }
+  p { margin: 0; }
+  .meta { color: var(--muted); font-size: 12px; }
+  .meta a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent); }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--strong); }
+  .stat { padding: 13px 14px 13px 0; }
+  .stat + .stat { border-left: 1px solid var(--rule); padding-left: 14px; }
+  .label { color: var(--muted); font-size: 10px; text-transform: uppercase; letter-spacing: .06em; }
+  .value { margin-top: 2px; font-size: 21px; font-weight: 500; }
+  .controls { display: grid; gap: 9px; padding: 16px 0 12px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; }
+  select {
+    min-height: 30px; padding: 5px 7px; border: 1px solid var(--strong); border-radius: 3px;
+    background: var(--field); color: var(--fg); font: inherit; font-size: 12.5px;
+  }
+  select:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .view-buttons, .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .view-button {
+    min-height: 36px; padding: 7px 12px; border: 1px solid var(--strong); border-radius: 0; cursor: pointer;
+    background: transparent; color: var(--fg); font: inherit; font-size: 13px; font-weight: 550;
+  }
+  .view-button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: #fff; }
+  .chip {
+    padding: 6px 10px; border: 1px solid var(--strong); border-radius: 999px; cursor: pointer;
+    background: transparent; color: var(--fg); font: inherit; font-size: 12px; line-height: 1;
+  }
+  .chip[aria-pressed="true"] { border-color: var(--on); background: var(--on); color: var(--onfg); }
+  .chip .count { margin-left: 4px; opacity: .65; }
+  .result-count { color: var(--muted); font-size: 12px; }
+  .day { padding-top: 17px; margin-top: 6px; border-top: 1px solid var(--strong); scroll-margin-top: 14px; }
+  .day-head { display: flex; align-items: baseline; gap: 9px; margin-bottom: 3px; }
+  .day-head h2 { color: var(--accent); font-size: 23px; font-weight: 600; line-height: 1.2; }
+  .day-count { color: var(--muted); font-size: 12px; }
+  .table-wrap { overflow-x: auto; }
+  .day-table { width: 100%; min-width: 760px; table-layout: fixed; border-collapse: collapse; }
+  .day-table col.owner-column { width: 16%; }
+  .day-table col.repo-column { width: 32%; }
+  .day-table col.description-column { width: 16%; }
+  .day-table col.forked-column { width: 12%; }
+  .day-table col.stars-column { width: 8%; }
+  .day-table col.language-column { width: 8%; }
+  .day-table col.created-column { width: 8%; }
+  .day-table th, .day-table td { padding: 8px 8px 8px 0; border-top: 1px solid var(--rule); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+  .day-table th { color: var(--muted); font-size: 10px; font-weight: 500; text-transform: uppercase; letter-spacing: .05em; }
+  .day-table td { font-size: 12.5px; }
+  .repo { font-weight: 500; overflow-wrap: anywhere; }
+  .repo a { color: var(--fg); text-decoration: none; border-bottom: 1px solid var(--strong); overflow-wrap: anywhere; }
+  .repo a:hover { border-bottom-color: var(--fg); }
+  .day-table td:nth-child(1) { color: var(--muted); font-weight: 400; white-space: nowrap; overflow-wrap: normal; }
+  .day-table td:nth-child(3) { color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+  .day-table td:nth-child(n+4) { color: var(--muted); }
+  .day-table td:nth-child(7) { white-space: nowrap; }
+  .sort-button { all: unset; display: inline-flex; align-items: center; gap: 4px; width: 100%; cursor: pointer; }
+  .sort-button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .sort-arrow { color: var(--accent); font-size: 9px; }
+  .empty { padding: 20px 0; color: var(--muted); }
+  .empty[hidden], .day[hidden] { display: none; }
+  footer { margin-top: 24px; padding-top: 12px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 11px; }
+  footer a { color: var(--fg); }
+  @media (max-width: 560px) {
+    main { padding: 20px 14px 40px; }
+    .stat { padding: 11px 9px 11px 0; }
+    .stat + .stat { padding-left: 9px; }
+    .value { font-size: 18px; }
+    h1, .day-head h2 { font-size: 21px; }
+    .day-table th, .day-table td { padding-right: 5px; font-size: 11.5px; }
+    .day-table th { font-size: 9px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Things people I follow make and star – by <a href="https://github.com/ksouth">@ksouth</a><span class="page-range">__PAGE_RANGE__</span></h1>
+__PAGE_NAV__
+    <p class="meta">See also: <a href="https://ksouth.github.io/ksouth/repos/">repo inventory →</a> <a href="https://ksouth.github.io/ksouth/repos/lists/">starred lists →</a> <a href="https://ksouth.github.io/ksouth/repos/created/">created repos →</a> __ARCHIVE_LINK__</p>
+  </header>
+
+  <section class="stats" aria-label="History totals">
+    <div class="stat"><div class="label" id="total-label">Updates logged</div><div class="value" id="total-items">—</div></div>
+    <div class="stat"><div class="label">People</div><div class="value" id="total-people">—</div></div>
+    <div class="stat"><div class="label">Days with news</div><div class="value" id="total-days">—</div></div>
+  </section>
+
+  <section class="controls" aria-label="Filter the history">
+    <div class="view-buttons" id="stream-chips" role="group" aria-label="Choose what to view">
+      <button type="button" class="view-button" data-stream="all" aria-pressed="true">View All <span class="count">__COUNT_ALL__</span></button>
+      <button type="button" class="view-button" data-stream="repos" aria-pressed="false">View Repos <span class="count">__COUNT_REPOS__</span></button>
+      <button type="button" class="view-button" data-stream="stars" aria-pressed="false">View Stars <span class="count">__COUNT_STARS__</span></button>
+    </div>
+    <div class="row">
+      <select id="person" aria-label="Filter by person"><option value="">All people</option></select>
+    </div>
+    <div class="chips" id="type-chips" role="group" aria-label="Filter by repo type"></div>
+    <p class="result-count" id="result-count"></p>
+  </section>
+
+  <p class="empty" id="empty" hidden>No items match these filters.</p>
+  <div id="days">__DAY_SECTIONS__</div>
+
+  <footer>
+    Public data only. Day groups are newest first; rows can be sorted within each day. <a href="../index.html">Back to the public dashboard</a>.
+  </footer>
+</main>
+<script>
+(function () {
+  var stream = "all";
+  var filters = { person: "", type: "all" };
+  var sort = { key: "", direction: 1 };
+  var daysNode = document.getElementById("days");
+  var empty = document.getElementById("empty");
+  var rows = Array.from(daysNode.querySelectorAll(".day-table tbody tr"));
+  var daySections = Array.from(daysNode.querySelectorAll(".day"));
+  var total = document.getElementById("total-items");
+  var peopleTotal = document.getElementById("total-people");
+  var dayTotal = document.getElementById("total-days");
+  var people = document.getElementById("person");
+  var count = document.getElementById("result-count");
+  var chips = document.getElementById("type-chips");
+  var streamChips = document.getElementById("stream-chips");
+  var columnIndex = { owner: 0, repo: 1, description: 2, forked: 3, stars: 4, language: 5, created: 6 };
+
+  function esc(value) {
+    return String(value == null ? "" : value).replace(/[&<>\"]/g, function (ch) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch];
+    });
+  }
+
+  function updatePeople() {
+    var names = Array.from(new Set(rows.filter(function (row) { return stream === "all" || row.dataset.stream === stream; }).map(actorOf)))
+      .sort(function (a, b) { return a.localeCompare(b); });
+    people.innerHTML = '<option value="">All people</option>' + names.map(function (name) { return '<option value="' + esc(name) + '">' + esc(name) + '</option>'; }).join("");
+    people.value = filters.person;
+  }
+
+  function actorOf(row) { return row.cells[0].textContent.trim(); }
+
+  function visible(row) {
+    if (stream !== "all" && row.dataset.stream !== stream) return false;
+    if (filters.person && actorOf(row) !== filters.person) return false;
+    if (stream === "repos" && filters.type !== "all" && row.dataset.type !== filters.type) return false;
+    return true;
+  }
+
+  function sortRows() {
+    daySections.forEach(function (section) {
+      var body = section.querySelector("tbody");
+      var dayRows = Array.from(body.querySelectorAll("tr"));
+      if (sort.key) {
+        dayRows.sort(function (a, b) {
+          var leftCell = a.cells[columnIndex[sort.key]];
+          var rightCell = b.cells[columnIndex[sort.key]];
+          var left = sort.key === "stars" ? leftCell.dataset.sortValue : leftCell.textContent.trim();
+          var right = sort.key === "stars" ? rightCell.dataset.sortValue : rightCell.textContent.trim();
+          if (!left) return right ? 1 : 0;
+          if (!right) return -1;
+          var comparison = sort.key === "stars" ? Number(left) - Number(right) : left.localeCompare(right, undefined, { sensitivity: "base" });
+          return comparison * sort.direction;
+        });
+      }
+      dayRows.forEach(function (row) { body.appendChild(row); });
+    });
+  }
+
+  function updateSortHeads() {
+    daysNode.querySelectorAll("th[aria-sort]").forEach(function (th) {
+      var button = th.querySelector("[data-sort]");
+      var active = button.dataset.sort === sort.key;
+      th.setAttribute("aria-sort", active ? (sort.direction === 1 ? "ascending" : "descending") : "none");
+      th.querySelector(".sort-arrow").textContent = active ? (sort.direction === 1 ? "↑" : "↓") : "";
+    });
+  }
+
+  function render() {
+    var streamRows = rows.filter(function (row) { return stream === "all" || row.dataset.stream === stream; });
+    var visibleRows = streamRows.filter(visible);
+    rows.forEach(function (row) { row.hidden = !visible(row); });
+    daySections.forEach(function (section) {
+      var dayRows = Array.from(section.querySelectorAll("tr")).filter(function (row) { return !row.hidden; });
+      section.hidden = dayRows.length === 0;
+      var owners = new Set(dayRows.map(actorOf));
+      var label = stream === "repos" ? "new repo" : stream === "stars" ? "new star" : "update";
+      var relation = stream === "stars" ? "by " : "from ";
+      section.querySelector(".day-count").textContent = dayRows.length + " " + label + (dayRows.length === 1 ? "" : "s") + " " + relation + owners.size + (owners.size === 1 ? " person" : " people");
+    });
+
+    document.getElementById("total-label").textContent = stream === "repos" ? "Repos logged" : stream === "stars" ? "Stars logged" : "Updates logged";
+    total.textContent = streamRows.length;
+    peopleTotal.textContent = new Set(streamRows.map(actorOf)).size;
+    dayTotal.textContent = new Set(streamRows.map(function (row) { return row.closest(".day").dataset.date; })).size;
+    count.textContent = visibleRows.length + " of " + streamRows.length + (stream === "repos" ? " repos" : stream === "stars" ? " stars" : " updates");
+    empty.hidden = visibleRows.length !== 0;
+
+    var repoRows = rows.filter(function (row) { return row.dataset.stream === "repos" && (!filters.person || actorOf(row) === filters.person); });
+    var typeCounts = {
+      all: repoRows.length,
+      source: repoRows.filter(function (row) { return row.dataset.type === "source"; }).length,
+      fork: repoRows.filter(function (row) { return row.dataset.type === "fork"; }).length
+    };
+    chips.hidden = stream !== "repos";
+    if (stream === "repos") {
+      chips.innerHTML = [
+        ["all", "All types"], ["source", "Source repos"], ["fork", "Forks"]
+      ].map(function (entry) {
+        return '<button type="button" class="chip" data-type="' + entry[0] + '" aria-pressed="' + (filters.type === entry[0]) + '">' +
+          entry[1] + '<span class="count">' + typeCounts[entry[0]] + "</span></button>";
+        }).join("");
+    }
+    streamChips.querySelectorAll("[data-stream]").forEach(function (button) {
+      button.setAttribute("aria-pressed", String(button.dataset.stream === stream));
+      var buttonRows = button.dataset.stream === "all" ? rows : rows.filter(function (row) { return row.dataset.stream === button.dataset.stream; });
+      button.querySelector(".count").textContent = buttonRows.length;
+    });
+    sortRows();
+    updateSortHeads();
+  }
+
+  people.addEventListener("change", function (event) { filters.person = event.target.value; render(); });
+  daysNode.addEventListener("click", function (event) {
+    var button = event.target.closest("button[data-sort]");
+    if (!button || !daysNode.contains(button)) return;
+    var key = button.getAttribute("data-sort");
+    if (sort.key === key) sort.direction *= -1;
+    else { sort.key = key; sort.direction = 1; }
+    render();
+  });
+  streamChips.addEventListener("click", function (event) {
+    var button = event.target.closest("[data-stream]");
+    if (!button) return;
+    stream = button.getAttribute("data-stream");
+    filters.person = "";
+    filters.type = "all";
+    updatePeople();
+    render();
+  });
+  chips.addEventListener("click", function (event) {
+    var button = event.target.closest("[data-type]");
+    if (!button) return;
+    filters.type = button.getAttribute("data-type");
+    render();
+  });
+  updatePeople();
+  render();
+})();
+</script>
+</body>
+</html>
