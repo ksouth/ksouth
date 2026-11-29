@@ -14,7 +14,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Read a 1991-95 Jeep's engine computer from a laptop with a $3 Arduino Nano, and let an AI agent do the reading.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-10"
       },
       {
         "owner": "armanckeser",
@@ -27,7 +28,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "Get inspired to make your GitHub Profile stand out! Check out our gallery of Impressive Profile READMEs and take your profile to the next level.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2023-01-22"
       },
       {
         "owner": "armanckeser",
@@ -40,7 +42,8 @@
         "language": "",
         "stars": 0,
         "description": "A curated list of awesome readme tools. ✌",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2021-02-23"
       },
       {
         "owner": "datasets",
@@ -53,7 +56,8 @@
         "language": "HTML",
         "stars": 0,
         "description": "Burned area by country and year, 2002-2025 (satellite-detected, MODIS MCD64A1, via EU JRC GWIS)",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-29"
       },
       {
         "owner": "datasets",
@@ -66,7 +70,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "Greenhouse Gas Emissions from National Inventories (UNFCCC, via OECD)",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-29"
       },
       {
         "owner": "datasets",
@@ -79,7 +84,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "OECD Composite Leading Indicators and Business and Consumer Confidence",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-29"
       },
       {
         "owner": "datasets",
@@ -92,7 +98,8 @@
         "language": "HTML",
         "stars": 0,
         "description": "US Presidential Elections 1789-2024: Electoral College and Popular Vote",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-29"
       },
       {
         "owner": "datasets",
@@ -105,7 +112,8 @@
         "language": "HTML",
         "stars": 0,
         "description": "Water stress, drought and flood risk by country (WRI Aqueduct 4.0 country rankings)",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-29"
       },
       {
         "owner": "djl11",
@@ -118,7 +126,8 @@
         "language": "",
         "stars": 0,
         "description": "A Comprehensive Survey on Continual Learning in Generative Models.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2025-05-20"
       },
       {
         "owner": "erkancamli",
@@ -131,7 +140,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-29"
       },
       {
         "owner": "fendouai",
@@ -144,7 +154,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Awesome-MCP Servers & Clients & Funny things",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2025-03-14"
       },
       {
         "owner": "fendouai",
@@ -157,7 +168,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Curated open-source video editing tools, agent skills and free-to-use assets (footage, music, sound effects, fonts, graphics), each with its license.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-10-17"
       },
       {
         "owner": "fendouai",
@@ -170,7 +182,8 @@
         "language": "Dart",
         "stars": 0,
         "description": "A curated list of useful Generative AI APIs for developers",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2024-04-27"
       },
       {
         "owner": "fendouai",
@@ -183,7 +196,8 @@
         "language": "",
         "stars": 0,
         "description": "A curated list of awesome AI tools, libraries, and resources for developers, researchers, and enthusiasts.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2024-10-17"
       },
       {
         "owner": "fendouai",
@@ -196,7 +210,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Roadmap first free and legal AI resources: courses, books, papers, tools, APIs, labs, and communities, ordered from foundations to agents and RAG. Links verified weekly.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-08-09"
       },
       {
         "owner": "firecrawl",
@@ -209,7 +224,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Find and analyze ads with Firecrawl",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-23"
       },
       {
         "owner": "firecrawl",
@@ -222,7 +238,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Weekly GEO list: Profound newly cited pages, read with Firecrawl, ranked with Firecrawl Alexandria. Public so the Profound collab guide can link to it.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "gijzelaerr",
@@ -235,7 +252,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "Maintained fork of pb64-lean/tls13-lean (archived): TLS 1.3 for Lean 4 over HACL*, with Lake builds, AES-GCM and the exporter planned",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-08-02"
       },
       {
         "owner": "hamelsmu",
@@ -248,7 +266,8 @@
         "language": "HTML",
         "stars": 4,
         "description": "A six-fighter browser game set at four data and AI conferences. Play offline or host a multiplayer room.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-28"
       },
       {
         "owner": "janbam",
@@ -261,7 +280,8 @@
         "language": "",
         "stars": 0,
         "description": "A field guide and experimental toolkit for preserving companion continuity across model migrations.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-28"
       },
       {
         "owner": "jkennedyvz",
@@ -274,7 +294,8 @@
         "language": "Go",
         "stars": 0,
         "description": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-10-08"
       },
       {
         "owner": "karenanndonnachie",
@@ -287,7 +308,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Self-hosted, file-first personal AI assistant built on Pi. Local memory, projects, automations, MCP and encrypted backups.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-19"
       },
       {
         "owner": "khenzarr",
@@ -300,7 +322,8 @@
         "language": "Shell",
         "stars": 1,
         "description": "",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "kpeez",
@@ -313,7 +336,8 @@
         "language": "HTML",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2016-07-27"
       },
       {
         "owner": "kpeez",
@@ -326,7 +350,8 @@
         "language": "Nushell",
         "stars": 0,
         "description": "Dotfiles for macOS and Linux, set up and kept in sync with mise",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-27"
       },
       {
         "owner": "marwahaha",
@@ -339,7 +364,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Use leftover Claude weekly allowance to auto-prove open Prove2me claims in the cloud",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-10-06"
       },
       {
         "owner": "mathiasbynens",
@@ -352,7 +378,8 @@
         "language": "Lean",
         "stars": 0,
         "description": "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the Lean community.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-20"
       },
       {
         "owner": "mccalpink",
@@ -365,7 +392,8 @@
         "language": "Python",
         "stars": 0,
         "description": "FastAPI pagination 📖 ",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2020-11-06"
       },
       {
         "owner": "mccalpink",
@@ -378,7 +406,8 @@
         "language": "Python",
         "stars": 0,
         "description": "A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex, DSH), backed by Markdown and Milvus.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-02-09"
       },
       {
         "owner": "mccalpink",
@@ -391,7 +420,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "An executable specification language  with delightful tooling based on the temporal logic of actions (TLA)",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2021-05-28"
       },
       {
         "owner": "mccalpink",
@@ -404,7 +434,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "An implementation of a Signal K central server for boats.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2014-07-11"
       },
       {
         "owner": "mvanhorn",
@@ -417,7 +448,8 @@
         "language": "Elixir",
         "stars": 0,
         "description": "Elixir implementation of a LangChain style framework that lets Elixir projects integrate with and leverage LLMs.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2023-07-12"
       },
       {
         "owner": "mvanhorn",
@@ -430,7 +462,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-06-26"
       },
       {
         "owner": "mvanhorn",
@@ -443,7 +476,8 @@
         "language": "Go",
         "stars": 0,
         "description": "smart charging ☀️🚘",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2019-12-06"
       },
       {
         "owner": "mvanhorn",
@@ -456,7 +490,8 @@
         "language": "Python",
         "stars": 0,
         "description": "Offline knowledge AI, maps and videos for survival and rebuilding",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-12"
       },
       {
         "owner": "mvanhorn",
@@ -469,7 +504,8 @@
         "language": "Go",
         "stars": 0,
         "description": "Create beautiful applications using Go",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2018-12-15"
       },
       {
         "owner": "obra",
@@ -482,7 +518,8 @@
         "language": "Go",
         "stars": 6,
         "description": "A fast, self-hosted RSS/Atom feed reader with AI story clustering, neutral briefings, and prompt-driven topic streams.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-28"
       },
       {
         "owner": "obra",
@@ -495,7 +532,8 @@
         "language": "C",
         "stars": 0,
         "description": "EPDiy is a driver board for affordable e-Paper (or E-ink) displays.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-10-31"
       },
       {
         "owner": "obra",
@@ -508,7 +546,8 @@
         "language": "C++",
         "stars": 0,
         "description": "A hardware-independent SDK for building e-paper reader firmware.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-06-03"
       },
       {
         "owner": "PhialsBasement",
@@ -521,7 +560,8 @@
         "language": "C",
         "stars": 0,
         "description": "GTA VI PS5 patches that make it play more like GTA: forced low-good ending, max criminal profile, no weapon spread",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-29"
       },
       {
         "owner": "RichardLitt",
@@ -534,7 +574,8 @@
         "language": "",
         "stars": 0,
         "description": "GitHub action to check author matches between an openjournals paper and the archived software",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "ryanrhughes",
@@ -547,7 +588,8 @@
         "language": "QML",
         "stars": 1,
         "description": "A Linux app for Rex",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-25"
       },
       {
         "owner": "ShalyX",
@@ -560,7 +602,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "Esvane - an Even Realities G2 companion for Binance Spot Testnet and source-linked Telegram signals.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-28"
       },
       {
         "owner": "ShalyX",
@@ -573,7 +616,8 @@
         "language": "JavaScript",
         "stars": 0,
         "description": "Telegraph Season II Evaluators entry: local-first evaluation material QA and readiness evidence.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-29"
       },
       {
         "owner": "transferable-samplers",
@@ -586,7 +630,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-28"
       },
       {
         "owner": "upstash",
@@ -599,7 +644,8 @@
         "language": "TypeScript",
         "stars": 1,
         "description": "Paste an arXiv link, get a 90-second narrated explainer animation. Built on Upstash Box, QStash, Redis and Blob.",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-26"
       },
       {
         "owner": "upstash",
@@ -612,7 +658,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-24"
       },
       {
         "owner": "WhymustIhaveaname",
@@ -625,7 +672,8 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "MCP server that lets coding agents report to and ask a human over Telegram or Slack",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-29"
       },
       {
         "owner": "yashsinghcodes",
@@ -638,7 +686,8 @@
         "language": "Python",
         "stars": 0,
         "description": "",
-        "first_seen": "2026-11-29"
+        "first_seen": "2026-11-29",
+        "created_at": "2026-11-27"
       }
     ]
   },
