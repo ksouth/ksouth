@@ -295,6 +295,130 @@
     "name_with_owner": "ksouth/claude-plugins-official",
     "first_seen": null
   },
+  "R_kgDOV_0JZQ": {
+    "name_with_owner": "ksouth/opencode",
+    "first_seen": null
+  },
+  "R_kgDOV_20cQ": {
+    "name_with_owner": "ksouth/mempalace",
+    "first_seen": null
+  },
+  "R_kgDOV_22LA": {
+    "name_with_owner": "ksouth/last30days-skill",
+    "first_seen": null
+  },
+  "R_kgDOV_24ZQ": {
+    "name_with_owner": "ksouth/jarvis",
+    "first_seen": null
+  },
+  "R_kgDOV_266A": {
+    "name_with_owner": "ksouth/clipai",
+    "first_seen": null
+  },
+  "R_kgDOV_2pFQ": {
+    "name_with_owner": "ksouth/agent-skills2",
+    "first_seen": null
+  },
+  "R_kgDOV_2qqg": {
+    "name_with_owner": "ksouth/clarity",
+    "first_seen": null
+  },
+  "R_kgDOV_2sLA": {
+    "name_with_owner": "ksouth/factory",
+    "first_seen": null
+  },
+  "R_kgDOV_2tpg": {
+    "name_with_owner": "ksouth/agent-engineer",
+    "first_seen": null
+  },
+  "R_kgDOV_2wbA": {
+    "name_with_owner": "ksouth/adverse",
+    "first_seen": null
+  },
+  "R_kgDOV_2xqA": {
+    "name_with_owner": "ksouth/agent-house",
+    "first_seen": null
+  },
+  "R_kgDOV_2y0w": {
+    "name_with_owner": "ksouth/agentic-seo",
+    "first_seen": null
+  },
+  "R_kgDOV_3aEw": {
+    "name_with_owner": "ksouth/superpowers",
+    "first_seen": null
+  },
+  "R_kgDOV_3bYQ": {
+    "name_with_owner": "ksouth/context7",
+    "first_seen": null
+  },
+  "R_kgDOV_3ezA": {
+    "name_with_owner": "ksouth/gstack",
+    "first_seen": null
+  },
+  "R_kgDOV_3F1g": {
+    "name_with_owner": "ksouth/git2txt",
+    "first_seen": null
+  },
+  "R_kgDOV_3g2Q": {
+    "name_with_owner": "ksouth/agentsclaude",
+    "first_seen": null
+  },
+  "R_kgDOV_3HCA": {
+    "name_with_owner": "ksouth/starter",
+    "first_seen": null
+  },
+  "R_kgDOV_3J7w": {
+    "name_with_owner": "ksouth/security-audit-skill",
+    "first_seen": null
+  },
+  "R_kgDOV_3joQ": {
+    "name_with_owner": "ksouth/claude-code-templates",
+    "first_seen": null
+  },
+  "R_kgDOV_3Mig": {
+    "name_with_owner": "ksouth/obsidian-skills",
+    "first_seen": null
+  },
+  "R_kgDOV_3nQw": {
+    "name_with_owner": "ksouth/claude-code-security-review",
+    "first_seen": null
+  },
+  "R_kgDOV_3orQ": {
+    "name_with_owner": "ksouth/github-mcp-server",
+    "first_seen": null
+  },
+  "R_kgDOV_3OVg": {
+    "name_with_owner": "ksouth/elephant-goldfish-model",
+    "first_seen": null
+  },
+  "R_kgDOV_3p1w": {
+    "name_with_owner": "ksouth/training-kit",
+    "first_seen": null
+  },
+  "R_kgDOV_3r_g": {
+    "name_with_owner": "ksouth/gh-aw",
+    "first_seen": null
+  },
+  "R_kgDOV_3uLA": {
+    "name_with_owner": "ksouth/agentfinder-catalog",
+    "first_seen": null
+  },
+  "R_kgDOV_3vvw": {
+    "name_with_owner": "ksouth/gh-aw-mcpg",
+    "first_seen": null
+  },
+  "R_kgDOV_3Wxg": {
+    "name_with_owner": "ksouth/SocialMediaIntel",
+    "first_seen": null
+  },
+  "R_kgDOV_5EPQ": {
+    "name_with_owner": "ksouth/r4psych",
+    "first_seen": null
+  },
+  "R_kgDOV_X2Cw": {
+    "name_with_owner": "ksouth/recon",
+    "first_seen": null
+  },
   "R_kgDOV2IqOQ": {
     "name_with_owner": "ksouth/alpoge-rh-replay",
     "first_seen": null
@@ -1057,6 +1181,10 @@
   },
   "R_kgDOVx8bTA": {
     "name_with_owner": "ksouth/spaceship",
+    "first_seen": null
+  },
+  "R_kgDOWAHcWg": {
+    "name_with_owner": "ksouth/scudbot",
     "first_seen": null
   }
 }
