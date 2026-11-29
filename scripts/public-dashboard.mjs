@@ -718,7 +718,7 @@ async function main() {
   fs.writeFileSync(OUT_HTML, html);
 
   log(
-    `Wrote docs/index.html (${rows.length} repos, ${follows.length} followed), docs/data/summary.json, ` +
+    `Wrote docs/repos/index.html (${rows.length} repos, ${follows.length} followed), docs/data/summary.json, ` +
       `and docs/data/history.json (${historyUpdate.history.reduce((sum, day) => sum + day.items.length, 0)} logged, ` +
       `${historyUpdate.newCount} new today${historyUpdate.changed ? '' : ', unchanged'}); ` +
       `docs/data/star-history.json (${starUpdate.history.reduce((sum, day) => sum + day.items.length, 0)} logged, ` +
