@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="feed-layout-version" content="9">
+<meta name="feed-layout-version" content="10">
 <title>Things people I follow make and star – by @ksouth – 2026-11-20 to 2026-11-26</title>
 <style>
   :root {
@@ -41,12 +41,13 @@
   }
   main { max-width: 900px; margin: 0 auto; padding: 28px 20px 56px; }
   header { padding-bottom: 15px; border-bottom: 1px solid var(--strong); }
-  h1 { margin: 0 0 3px; font-size: 23px; font-weight: 600; line-height: 1.2; text-align: left; }
-  .page-range { display: block; margin-top: 4px; color: var(--muted); font-size: 13px; font-weight: 500; text-align: left; }
+  h1 { margin: 0 0 15px; font-size: 23px; font-weight: 600; line-height: 1.2; text-align: left; }
+  .page-range { display: block; margin-top: 15px; color: var(--muted); font-size: 13px; font-weight: 500; text-align: left; }
   h1 a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--strong); }
   h2 { margin: 0; font-size: 13px; font-weight: 600; }
   p { margin: 0; }
   .meta { color: var(--muted); font-size: 12px; text-align: left; }
+  .meta + .meta { margin-top: 15px; }
   .meta a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent); }
   .stats { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--strong); }
   .stat { padding: 13px 14px 13px 0; }
@@ -54,13 +55,13 @@
   .label { color: var(--muted); font-size: 10px; text-transform: uppercase; letter-spacing: .06em; }
   .value { margin-top: 2px; font-size: 21px; font-weight: 500; }
   .controls { display: grid; gap: 9px; padding: 16px 0 12px; }
-  .row { display: flex; gap: 8px; flex-wrap: wrap; }
-  input[type="search"], select {
+  .controls > .view-buttons + input[type="search"] { margin-top: 3px; }
+  input[type="search"] {
+    width: 100%; min-width: 0;
     min-height: 30px; padding: 5px 7px; border: 1px solid var(--strong); border-radius: 3px;
     background: var(--field); color: var(--fg); font: inherit; font-size: 12.5px;
   }
-  input[type="search"] { flex: 1 1 260px; min-width: 0; }
-  input[type="search"]:focus, select:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  input[type="search"]:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
   .view-buttons, .chips { display: flex; flex-wrap: wrap; gap: 6px; }
   .view-button {
     min-height: 36px; padding: 7px 12px; border: 1px solid var(--strong); border-radius: 0; cursor: pointer;
@@ -75,7 +76,7 @@
   .chip .count { margin-left: 4px; opacity: .65; }
   .result-count { color: var(--muted); font-size: 12px; }
   .day { padding-top: 17px; margin-top: 6px; border-top: 1px solid var(--strong); scroll-margin-top: 14px; }
-  .day-head { display: flex; align-items: baseline; gap: 9px; margin-bottom: 3px; }
+  .day-head { display: flex; align-items: baseline; gap: 9px; margin-bottom: 6px; }
   .day-head h2 { color: var(--accent); font-size: 23px; font-weight: 600; line-height: 1.2; }
   .day-count { color: var(--muted); font-size: 12px; }
   .table-wrap { overflow-x: auto; }
@@ -98,10 +99,10 @@
   .day-table td:nth-child(n+3) { color: var(--muted); }
   .day-table td:nth-child(3) a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--strong); }
   .day-table td:nth-child(3) a:hover { border-bottom-color: var(--fg); }
-  .day-table th:nth-child(4), .day-table td:nth-child(4), .day-table th:nth-child(5), .day-table td:nth-child(5) { text-align: center; }
+  .day-table th:nth-child(3), .day-table td:nth-child(3), .day-table th:nth-child(4), .day-table td:nth-child(4), .day-table th:nth-child(5), .day-table td:nth-child(5) { text-align: center; }
   .day-table th:nth-child(5), .day-table td:nth-child(5), .day-table th:nth-child(6), .day-table td:nth-child(6) { white-space: nowrap; overflow-wrap: normal; }
   .day-table th:nth-child(6), .day-table td:nth-child(6) { text-align: right; }
-  .day-table th:nth-child(4) .sort-button, .day-table th:nth-child(5) .sort-button { justify-content: center; text-align: center; }
+  .day-table th:nth-child(3) .sort-button, .day-table th:nth-child(4) .sort-button, .day-table th:nth-child(5) .sort-button { justify-content: center; text-align: center; }
   .day-table th:nth-child(6) .sort-button { justify-content: flex-end; text-align: right; }
   .sort-button { all: unset; display: inline-flex; align-items: center; justify-content: flex-start; gap: 4px; width: 100%; cursor: pointer; text-align: left; }
   .sort-button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -133,7 +134,7 @@
   <section class="stats" aria-label="History totals">
     <div class="stat"><div class="label" id="total-label">Updates logged</div><div class="value" id="total-items">—</div></div>
     <div class="stat"><div class="label">People</div><div class="value" id="total-people">—</div></div>
-    <div class="stat"><div class="label">Days with news</div><div class="value" id="total-days">—</div></div>
+    <div class="stat"><div class="label">Stars logged</div><div class="value">9,961,479 ★</div></div>
   </section>
 
   <section class="controls" aria-label="Filter the history">
@@ -142,10 +143,7 @@
       <button type="button" class="view-button" data-stream="repos" aria-pressed="false">View Repos <span class="count">410</span></button>
       <button type="button" class="view-button" data-stream="stars" aria-pressed="false">View Stars <span class="count">909</span></button>
     </div>
-    <div class="row">
-      <input type="search" id="search" placeholder="Search repo name, owner/user, language, or description" aria-label="Search repo name, owner or user, language, or description">
-
-    </div>
+    <input type="search" id="search" placeholder="Search repo name, owner/user, language, or description" aria-label="Search repo name, owner or user, language, or description">
     <div class="chips" id="type-chips" role="group" aria-label="Filter by repo type"></div>
     <p class="result-count" id="result-count"></p>
   </section>
@@ -168,8 +166,6 @@
   var daySections = Array.from(daysNode.querySelectorAll(".day"));
   var total = document.getElementById("total-items");
   var peopleTotal = document.getElementById("total-people");
-  var dayTotal = document.getElementById("total-days");
-
   var search = document.getElementById("search");
   var count = document.getElementById("result-count");
   var chips = document.getElementById("type-chips");
@@ -182,8 +178,6 @@
     });
   }
 
-
-
   function actorOf(row) { return row.cells[0].textContent.trim(); }
 
   function matchesSearch(row) {
@@ -194,7 +188,6 @@
 
   function visible(row) {
     if (stream !== "all" && row.dataset.stream !== stream) return false;
-
     if (stream === "repos" && filters.type !== "all" && row.dataset.type !== filters.type) return false;
     return matchesSearch(row);
   }
@@ -250,7 +243,6 @@
     document.getElementById("total-label").textContent = stream === "repos" ? "Repos logged" : stream === "stars" ? "Stars logged" : "Updates logged";
     total.textContent = streamRows.length;
     peopleTotal.textContent = new Set(streamRows.map(actorOf)).size;
-    dayTotal.textContent = new Set(streamRows.map(function (row) { return row.closest(".day").dataset.date; })).size;
     count.textContent = visibleRows.length + " of " + streamRows.length + (stream === "repos" ? " repos" : stream === "stars" ? " stars" : " updates");
     empty.hidden = visibleRows.length !== 0;
 
@@ -278,7 +270,6 @@
     updateSortHeads();
   }
 
-
   search.addEventListener("input", function (event) { filters.search = event.target.value.trim().toLocaleLowerCase(); render(); });
   daysNode.addEventListener("click", function (event) {
     var button = event.target.closest("button[data-sort]");
@@ -295,7 +286,6 @@
     var button = event.target.closest("[data-stream]");
     if (!button) return;
     stream = button.getAttribute("data-stream");
-
     filters.type = "all";
     render();
   });
@@ -305,7 +295,6 @@
     filters.type = button.getAttribute("data-type");
     render();
   });
-
   render();
 })();
 </script>

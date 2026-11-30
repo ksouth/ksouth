@@ -41,12 +41,13 @@
   }
   main { max-width: 900px; margin: 0 auto; padding: 28px 20px 56px; }
   header { padding-bottom: 15px; border-bottom: 1px solid var(--strong); }
-  h1 { margin: 0 0 3px; font-size: 23px; font-weight: 600; line-height: 1.2; text-align: left; }
-  .page-range { display: block; margin-top: 4px; color: var(--muted); font-size: 13px; font-weight: 500; text-align: left; }
+  h1 { margin: 0 0 15px; font-size: 23px; font-weight: 600; line-height: 1.2; text-align: left; }
+  .page-range { display: block; margin-top: 15px; color: var(--muted); font-size: 13px; font-weight: 500; text-align: left; }
   h1 a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--strong); }
   h2 { margin: 0; font-size: 13px; font-weight: 600; }
   p { margin: 0; }
   .meta { color: var(--muted); font-size: 12px; text-align: left; }
+  .meta + .meta { margin-top: 15px; }
   .meta a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent); }
   .stats { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--strong); }
   .stat { padding: 13px 14px 13px 0; }
@@ -54,6 +55,7 @@
   .label { color: var(--muted); font-size: 10px; text-transform: uppercase; letter-spacing: .06em; }
   .value { margin-top: 2px; font-size: 21px; font-weight: 500; }
   .controls { display: grid; gap: 9px; padding: 16px 0 12px; }
+  .controls > .view-buttons + input[type="search"] { margin-top: 3px; }
   input[type="search"] {
     width: 100%; min-width: 0;
     min-height: 30px; padding: 5px 7px; border: 1px solid var(--strong); border-radius: 3px;
@@ -74,7 +76,7 @@
   .chip .count { margin-left: 4px; opacity: .65; }
   .result-count { color: var(--muted); font-size: 12px; }
   .day { padding-top: 17px; margin-top: 6px; border-top: 1px solid var(--strong); scroll-margin-top: 14px; }
-  .day-head { display: flex; align-items: baseline; gap: 9px; margin-bottom: 3px; }
+  .day-head { display: flex; align-items: baseline; gap: 9px; margin-bottom: 6px; }
   .day-head h2 { color: var(--accent); font-size: 23px; font-weight: 600; line-height: 1.2; }
   .day-count { color: var(--muted); font-size: 12px; }
   .table-wrap { overflow-x: auto; }
@@ -97,10 +99,10 @@
   .day-table td:nth-child(n+3) { color: var(--muted); }
   .day-table td:nth-child(3) a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--strong); }
   .day-table td:nth-child(3) a:hover { border-bottom-color: var(--fg); }
-  .day-table th:nth-child(4), .day-table td:nth-child(4), .day-table th:nth-child(5), .day-table td:nth-child(5) { text-align: center; }
+  .day-table th:nth-child(3), .day-table td:nth-child(3), .day-table th:nth-child(4), .day-table td:nth-child(4), .day-table th:nth-child(5), .day-table td:nth-child(5) { text-align: center; }
   .day-table th:nth-child(5), .day-table td:nth-child(5), .day-table th:nth-child(6), .day-table td:nth-child(6) { white-space: nowrap; overflow-wrap: normal; }
   .day-table th:nth-child(6), .day-table td:nth-child(6) { text-align: right; }
-  .day-table th:nth-child(4) .sort-button, .day-table th:nth-child(5) .sort-button { justify-content: center; text-align: center; }
+  .day-table th:nth-child(3) .sort-button, .day-table th:nth-child(4) .sort-button, .day-table th:nth-child(5) .sort-button { justify-content: center; text-align: center; }
   .day-table th:nth-child(6) .sort-button { justify-content: flex-end; text-align: right; }
   .sort-button { all: unset; display: inline-flex; align-items: center; justify-content: flex-start; gap: 4px; width: 100%; cursor: pointer; text-align: left; }
   .sort-button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -132,7 +134,7 @@ __PAGE_NAV__
   <section class="stats" aria-label="History totals">
     <div class="stat"><div class="label" id="total-label">Updates logged</div><div class="value" id="total-items">—</div></div>
     <div class="stat"><div class="label">People</div><div class="value" id="total-people">—</div></div>
-    <div class="stat"><div class="label">Days with news</div><div class="value" id="total-days">—</div></div>
+    <div class="stat"><div class="label">Stars logged</div><div class="value">__TOTAL_STARS__ ★</div></div>
   </section>
 
   <section class="controls" aria-label="Filter the history">
@@ -164,7 +166,6 @@ __PAGE_NAV__
   var daySections = Array.from(daysNode.querySelectorAll(".day"));
   var total = document.getElementById("total-items");
   var peopleTotal = document.getElementById("total-people");
-  var dayTotal = document.getElementById("total-days");
   var search = document.getElementById("search");
   var count = document.getElementById("result-count");
   var chips = document.getElementById("type-chips");
@@ -242,7 +243,6 @@ __PAGE_NAV__
     document.getElementById("total-label").textContent = stream === "repos" ? "Repos logged" : stream === "stars" ? "Stars logged" : "Updates logged";
     total.textContent = streamRows.length;
     peopleTotal.textContent = new Set(streamRows.map(actorOf)).size;
-    dayTotal.textContent = new Set(streamRows.map(function (row) { return row.closest(".day").dataset.date; })).size;
     count.textContent = visibleRows.length + " of " + streamRows.length + (stream === "repos" ? " repos" : stream === "stars" ? " stars" : " updates");
     empty.hidden = visibleRows.length !== 0;
 

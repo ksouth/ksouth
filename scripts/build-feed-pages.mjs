@@ -8,7 +8,7 @@ const OUTPUT_DIR = path.join(ROOT, 'docs', 'repos', 'feed');
 const TEMPLATE_PATH = path.join(ROOT, 'scripts', 'feed.template.html');
 const ARCHIVE_TEMPLATE_PATH = path.join(ROOT, 'scripts', 'feed-archive.template.html');
 const TIME_ZONE = 'Australia/Melbourne';
-const FEED_LAYOUT_VERSION = 9;
+const FEED_LAYOUT_VERSION = 10;
 const MAX_ROWS = 1700;
 const MAX_BYTES = 650_000;
 
@@ -121,6 +121,7 @@ function buildHtml({ title, range, nav, archiveLink, dashboardLink, records }) {
   const template = fs.readFileSync(TEMPLATE_PATH, 'utf8');
   const repoCount = records.filter((record) => record.stream === 'repos').length;
   const starCount = records.length - repoCount;
+  const totalStars = records.reduce((total, record) => total + starsOf(record), 0);
   let lastBytes = 0;
   for (const descriptionLimit of [0, 180, 120, 80, 40, 20]) {
     const html = template
@@ -131,6 +132,7 @@ function buildHtml({ title, range, nav, archiveLink, dashboardLink, records }) {
       .replaceAll('__COUNT_ALL__', String(records.length))
       .replaceAll('__COUNT_REPOS__', String(repoCount))
       .replaceAll('__COUNT_STARS__', String(starCount))
+      .replaceAll('__TOTAL_STARS__', totalStars.toLocaleString('en-AU'))
       .replaceAll('__ARCHIVE_LINK__', archiveLink)
       .replaceAll('__DASHBOARD_LINK__', dashboardLink)
       .replaceAll('__DAY_SECTIONS__', renderDays(records, descriptionLimit));
