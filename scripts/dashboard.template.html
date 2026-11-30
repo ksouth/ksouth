@@ -14,7 +14,6 @@
     --accent: #0000C8;
     --chip-on-bg: #111111;
     --chip-on-fg: #ffffff;
-    --bar: #5c5c5c;
     --field-bg: #fafafa;
   }
   @media (prefers-color-scheme: dark) {
@@ -27,7 +26,6 @@
       --accent: #1800F8;
       --chip-on-bg: #e9e9e9;
       --chip-on-fg: #111111;
-      --bar: #8c8c8c;
       --field-bg: #161616;
     }
   }
@@ -41,39 +39,35 @@
     font-variant-numeric: tabular-nums;
   }
   main { max-width: 1080px; margin: 0 auto; padding: 28px 20px 56px; }
-  h1 { font-size: 15px; font-weight: 600; margin: 0 0 3px; letter-spacing: 0.01em; }
-  h1 a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent); }
-  h2 { font-size: 12px; font-weight: 600; margin: 0 0 2px; text-transform: uppercase; letter-spacing: 0.06em; }
-  h2 .h2-note { color: var(--muted); font-weight: 400; text-transform: none; letter-spacing: 0; margin-left: 6px; }
-  .meta { margin: 0; color: var(--muted); font-size: 12px; }
+  h1 { font-size: 23px; font-weight: 600; line-height: 1.2; margin: 0 0 15px; text-align: left; }
+  h1 a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--rule-strong); }
+  h2 { font-size: 13px; font-weight: 600; line-height: 1.2; margin: 0; }
+  h2 .h2-note { color: var(--muted); font-size: 12px; font-weight: 400; text-transform: none; letter-spacing: 0; margin-left: 9px; }
+  .meta { margin: 0; color: var(--muted); font-size: 12px; text-align: left; }
+  .meta + .meta { margin-top: 15px; }
+  .page-range { color: var(--muted); font-size: 13px; font-weight: 500; line-height: 1.2; }
   .meta a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent); }
-  header { padding-bottom: 16px; border-bottom: 1px solid var(--rule-strong); }
+  header { padding-bottom: 15px; border-bottom: 1px solid var(--rule-strong); }
 
   .tiles { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--rule-strong); }
-  .tile { padding: 14px 14px 14px 0; }
+  .tile { padding: 13px 14px 13px 0; }
   .tile + .tile { border-left: 1px solid var(--rule); padding-left: 14px; }
-  .tile .label { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; }
-  .tile .value { font-size: 22px; font-weight: 500; margin-top: 2px; }
+  .tile .label { color: var(--muted); font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; }
+  .tile .value { font-size: 21px; font-weight: 500; margin-top: 2px; }
 
-  .charts { display: grid; grid-template-columns: 1fr; gap: 28px; padding: 18px 0; border-bottom: 1px solid var(--rule-strong); }
-  figure { margin: 0; min-width: 0; }
-  figcaption { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 8px; }
-  .chart svg { display: block; width: 100%; height: auto; }
-  .chart text { fill: var(--muted); font-size: 10px; }
-  .chart .value-text { fill: var(--fg); }
+  section.block { padding: 16px 0 0; }
+  section.block + section.block { margin-top: 6px; padding-top: 17px; border-top: 1px solid var(--rule-strong); }
+  .section-head { margin-bottom: 6px; }
+  .section-head h2 { color: var(--accent); font-size: 23px; font-weight: 600; line-height: 1.2; }
+  .section-head .meta { margin-top: 15px; }
 
-  section.block { padding: 20px 0 0; }
-  section.block + section.block { margin-top: 22px; border-top: 1px solid var(--rule-strong); }
-  .section-head { margin-bottom: 12px; }
-
-  .controls { display: grid; gap: 10px; }
-  .search-row { display: flex; gap: 10px; flex-wrap: wrap; }
-  input[type="search"], select {
-    font: inherit; font-size: 12.5px; color: var(--fg); background: var(--field-bg);
-    border: 1px solid var(--rule-strong); border-radius: 3px; padding: 5px 7px;
+  .controls { display: grid; gap: 9px; padding: 16px 0 12px; }
+  .search-row { display: flex; flex-wrap: wrap; }
+  input[type="search"] {
+    flex: 1 1 260px; min-width: 0; min-height: 30px; padding: 5px 7px; border: 1px solid var(--rule-strong); border-radius: 3px;
+    background: var(--field-bg); color: var(--fg); font: inherit; font-size: 12.5px;
   }
-  input[type="search"] { flex: 1 1 260px; min-width: 0; }
-  input[type="search"]:focus, select:focus, button:focus-visible {
+  input[type="search"]:focus, button:focus-visible {
     outline: 2px solid var(--accent); outline-offset: 1px;
   }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -85,23 +79,34 @@
   .chip .n { color: inherit; opacity: 0.65; margin-left: 4px; }
   .tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
   label.toggle { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; cursor: pointer; color: var(--fg); }
-  .count { margin: 10px 0 0; color: var(--muted); font-size: 12px; }
+  .count { margin: 0; color: var(--muted); font-size: 12px; }
 
   .table-wrap { overflow-x: auto; }
-  table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 12px; }
-  th, td { text-align: left; padding: 7px 10px 7px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
-  th { font-weight: 500; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); border-bottom: 1px solid var(--rule-strong); white-space: nowrap; }
+  table { width: 100%; border-collapse: collapse; margin-top: 0; font-size: 12.5px; }
+  th, td { text-align: left; padding: 8px 8px 8px 0; border-bottom: 1px solid var(--rule); vertical-align: top; overflow-wrap: anywhere; }
+  th { font-weight: 500; font-size: 10px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); border-bottom: 1px solid var(--rule-strong); white-space: nowrap; }
   th button {
-    font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer;
-    text-transform: inherit; letter-spacing: inherit; white-space: nowrap;
+    all: unset; display: inline-flex; align-items: center; justify-content: flex-start; gap: 4px; width: 100%; cursor: pointer; text-align: left;
   }
-  th button .arrow { opacity: 0.85; margin-left: 4px; }
+  th.num button { justify-content: flex-end; text-align: right; }
+  th.col-lang button, th.col-stars button { justify-content: center; text-align: center; }
+  th button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  th button .arrow { color: var(--accent); font-size: 9px; }
   th button:hover { color: var(--fg); }
   td.num, th.num { text-align: right; }
-  .name { font-size: 16px; font-weight: 600; word-break: break-word; }
+  #repos-table th.col-lang, #repos-table td.col-lang,
+  #repos-table th.col-stars, #repos-table td.col-stars,
+  #following-table th.col-lang, #following-table td.col-lang,
+  #following-table th.col-stars, #following-table td.col-stars { text-align: center; }
+  #repos-table th:nth-child(4), #repos-table td:nth-child(4),
+  #repos-table th:nth-child(5), #repos-table td:nth-child(5),
+  #following-table th:nth-child(6), #following-table td:nth-child(6) { text-align: right; }
+  #repos-table th:nth-child(4) button, #repos-table th:nth-child(5) button,
+  #following-table th:nth-child(6) button { justify-content: flex-end; text-align: right; }
+  .name { font-size: 14px; font-weight: 600; word-break: break-word; }
   .name a { color: var(--fg); text-decoration: none; border-bottom: 1px solid var(--rule-strong); }
   .name a:hover { border-bottom-color: var(--fg); }
-  .sub { color: var(--muted); font-size: 11.5px; margin-top: 2px; overflow-wrap: anywhere; }
+  .sub { color: var(--muted); font-size: 12px; margin-top: 3px; overflow-wrap: anywhere; }
   .sub a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--rule-strong); }
   .badge {
     font-size: 9.5px; font-weight: 600; letter-spacing: 0.06em; color: var(--accent);
@@ -111,17 +116,19 @@
   .muted { color: var(--muted); }
   .empty { padding: 20px 0; color: var(--muted); }
   .empty button { font: inherit; color: var(--fg); background: none; border: 0; border-bottom: 1px solid var(--rule-strong); cursor: pointer; padding: 0; }
-  footer { margin-top: 26px; padding-top: 12px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 11.5px; }
+  footer { margin-top: 24px; padding-top: 12px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 11px; }
 
   @media (max-width: 720px) {
-    main { padding: 20px 14px 44px; }
+    main { padding: 20px 14px 40px; }
     .tiles { grid-template-columns: 1fr 1fr; }
     .tile { padding: 12px 12px 12px 0; border-left: 0 !important; }
     .tile:nth-child(even) { border-left: 1px solid var(--rule) !important; padding-left: 12px; }
     .tile:nth-child(n+3) { border-top: 1px solid var(--rule); }
-    .charts { grid-template-columns: 1fr; gap: 20px; }
     .col-lang, .col-stars { display: none; }
-    th, td { padding-right: 8px; }
+    h1, .section-head h2 { font-size: 21px; }
+    th, td { padding-right: 5px; font-size: 11.5px; }
+    th { font-size: 9px; }
+    .name { font-size: 13px; }
   }
 </style>
 </head>
@@ -129,7 +136,7 @@
 <main>
   <header>
     <h1>Repo inventory — <a href="https://github.com/ksouth">@ksouth</a></h1>
-    <p class="meta">Generated <span id="generated">…</span> (Australia/Melbourne)</p>
+    <p class="meta page-range">Generated <span id="generated">…</span> (Australia/Melbourne)</p>
     <p class="meta"><a href="lists/">Browse star lists →</a></p>
     <p class="meta"><a href="https://ksouth.github.io/ksouth/repos/feed/">Following feed →</a></p>
     <p class="meta"><span class="badge" title="First seen by this collector within the last 24 hours">NEW</span> First seen by this collector within the last 24 hours.</p>
@@ -141,13 +148,6 @@
     <div class="tile"><div class="label">Pushed to, last 30 days</div><div class="value" id="t-active">—</div></div>
   </section>
 
-  <section class="charts" aria-label="Charts">
-    <figure>
-      <figcaption>Repositories created per year</figcaption>
-      <div class="chart" id="chart-years"></div>
-    </figure>
-  </section>
-
   <section class="block" aria-label="All repositories">
     <div class="controls">
       <div class="search-row">
@@ -155,7 +155,6 @@
       </div>
       <div class="chips" role="group" aria-label="Repository kind" id="chips"></div>
       <div class="tools">
-        <select id="language" aria-label="Language"></select>
         <label class="toggle"><input type="checkbox" id="newonly"> New only (24 hours)</label>
       </div>
       <p class="count" id="count"></p>
@@ -367,7 +366,6 @@ const DATA = __DATA__;
     },
     searchText: function (r) { return (r.n + " " + (r.source_owner || "") + " " + (r.d || "") + " " + (r.t || "")).toLowerCase(); },
     extraFilter: function (r) {
-      if (filters.language !== "any" && (r.l || "(no language)") !== filters.language) return false;
       if (filters.newOnly && !r.isNew) return false;
       return true;
     },
@@ -431,28 +429,7 @@ const DATA = __DATA__;
     }
   });
 
-  var filters = { language: "any", newOnly: false };
-
-  function svgYears() {
-    var counts = {};
-    rows.forEach(function (r) {
-      var y = r.c ? r.c.slice(0, 4) : "—";
-      counts[y] = (counts[y] || 0) + 1;
-    });
-    var entries = Object.keys(counts).sort().map(function (y) { return [y, counts[y]]; });
-    var max = entries.reduce(function (m, e) { return Math.max(m, e[1]); }, 1);
-    var W = 520, H = 150, top = 14, base = H - 24, gap = 8;
-    var barW = (W - gap * (entries.length - 1)) / entries.length;
-    var parts = entries.map(function (e, i) {
-      var h = Math.max(1, Math.round((e[1] / max) * (base - top)));
-      var x = i * (barW + gap);
-      return '<rect x="' + x.toFixed(1) + '" y="' + (base - h) + '" width="' + barW.toFixed(1) + '" height="' + h + '" fill="var(--bar)"></rect>' +
-        '<text class="value-text" x="' + (x + barW / 2).toFixed(1) + '" y="' + (base - h - 4) + '" text-anchor="middle">' + e[1] + "</text>" +
-        '<text x="' + (x + barW / 2).toFixed(1) + '" y="' + (base + 14) + '" text-anchor="middle">' + esc(e[0]) + "</text>";
-    }).join("");
-    return '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Repositories created per year">' +
-      '<line x1="0" y1="' + base + '" x2="' + W + '" y2="' + base + '" stroke="var(--rule-strong)"></line>' + parts + "</svg>";
-  }
+  var filters = { newOnly: false };
 
   function init() {
     document.getElementById("generated").textContent = META.generatedAtLocal;
@@ -461,26 +438,14 @@ const DATA = __DATA__;
     document.getElementById("t-active").textContent = rows.filter(function (r) { return r.act === "Active"; }).length;
 
     document.getElementById("footer-note").textContent = META.footer;
-    document.getElementById("chart-years").innerHTML = svgYears();
-    var langs = {};
-    rows.forEach(function (r) { var l = r.l || "(no language)"; langs[l] = (langs[l] || 0) + 1; });
-    var options = Object.keys(langs).sort(function (a, b) { return langs[b] - langs[a] || a.localeCompare(b); });
-    document.getElementById("language").innerHTML = '<option value="any">Any language</option>' + options.map(function (l) {
-      return '<option value="' + esc(l) + '">' + esc(l) + " (" + langs[l] + ")</option>";
-    }).join("");
 
-    document.getElementById("language").addEventListener("change", function (e) {
-      filters.language = e.target.value;
-      reposTable.draw();
-    });
     document.getElementById("newonly").addEventListener("change", function (e) {
       filters.newOnly = e.target.checked;
       reposTable.draw();
     });
     document.getElementById("clear").addEventListener("click", function () {
-      filters.language = "any"; filters.newOnly = false;
+      filters.newOnly = false;
       reposTable.state.q = ""; reposTable.state.chip = "all";
-      document.getElementById("language").value = "any";
       document.getElementById("newonly").checked = false;
       document.getElementById("q").value = "";
       reposTable.draw();
