@@ -8,7 +8,7 @@ const OUTPUT_DIR = path.join(ROOT, 'docs', 'repos', 'feed');
 const TEMPLATE_PATH = path.join(ROOT, 'scripts', 'feed.template.html');
 const ARCHIVE_TEMPLATE_PATH = path.join(ROOT, 'scripts', 'feed-archive.template.html');
 const TIME_ZONE = 'Australia/Melbourne';
-const FEED_LAYOUT_VERSION = 6;
+const FEED_LAYOUT_VERSION = 7;
 const MAX_ROWS = 1700;
 const MAX_BYTES = 650_000;
 
@@ -88,9 +88,9 @@ function renderRow(item, descriptionLimit) {
   const typeAttribute = item.stream === 'repos' ? ` data-type="${esc(type)}"` : '';
   const cells = [
     `<td><a href="https://github.com/${esc(item.actor)}">${esc(item.actor)}</a></td>`,
-    `<td><div class="repo"><a href="${esc(item.url)}" target="_blank" rel="noopener">${esc(repoName)}</a></div>${renderedDescription ? `<div class="description">${esc(renderedDescription)}</div>` : ''}</td>`,
+    `<td><a class="repo" href="${esc(item.url)}" target="_blank" rel="noopener">${esc(repoName)}</a>${renderedDescription ? `<div class="description">${esc(renderedDescription)}</div>` : ''}</td>`,
     `<td>${parentOwner ? `<a href="https://github.com/${esc(parentOwner)}" target="_blank" rel="noopener">${esc(parentOwner)}</a>` : ''}</td>`,
-    `<td data-sort-value="${stars}">${formatStars(stars)} ★</td>`,
+    `<td data-stars="${stars}">${formatStars(stars)} ★</td>`,
     `<td>${esc(item.language || '—')}</td>`,
     `<td>${esc(created || '—')}</td>`,
   ];

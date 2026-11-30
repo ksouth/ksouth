@@ -92,9 +92,8 @@
   .day-table td:nth-child(1) { color: var(--muted); font-size: 14px; font-weight: 500; white-space: nowrap; overflow-wrap: normal; }
   .day-table td:nth-child(1) a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent); }
   .day-table td:nth-child(1) a:hover { border-bottom-color: currentColor; }
-  .repo { font-weight: 600; overflow-wrap: anywhere; }
-  .repo a { color: var(--fg); font-size: 14px; font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--strong); overflow-wrap: anywhere; }
-  .repo a:hover { border-bottom-color: var(--fg); }
+  .repo { color: var(--fg); font-size: 14px; font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--strong); overflow-wrap: anywhere; }
+  .repo:hover { border-bottom-color: var(--fg); }
   .description { margin-top: 3px; color: var(--muted); font-size: 12px; font-weight: 400; overflow-wrap: anywhere; }
   .day-table td:nth-child(n+3) { color: var(--muted); }
   .day-table td:nth-child(3) a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--strong); }
@@ -117,7 +116,7 @@
     h1, .day-head h2 { font-size: 21px; }
     .day-table th, .day-table td { padding-right: 5px; font-size: 11.5px; }
     .day-table th { font-size: 9px; }
-    .day-table td:nth-child(1), .repo a { font-size: 13px; }
+    .day-table td:nth-child(1), .repo { font-size: 13px; }
   }
 </style>
 </head>
@@ -192,7 +191,7 @@ __PAGE_NAV__
 
   function matchesSearch(row) {
     if (!filters.search) return true;
-    return [row.cells[0].textContent, row.cells[1].textContent, row.cells[1].querySelector(".repo a").pathname, row.cells[2].textContent, row.cells[4].textContent]
+    return [row.cells[0].textContent, row.cells[1].textContent, row.cells[1].querySelector(".repo").pathname, row.cells[2].textContent, row.cells[4].textContent]
       .join(" ").toLocaleLowerCase().includes(filters.search);
   }
 
@@ -211,8 +210,8 @@ __PAGE_NAV__
         dayRows.sort(function (a, b) {
           var leftCell = a.cells[columnIndex[sort.key]];
           var rightCell = b.cells[columnIndex[sort.key]];
-          var left = sort.key === "stars" ? leftCell.dataset.sortValue : sort.key === "repo" ? leftCell.querySelector(".repo a").textContent.trim() : leftCell.textContent.trim();
-          var right = sort.key === "stars" ? rightCell.dataset.sortValue : sort.key === "repo" ? rightCell.querySelector(".repo a").textContent.trim() : rightCell.textContent.trim();
+          var left = sort.key === "stars" ? leftCell.dataset.stars : sort.key === "repo" ? leftCell.querySelector(".repo").textContent.trim() : leftCell.textContent.trim();
+          var right = sort.key === "stars" ? rightCell.dataset.stars : sort.key === "repo" ? rightCell.querySelector(".repo").textContent.trim() : rightCell.textContent.trim();
           if (!left) return right ? 1 : 0;
           if (!right) return -1;
           var comparison = sort.key === "stars" ? Number(left) - Number(right) : left.localeCompare(right, undefined, { sensitivity: "base" });
