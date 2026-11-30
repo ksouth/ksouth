@@ -8,7 +8,7 @@ const OUTPUT_DIR = path.join(ROOT, 'docs', 'repos', 'feed');
 const TEMPLATE_PATH = path.join(ROOT, 'scripts', 'feed.template.html');
 const ARCHIVE_TEMPLATE_PATH = path.join(ROOT, 'scripts', 'feed-archive.template.html');
 const TIME_ZONE = 'Australia/Melbourne';
-const FEED_LAYOUT_VERSION = 8;
+const FEED_LAYOUT_VERSION = 9;
 const MAX_ROWS = 1700;
 const MAX_BYTES = 650_000;
 
@@ -117,10 +117,36 @@ function renderDays(records, descriptionLimit) {
   }).join('');
 }
 
-function buildHtml({ title, range, nav, archiveLink, dashboardLink, records }) {
+function buildHtml({ title, range, nav, archiveLink, dashboardLink, records, showPersonFilter = true }) {
   const template = fs.readFileSync(TEMPLATE_PATH, 'utf8');
   const repoCount = records.filter((record) => record.stream === 'repos').length;
   const starCount = records.length - repoCount;
+  const personFilter = showPersonFilter ? {
+    markup: '      <select id="person" aria-label="Filter by person"><option value="">All people</option></select>',
+    state: 'person: "", ',
+    declaration: '  var people = document.getElementById("person");',
+    populate: `  function updatePeople() {
+    var names = Array.from(new Set(rows.filter(function (row) { return stream === "all" || row.dataset.stream === stream; }).map(actorOf)))
+      .sort(function (a, b) { return a.localeCompare(b); });
+    people.innerHTML = '<option value="">All people</option>' + names.map(function (name) { return '<option value="' + esc(name) + '">' + esc(name) + '</option>'; }).join("");
+    people.value = filters.person;
+  }`,
+    visible: '    if (filters.person && actorOf(row) !== filters.person) return false;',
+    repoRows: ' && (!filters.person || actorOf(row) === filters.person)',
+    listener: '  people.addEventListener("change", function (event) { filters.person = event.target.value; render(); });',
+    reset: '    filters.person = "";\n    updatePeople();',
+    initialize: '  updatePeople();',
+  } : {
+    markup: '',
+    state: '',
+    declaration: '',
+    populate: '',
+    visible: '',
+    repoRows: '',
+    listener: '',
+    reset: '',
+    initialize: '',
+  };
   let lastBytes = 0;
   for (const descriptionLimit of [0, 180, 120, 80, 40, 20]) {
     const html = template
@@ -133,6 +159,15 @@ function buildHtml({ title, range, nav, archiveLink, dashboardLink, records }) {
       .replaceAll('__COUNT_STARS__', String(starCount))
       .replaceAll('__ARCHIVE_LINK__', archiveLink)
       .replaceAll('__DASHBOARD_LINK__', dashboardLink)
+      .replaceAll('__PERSON_FILTER_MARKUP__', personFilter.markup)
+      .replaceAll('__PERSON_FILTER_STATE__', personFilter.state)
+      .replaceAll('__PERSON_FILTER_DECLARATION__', personFilter.declaration)
+      .replaceAll('__PERSON_FILTER_POPULATE__', personFilter.populate)
+      .replaceAll('__PERSON_FILTER_VISIBLE__', personFilter.visible)
+      .replaceAll('__PERSON_FILTER_REPO_ROWS__', personFilter.repoRows)
+      .replaceAll('__PERSON_FILTER_LISTENER__', personFilter.listener)
+      .replaceAll('__PERSON_FILTER_RESET__', personFilter.reset)
+      .replaceAll('__PERSON_FILTER_INITIALIZE__', personFilter.initialize)
       .replaceAll('__DAY_SECTIONS__', renderDays(records, descriptionLimit));
     const rows = records.length;
     const bytes = Buffer.byteLength(html);
@@ -240,12 +275,13 @@ if (records.length) {
         if (!fs.existsSync(frozenDataPath)) throw new Error(`Missing frozen data for completed week ${start}.`);
         const frozenRecords = readWeekData(frozenDataPath);
         const page = buildHtml({
-          title: `Things people I follow make and star – ${start} to ${end}`,
+          title: `Things people I follow make and star – by @ksouth – ${start} to ${end}`,
           range: `Friday to Thursday: ${start} to ${end}`,
           nav: weekNavigation(completedWeeks, index),
           archiveLink: '<a href="../archive/">feed archive</a>',
           dashboardLink: '../../index.html',
           records: frozenRecords,
+          showPersonFilter: false,
         });
         const existingRows = [...existing.matchAll(/<tr data-stream="/g)].length;
         if (page.rows !== existingRows) throw new Error(`Frozen week ${start} has ${frozenRecords.length} data records but ${existingRows} rendered rows.`);
@@ -258,12 +294,13 @@ if (records.length) {
     } else {
       if (!weekRecords.length) continue;
       writePage(filename, {
-        title: `Things people I follow make and star – ${start} to ${end}`,
+        title: `Things people I follow make and star – by @ksouth – ${start} to ${end}`,
         range: `Friday to Thursday: ${start} to ${end}`,
         nav: weekNavigation(completedWeeks, index),
         archiveLink: '<a href="../archive/">feed archive</a>',
         dashboardLink: '../../index.html',
         records: weekRecords,
+        showPersonFilter: false,
       });
     }
     writeWeekData(start, weekRecords);

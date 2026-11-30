@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="feed-layout-version" content="8">
-<title>Things people I follow make and star – 2026-11-20 to 2026-11-26</title>
+<meta name="feed-layout-version" content="9">
+<title>Things people I follow make and star – by @ksouth – 2026-11-20 to 2026-11-26</title>
 <style>
   :root {
     --bg: #fff;
@@ -144,7 +144,7 @@
     </div>
     <div class="row">
       <input type="search" id="search" placeholder="Search repo name, owner/user, language, or description" aria-label="Search repo name, owner or user, language, or description">
-      <select id="person" aria-label="Filter by person"><option value="">All people</option></select>
+
     </div>
     <div class="chips" id="type-chips" role="group" aria-label="Filter by repo type"></div>
     <p class="result-count" id="result-count"></p>
@@ -160,8 +160,8 @@
 <script>
 (function () {
   var stream = "all";
-  var filters = { search: "", person: "", type: "all" };
-  var sort = { key: "", direction: 1 };
+  var filters = { search: "", type: "all" };
+  var sortByTable = new WeakMap();
   var daysNode = document.getElementById("days");
   var empty = document.getElementById("empty");
   var rows = Array.from(daysNode.querySelectorAll(".day-table tbody tr"));
@@ -169,7 +169,7 @@
   var total = document.getElementById("total-items");
   var peopleTotal = document.getElementById("total-people");
   var dayTotal = document.getElementById("total-days");
-  var people = document.getElementById("person");
+
   var search = document.getElementById("search");
   var count = document.getElementById("result-count");
   var chips = document.getElementById("type-chips");
@@ -182,12 +182,7 @@
     });
   }
 
-  function updatePeople() {
-    var names = Array.from(new Set(rows.filter(function (row) { return stream === "all" || row.dataset.stream === stream; }).map(actorOf)))
-      .sort(function (a, b) { return a.localeCompare(b); });
-    people.innerHTML = '<option value="">All people</option>' + names.map(function (name) { return '<option value="' + esc(name) + '">' + esc(name) + '</option>'; }).join("");
-    people.value = filters.person;
-  }
+
 
   function actorOf(row) { return row.cells[0].textContent.trim(); }
 
@@ -199,16 +194,18 @@
 
   function visible(row) {
     if (stream !== "all" && row.dataset.stream !== stream) return false;
-    if (filters.person && actorOf(row) !== filters.person) return false;
+
     if (stream === "repos" && filters.type !== "all" && row.dataset.type !== filters.type) return false;
     return matchesSearch(row);
   }
 
   function sortRows() {
     daySections.forEach(function (section) {
+      var table = section.querySelector(".day-table");
+      var sort = sortByTable.get(table);
       var body = section.querySelector("tbody");
       var dayRows = Array.from(body.querySelectorAll("tr"));
-      if (sort.key) {
+      if (sort && sort.key) {
         dayRows.sort(function (a, b) {
           var leftCell = a.cells[columnIndex[sort.key]];
           var rightCell = b.cells[columnIndex[sort.key]];
@@ -225,11 +222,15 @@
   }
 
   function updateSortHeads() {
-    daysNode.querySelectorAll("th[aria-sort]").forEach(function (th) {
-      var button = th.querySelector("[data-sort]");
-      var active = button.dataset.sort === sort.key;
-      th.setAttribute("aria-sort", active ? (sort.direction === 1 ? "ascending" : "descending") : "none");
-      th.querySelector(".sort-arrow").textContent = active ? (sort.direction === 1 ? "↑" : "↓") : "";
+    daySections.forEach(function (section) {
+      var table = section.querySelector(".day-table");
+      var sort = sortByTable.get(table);
+      table.querySelectorAll("th[aria-sort]").forEach(function (th) {
+        var button = th.querySelector("[data-sort]");
+        var active = sort && button.dataset.sort === sort.key;
+        th.setAttribute("aria-sort", active ? (sort.direction === 1 ? "ascending" : "descending") : "none");
+        th.querySelector(".sort-arrow").textContent = active ? (sort.direction === 1 ? "↑" : "↓") : "";
+      });
     });
   }
 
@@ -253,7 +254,7 @@
     count.textContent = visibleRows.length + " of " + streamRows.length + (stream === "repos" ? " repos" : stream === "stars" ? " stars" : " updates");
     empty.hidden = visibleRows.length !== 0;
 
-    var repoRows = rows.filter(function (row) { return row.dataset.stream === "repos" && (!filters.person || actorOf(row) === filters.person) && matchesSearch(row); });
+    var repoRows = rows.filter(function (row) { return row.dataset.stream === "repos" && matchesSearch(row); });
     var typeCounts = {
       all: repoRows.length,
       source: repoRows.filter(function (row) { return row.dataset.type === "source"; }).length,
@@ -277,23 +278,25 @@
     updateSortHeads();
   }
 
-  people.addEventListener("change", function (event) { filters.person = event.target.value; render(); });
+
   search.addEventListener("input", function (event) { filters.search = event.target.value.trim().toLocaleLowerCase(); render(); });
   daysNode.addEventListener("click", function (event) {
     var button = event.target.closest("button[data-sort]");
     if (!button || !daysNode.contains(button)) return;
+    var table = button.closest(".day-table");
+    var sort = sortByTable.get(table) || { key: "", direction: 1 };
     var key = button.getAttribute("data-sort");
     if (sort.key === key) sort.direction *= -1;
     else { sort.key = key; sort.direction = 1; }
+    sortByTable.set(table, sort);
     render();
   });
   streamChips.addEventListener("click", function (event) {
     var button = event.target.closest("[data-stream]");
     if (!button) return;
     stream = button.getAttribute("data-stream");
-    filters.person = "";
+
     filters.type = "all";
-    updatePeople();
     render();
   });
   chips.addEventListener("click", function (event) {
@@ -302,7 +305,7 @@
     filters.type = button.getAttribute("data-type");
     render();
   });
-  updatePeople();
+
   render();
 })();
 </script>

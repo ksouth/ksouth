@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="feed-layout-version" content="8">
+<meta name="feed-layout-version" content="9">
 <title>Things people I follow make and star – by @ksouth</title>
 <style>
   :root {
@@ -161,7 +161,7 @@
 (function () {
   var stream = "all";
   var filters = { search: "", person: "", type: "all" };
-  var sort = { key: "", direction: 1 };
+  var sortByTable = new WeakMap();
   var daysNode = document.getElementById("days");
   var empty = document.getElementById("empty");
   var rows = Array.from(daysNode.querySelectorAll(".day-table tbody tr"));
@@ -206,9 +206,11 @@
 
   function sortRows() {
     daySections.forEach(function (section) {
+      var table = section.querySelector(".day-table");
+      var sort = sortByTable.get(table);
       var body = section.querySelector("tbody");
       var dayRows = Array.from(body.querySelectorAll("tr"));
-      if (sort.key) {
+      if (sort && sort.key) {
         dayRows.sort(function (a, b) {
           var leftCell = a.cells[columnIndex[sort.key]];
           var rightCell = b.cells[columnIndex[sort.key]];
@@ -225,11 +227,15 @@
   }
 
   function updateSortHeads() {
-    daysNode.querySelectorAll("th[aria-sort]").forEach(function (th) {
-      var button = th.querySelector("[data-sort]");
-      var active = button.dataset.sort === sort.key;
-      th.setAttribute("aria-sort", active ? (sort.direction === 1 ? "ascending" : "descending") : "none");
-      th.querySelector(".sort-arrow").textContent = active ? (sort.direction === 1 ? "↑" : "↓") : "";
+    daySections.forEach(function (section) {
+      var table = section.querySelector(".day-table");
+      var sort = sortByTable.get(table);
+      table.querySelectorAll("th[aria-sort]").forEach(function (th) {
+        var button = th.querySelector("[data-sort]");
+        var active = sort && button.dataset.sort === sort.key;
+        th.setAttribute("aria-sort", active ? (sort.direction === 1 ? "ascending" : "descending") : "none");
+        th.querySelector(".sort-arrow").textContent = active ? (sort.direction === 1 ? "↑" : "↓") : "";
+      });
     });
   }
 
@@ -282,9 +288,12 @@
   daysNode.addEventListener("click", function (event) {
     var button = event.target.closest("button[data-sort]");
     if (!button || !daysNode.contains(button)) return;
+    var table = button.closest(".day-table");
+    var sort = sortByTable.get(table) || { key: "", direction: 1 };
     var key = button.getAttribute("data-sort");
     if (sort.key === key) sort.direction *= -1;
     else { sort.key = key; sort.direction = 1; }
+    sortByTable.set(table, sort);
     render();
   });
   streamChips.addEventListener("click", function (event) {
@@ -292,8 +301,8 @@
     if (!button) return;
     stream = button.getAttribute("data-stream");
     filters.person = "";
-    filters.type = "all";
     updatePeople();
+    filters.type = "all";
     render();
   });
   chips.addEventListener("click", function (event) {
