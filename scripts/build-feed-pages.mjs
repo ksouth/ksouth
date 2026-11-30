@@ -8,7 +8,7 @@ const OUTPUT_DIR = path.join(ROOT, 'docs', 'repos', 'feed');
 const TEMPLATE_PATH = path.join(ROOT, 'scripts', 'feed.template.html');
 const ARCHIVE_TEMPLATE_PATH = path.join(ROOT, 'scripts', 'feed-archive.template.html');
 const TIME_ZONE = 'Australia/Melbourne';
-const FEED_LAYOUT_VERSION = 7;
+const FEED_LAYOUT_VERSION = 8;
 const MAX_ROWS = 1700;
 const MAX_BYTES = 650_000;
 
