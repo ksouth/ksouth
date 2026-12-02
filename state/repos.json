@@ -1183,8 +1183,112 @@
     "name_with_owner": "ksouth/spaceship",
     "first_seen": null
   },
+  "R_kgDOWA_0XA": {
+    "name_with_owner": "ksouth/LRTA_Perturbed_Dataset",
+    "first_seen": null
+  },
+  "R_kgDOWA_tBw": {
+    "name_with_owner": "ksouth/awesome-generative-ai-guide",
+    "first_seen": null
+  },
+  "R_kgDOWA-Rhg": {
+    "name_with_owner": "ksouth/linger",
+    "first_seen": null
+  },
+  "R_kgDOWA-Zyw": {
+    "name_with_owner": "ksouth/PolyStrata",
+    "first_seen": null
+  },
   "R_kgDOWAHcWg": {
     "name_with_owner": "ksouth/scudbot",
+    "first_seen": null
+  },
+  "R_kgDOWBaGww": {
+    "name_with_owner": "ksouth/star-history",
+    "first_seen": null
+  },
+  "R_kgDOWBd0qg": {
+    "name_with_owner": "ksouth/awesome-strands-agents",
+    "first_seen": null
+  },
+  "R_kgDOWBd6aQ": {
+    "name_with_owner": "ksouth/multimodal-chat",
+    "first_seen": null
+  },
+  "R_kgDOWBf_kg": {
+    "name_with_owner": "ksouth/scientific-agent-skills",
+    "first_seen": null
+  },
+  "R_kgDOWBF1Yg": {
+    "name_with_owner": "ksouth/hermes-agent",
+    "first_seen": null
+  },
+  "R_kgDOWBG4cg": {
+    "name_with_owner": "ksouth/rea",
+    "first_seen": null
+  },
+  "R_kgDOWBgLxw": {
+    "name_with_owner": "ksouth/DeepLearningExamples",
+    "first_seen": null
+  },
+  "R_kgDOWBgPAQ": {
+    "name_with_owner": "ksouth/deepchem",
+    "first_seen": null
+  },
+  "R_kgDOWDjq2Q": {
+    "name_with_owner": "ksouth/youtube-scout",
+    "first_seen": null
+  },
+  "R_kgDOWDjugg": {
+    "name_with_owner": "ksouth/deeptime",
+    "first_seen": null
+  },
+  "R_kgDOWDTOLA": {
+    "name_with_owner": "ksouth/yoji",
+    "first_seen": null
+  },
+  "R_kgDOWDToOA": {
+    "name_with_owner": "ksouth/webmin",
+    "first_seen": null
+  },
+  "R_kgDOWDTwRQ": {
+    "name_with_owner": "ksouth/usermin",
+    "first_seen": null
+  },
+  "R_kgDOWEG7zA": {
+    "name_with_owner": "ksouth/ablagent",
+    "first_seen": null
+  },
+  "R_kgDOWEHkog": {
+    "name_with_owner": "ksouth/AppleResearch",
+    "first_seen": null
+  },
+  "R_kgDOWEHo9A": {
+    "name_with_owner": "ksouth/bugbounty_tools",
+    "first_seen": null
+  },
+  "R_kgDOWEHR7g": {
+    "name_with_owner": "ksouth/heretic-rescue",
+    "first_seen": null
+  },
+  "R_kgDOWEHW7g": {
+    "name_with_owner": "ksouth/OpenMind-Jailbreak-Lab",
+    "first_seen": null
+  },
+  "R_kgDOWEIKQg": {
+    "name_with_owner": "ksouth/strix",
+    "first_seen": null
+  },
+  "R_kgDOWEKvTg": {
+    "name_with_owner": "ksouth/character-drift",
+    "first_seen": null
+  },
+  "R_kgDOWEKzCA": {
+    "name_with_owner": "ksouth/cyber-task-horizons-data",
+    "first_seen": null
+  },
+  "R_kgDOWELu_g": {
+    "name_with_owner": "ksouth/obsidian-copilot",
     "first_seen": null
   }
 }
