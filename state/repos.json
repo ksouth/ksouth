@@ -1290,5 +1290,61 @@
   "R_kgDOWELu_g": {
     "name_with_owner": "ksouth/obsidian-copilot",
     "first_seen": null
+  },
+  "R_kgDOWGb_3A": {
+    "name_with_owner": "ksouth/stitch-skills",
+    "first_seen": null
+  },
+  "R_kgDOWGb3RQ": {
+    "name_with_owner": "ksouth/Ghost-Downloader-3",
+    "first_seen": null
+  },
+  "R_kgDOWGbaPA": {
+    "name_with_owner": "ksouth/hle",
+    "first_seen": null
+  },
+  "R_kgDOWGbcdw": {
+    "name_with_owner": "ksouth/simple-evals",
+    "first_seen": null
+  },
+  "R_kgDOWGbfBw": {
+    "name_with_owner": "ksouth/emergent-values",
+    "first_seen": null
+  },
+  "R_kgDOWGbjZQ": {
+    "name_with_owner": "ksouth/textquests",
+    "first_seen": null
+  },
+  "R_kgDOWGbn2A": {
+    "name_with_owner": "ksouth/wmdp",
+    "first_seen": null
+  },
+  "R_kgDOWGbp3A": {
+    "name_with_owner": "ksouth/mask",
+    "first_seen": null
+  },
+  "R_kgDOWGbRfQ": {
+    "name_with_owner": "ksouth/Intro_to_ML_Safety",
+    "first_seen": null
+  },
+  "R_kgDOWGbroA": {
+    "name_with_owner": "ksouth/safetywashing",
+    "first_seen": null
+  },
+  "R_kgDOWGbtmg": {
+    "name_with_owner": "ksouth/HarmBench",
+    "first_seen": null
+  },
+  "R_kgDOWGbUTg": {
+    "name_with_owner": "ksouth/cheatbench",
+    "first_seen": null
+  },
+  "R_kgDOWGbx7w": {
+    "name_with_owner": "ksouth/firecrawl",
+    "first_seen": null
+  },
+  "R_kgDOWGbZDQ": {
+    "name_with_owner": "ksouth/wellbeing",
+    "first_seen": null
   }
 }
