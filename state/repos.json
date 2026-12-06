@@ -1346,5 +1346,41 @@
   "R_kgDOWGbZDQ": {
     "name_with_owner": "ksouth/wellbeing",
     "first_seen": null
+  },
+  "R_kgDOWHx-ag": {
+    "name_with_owner": "ksouth/ZeroSearch",
+    "first_seen": null
+  },
+  "R_kgDOWHx4Og": {
+    "name_with_owner": "ksouth/ViDoRAG",
+    "first_seen": null
+  },
+  "R_kgDOWHx7KQ": {
+    "name_with_owner": "ksouth/WebDetective",
+    "first_seen": null
+  },
+  "R_kgDOWHxj3g": {
+    "name_with_owner": "ksouth/fuzzy-decision-bench",
+    "first_seen": null
+  },
+  "R_kgDOWHxqSA": {
+    "name_with_owner": "ksouth/rllm",
+    "first_seen": null
+  },
+  "R_kgDOWHxtsg": {
+    "name_with_owner": "ksouth/deepresearch",
+    "first_seen": null
+  },
+  "R_kgDOWHxwgA": {
+    "name_with_owner": "ksouth/qqr",
+    "first_seen": null
+  },
+  "R_kgDOWHyAgg": {
+    "name_with_owner": "ksouth/LaRA",
+    "first_seen": null
+  },
+  "R_kgDOWIEk0g": {
+    "name_with_owner": "ksouth/xbench",
+    "first_seen": null
   }
 }
