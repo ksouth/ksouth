@@ -1382,5 +1382,49 @@
   "R_kgDOWIEk0g": {
     "name_with_owner": "ksouth/xbench",
     "first_seen": null
+  },
+  "R_kgDOWIiNNQ": {
+    "name_with_owner": "ksouth/aiid",
+    "first_seen": null
+  },
+  "R_kgDOWIq_JA": {
+    "name_with_owner": "ksouth/moses",
+    "first_seen": null
+  },
+  "R_kgDOWIq2VA": {
+    "name_with_owner": "ksouth/post--gnn-intro",
+    "first_seen": null
+  },
+  "R_kgDOWIqgTA": {
+    "name_with_owner": "ksouth/post--communicating-with-interactive-articles",
+    "first_seen": null
+  },
+  "R_kgDOWIqj8Q": {
+    "name_with_owner": "ksouth/post--understanding-rl-vision",
+    "first_seen": null
+  },
+  "R_kgDOWIqoBg": {
+    "name_with_owner": "ksouth/post--visual-exploration-gaussian-processes",
+    "first_seen": null
+  },
+  "R_kgDOWIqq8w": {
+    "name_with_owner": "ksouth/post--growing-ca",
+    "first_seen": null
+  },
+  "R_kgDOWIqxiA": {
+    "name_with_owner": "ksouth/post--aia",
+    "first_seen": null
+  },
+  "R_kgDOWIqzzA": {
+    "name_with_owner": "ksouth/post--safety-needs-social-scientists",
+    "first_seen": null
+  },
+  "R_kgDOWIrMjw": {
+    "name_with_owner": "ksouth/quantum_solar",
+    "first_seen": null
+  },
+  "R_kgDOWIrRcA": {
+    "name_with_owner": "ksouth/networkx",
+    "first_seen": null
   }
 }
