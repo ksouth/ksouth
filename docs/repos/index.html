@@ -94,6 +94,7 @@
   th button .arrow { color: var(--accent); font-size: 9px; }
   th button:hover { color: var(--fg); }
   td.num, th.num { text-align: right; }
+  #repos-table .col-date { min-width: calc(10ch + 12px); white-space: nowrap; overflow-wrap: normal; }
   #repos-table th.col-lang, #repos-table td.col-lang,
   #repos-table th.col-stars, #repos-table td.col-stars,
   #following-table th.col-lang, #following-table td.col-lang,
@@ -342,9 +343,9 @@ const DATA = {"repos":[{"n":"networkx","u":"https://github.com/ksouth/networkx",
           ? r.ps === null || r.ps === undefined ? "Original stars unavailable" : formatStars(r.ps) + " ★ original"
           : formatStars(r.s || 0) + " ★";
       } },
-    { key: "created", label: "Created", value: function (r) { return r.createdMs; },
+    { key: "created", label: "Created", cls: "col-date", value: function (r) { return r.createdMs; },
       render: function (r) { return esc(r.c || "—"); } },
-    { key: "pushed", label: "Last push", value: function (r) { return r.pushedMs; },
+    { key: "pushed", label: "Last push", cls: "col-date", value: function (r) { return r.pushedMs; },
       render: function (r) { return esc(r.p || "—"); } },
   ];
 
