@@ -1426,5 +1426,337 @@
   "R_kgDOWIrRcA": {
     "name_with_owner": "ksouth/networkx",
     "first_seen": null
+  },
+  "R_kgDOWLa0tg": {
+    "name_with_owner": "ksouth/rust-anything",
+    "first_seen": null
+  },
+  "R_kgDOWLa5lA": {
+    "name_with_owner": "ksouth/unslop-anything",
+    "first_seen": null
+  },
+  "R_kgDOWLadcg": {
+    "name_with_owner": "ksouth/AI_for_ecology_workshop",
+    "first_seen": null
+  },
+  "R_kgDOWLaogA": {
+    "name_with_owner": "ksouth/snapzy",
+    "first_seen": null
+  },
+  "R_kgDOWLauaQ": {
+    "name_with_owner": "ksouth/Instantly",
+    "first_seen": null
+  },
+  "R_kgDOWLaUxg": {
+    "name_with_owner": "ksouth/ecological-data-wiki",
+    "first_seen": null
+  },
+  "R_kgDOWLax0g": {
+    "name_with_owner": "ksouth/agent-reach",
+    "first_seen": null
+  },
+  "R_kgDOWLaYow": {
+    "name_with_owner": "ksouth/MillionAnimals",
+    "first_seen": null
+  },
+  "R_kgDOWLbFwQ": {
+    "name_with_owner": "ksouth/academic-research-skills",
+    "first_seen": null
+  },
+  "R_kgDOWLbJKA": {
+    "name_with_owner": "ksouth/artexpot",
+    "first_seen": null
+  },
+  "R_kgDOWLblew": {
+    "name_with_owner": "ksouth/chimera",
+    "first_seen": null
+  },
+  "R_kgDOWLbnpA": {
+    "name_with_owner": "ksouth/hydra",
+    "first_seen": null
+  },
+  "R_kgDOWLbPAQ": {
+    "name_with_owner": "ksouth/ark",
+    "first_seen": null
+  },
+  "R_kgDOWLbRxw": {
+    "name_with_owner": "ksouth/raven",
+    "first_seen": null
+  },
+  "R_kgDOWLbUOA": {
+    "name_with_owner": "ksouth/mohawk",
+    "first_seen": null
+  },
+  "R_kgDOWLbYHA": {
+    "name_with_owner": "ksouth/flash-linear-attention",
+    "first_seen": null
+  },
+  "R_kgDOWLUFFg": {
+    "name_with_owner": "ksouth/daml",
+    "first_seen": null
+  },
+  "R_kgDOWLUMoA": {
+    "name_with_owner": "ksouth/num_crunch",
+    "first_seen": null
+  },
+  "R_kgDOWLUwLQ": {
+    "name_with_owner": "ksouth/natural_constants",
+    "first_seen": null
+  },
+  "R_kgDOWLUYkA": {
+    "name_with_owner": "ksouth/selecppion",
+    "first_seen": null
+  },
+  "R_kgDOWLVb2w": {
+    "name_with_owner": "ksouth/dioxus",
+    "first_seen": null
+  },
+  "R_kgDOWLVivA": {
+    "name_with_owner": "ksouth/blitz",
+    "first_seen": null
+  },
+  "R_kgDOWLVoeQ": {
+    "name_with_owner": "ksouth/dioxus-components",
+    "first_seen": null
+  },
+  "R_kgDOWLVQhA": {
+    "name_with_owner": "ksouth/icebreaker",
+    "first_seen": null
+  },
+  "R_kgDOWLWqlw": {
+    "name_with_owner": "ksouth/dioxus-template",
+    "first_seen": null
+  },
+  "R_kgDOWLX8Sw": {
+    "name_with_owner": "ksouth/go",
+    "first_seen": null
+  },
+  "R_kgDOWLXPkg": {
+    "name_with_owner": "ksouth/realworld",
+    "first_seen": null
+  },
+  "R_kgDOWLXVkA": {
+    "name_with_owner": "ksouth/Chatto",
+    "first_seen": null
+  },
+  "R_kgDOWLYAeg": {
+    "name_with_owner": "ksouth/brew",
+    "first_seen": null
+  },
+  "R_kgDOWLZ2ww": {
+    "name_with_owner": "ksouth/iphone-use-app",
+    "first_seen": null
+  },
+  "R_kgDOWLZ5rQ": {
+    "name_with_owner": "ksouth/responsible-datasets-in-context",
+    "first_seen": null
+  },
+  "R_kgDOWLZdjg": {
+    "name_with_owner": "ksouth/nanobot",
+    "first_seen": null
+  },
+  "R_kgDOWLZE7w": {
+    "name_with_owner": "ksouth/deepeval",
+    "first_seen": null
+  },
+  "R_kgDOWLZP0w": {
+    "name_with_owner": "ksouth/gophony",
+    "first_seen": null
+  },
+  "R_kgDOWLZWnw": {
+    "name_with_owner": "ksouth/game-anything",
+    "first_seen": null
+  },
+  "R_kgDOWMoc5Q": {
+    "name_with_owner": "ksouth/skippy",
+    "first_seen": null
+  },
+  "R_kgDOWMoe9w": {
+    "name_with_owner": "ksouth/mesh-llm",
+    "first_seen": null
+  },
+  "R_kgDOWMokPw": {
+    "name_with_owner": "ksouth/Maple",
+    "first_seen": null
+  },
+  "R_kgDOWMoYMA": {
+    "name_with_owner": "ksouth/spellbreaker",
+    "first_seen": null
+  },
+  "R_kgDOWMycQg": {
+    "name_with_owner": "ksouth/skills-collected",
+    "first_seen": null
+  },
+  "R_kgDOWNn4MQ": {
+    "name_with_owner": "ksouth/axiom-masterclass-gotech-world-2026",
+    "first_seen": null
+  },
+  "R_kgDOWNn9Gw": {
+    "name_with_owner": "ksouth/gemini-3-live-angular",
+    "first_seen": null
+  },
+  "R_kgDOWNoByw": {
+    "name_with_owner": "ksouth/platonic-glitch",
+    "first_seen": null
+  },
+  "R_kgDOWNp5Xw": {
+    "name_with_owner": "ksouth/nanoV2T",
+    "first_seen": null
+  },
+  "R_kgDOWNp9IQ": {
+    "name_with_owner": "ksouth/nanoDPR",
+    "first_seen": null
+  },
+  "R_kgDOWNpdkQ": {
+    "name_with_owner": "ksouth/arXiv-stats",
+    "first_seen": null
+  },
+  "R_kgDOWNpgoA": {
+    "name_with_owner": "ksouth/sifted-awesome-ai-agents",
+    "first_seen": null
+  },
+  "R_kgDOWNpoyQ": {
+    "name_with_owner": "ksouth/ai-news-discourse",
+    "first_seen": null
+  },
+  "R_kgDOWNpXBQ": {
+    "name_with_owner": "ksouth/arxiv-daily",
+    "first_seen": null
+  },
+  "R_kgDOWNpxvA": {
+    "name_with_owner": "ksouth/Awesome-LLM-info-",
+    "first_seen": null
+  },
+  "R_kgDOWNqAqg": {
+    "name_with_owner": "ksouth/transformers",
+    "first_seen": null
+  },
+  "R_kgDOWNqdXw": {
+    "name_with_owner": "ksouth/semantic-block-sparse-attention",
+    "first_seen": null
+  },
+  "R_kgDOWNqEqA": {
+    "name_with_owner": "ksouth/PlugLM",
+    "first_seen": null
+  },
+  "R_kgDOWNqTtQ": {
+    "name_with_owner": "ksouth/SelfMemory",
+    "first_seen": null
+  },
+  "R_kgDOWNqWRQ": {
+    "name_with_owner": "ksouth/openai-cookbook",
+    "first_seen": null
+  },
+  "R_kgDOWOa5iA": {
+    "name_with_owner": "ksouth/dust2dawn",
+    "first_seen": null
+  },
+  "R_kgDOWOac1A": {
+    "name_with_owner": "ksouth/Perovskite_Pretrain_Models",
+    "first_seen": null
+  },
+  "R_kgDOWOakGQ": {
+    "name_with_owner": "ksouth/orb-catcher",
+    "first_seen": null
+  },
+  "R_kgDOWOarqA": {
+    "name_with_owner": "ksouth/repeatless-gmail-ai",
+    "first_seen": null
+  },
+  "R_kgDOWOaviA": {
+    "name_with_owner": "ksouth/claude-advisor-skill",
+    "first_seen": null
+  },
+  "R_kgDOWOaWZw": {
+    "name_with_owner": "ksouth/OpenSuperAgent",
+    "first_seen": null
+  },
+  "R_kgDOWOazwg": {
+    "name_with_owner": "ksouth/aurora-threejs",
+    "first_seen": null
+  },
+  "R_kgDOWOBiEg": {
+    "name_with_owner": "ksouth/keep-a-changelog",
+    "first_seen": null
+  },
+  "R_kgDOWObl9g": {
+    "name_with_owner": "ksouth/freellmapi",
+    "first_seen": null
+  },
+  "R_kgDOWOc28w": {
+    "name_with_owner": "ksouth/agent-desktop",
+    "first_seen": null
+  },
+  "R_kgDOWOC3kQ": {
+    "name_with_owner": "ksouth/monica",
+    "first_seen": null
+  },
+  "R_kgDOWOc9Bg": {
+    "name_with_owner": "ksouth/lemo-animi",
+    "first_seen": null
+  },
+  "R_kgDOWOcdHQ": {
+    "name_with_owner": "ksouth/lemo-opuscar",
+    "first_seen": null
+  },
+  "R_kgDOWOcRpA": {
+    "name_with_owner": "ksouth/CloakBrowser",
+    "first_seen": null
+  },
+  "R_kgDOWOcT4w": {
+    "name_with_owner": "ksouth/human-typing",
+    "first_seen": null
+  },
+  "R_kgDOWOczRg": {
+    "name_with_owner": "ksouth/open-image-prompts",
+    "first_seen": null
+  },
+  "R_kgDOWOd05A": {
+    "name_with_owner": "ksouth/the-turing-way",
+    "first_seen": null
+  },
+  "R_kgDOWOdaoQ": {
+    "name_with_owner": "ksouth/cc-haha",
+    "first_seen": null
+  },
+  "R_kgDOWOdB5A": {
+    "name_with_owner": "ksouth/lemo-wake",
+    "first_seen": null
+  },
+  "R_kgDOWODgdw": {
+    "name_with_owner": "ksouth/mise",
+    "first_seen": null
+  },
+  "R_kgDOWOdkdw": {
+    "name_with_owner": "ksouth/aether",
+    "first_seen": null
+  },
+  "R_kgDOWOdW9w": {
+    "name_with_owner": "ksouth/lemo-opuscar-films",
+    "first_seen": null
+  },
+  "R_kgDOWOK3aQ": {
+    "name_with_owner": "ksouth/ultimate-ai-engineering-guide",
+    "first_seen": null
+  },
+  "R_kgDOWORcRw": {
+    "name_with_owner": "ksouth/git-extras",
+    "first_seen": null
+  },
+  "R_kgDOWOSdGg": {
+    "name_with_owner": "ksouth/gitsource",
+    "first_seen": null
+  },
+  "R_kgDOWP-jEg": {
+    "name_with_owner": "ksouth/imsg",
+    "first_seen": null
+  },
+  "R_kgDOWPbVdg": {
+    "name_with_owner": "ksouth/api-gov-au",
+    "first_seen": null
+  },
+  "R_kgDOWQJHrQ": {
+    "name_with_owner": "ksouth/mcpb",
+    "first_seen": null
   }
 }
