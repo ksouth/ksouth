@@ -117,38 +117,92 @@ function renderDays(records, descriptionLimit) {
   }).join('');
 }
 
-function buildHtml({ title, range, nav, archiveLink, dashboardLink, records }) {
+function buildHtml({ title, range, nav, archiveLink, dashboardLink, records }, pagination = '', byteLimit = MAX_BYTES) {
   const template = fs.readFileSync(TEMPLATE_PATH, 'utf8');
   const repoCount = records.filter((record) => record.stream === 'repos').length;
   const starCount = records.length - repoCount;
   const totalStars = records.reduce((total, record) => total + starsOf(record), 0);
-  let lastBytes = 0;
   for (const descriptionLimit of [0, 180, 120, 80, 40, 20]) {
     const html = template
       .replaceAll('__PAGE_TITLE__', esc(title))
       .replaceAll('__PAGE_RANGE__', esc(range))
       .replaceAll('__FEED_LAYOUT_VERSION__', String(FEED_LAYOUT_VERSION))
-      .replaceAll('__PAGE_NAV__', nav)
+      .replaceAll('__PAGE_NAV__', () => nav)
+      .replaceAll('__PAGINATION__', () => pagination)
       .replaceAll('__COUNT_ALL__', String(records.length))
       .replaceAll('__COUNT_REPOS__', String(repoCount))
       .replaceAll('__COUNT_STARS__', String(starCount))
       .replaceAll('__TOTAL_STARS__', totalStars.toLocaleString('en-AU'))
       .replaceAll('__ARCHIVE_LINK__', archiveLink)
       .replaceAll('__DASHBOARD_LINK__', dashboardLink)
-      .replaceAll('__DAY_SECTIONS__', renderDays(records, descriptionLimit));
+      .replaceAll('__DAY_SECTIONS__', () => renderDays(records, descriptionLimit));
     const rows = records.length;
     const bytes = Buffer.byteLength(html);
-    if (rows <= MAX_ROWS && bytes <= MAX_BYTES) return { html, rows, bytes, descriptionLimit };
-    lastBytes = bytes;
+    if (rows <= MAX_ROWS && bytes <= byteLimit) return { html, rows, bytes, descriptionLimit };
   }
-  throw new Error(`Feed page exceeds the ${MAX_ROWS}-row or ${MAX_BYTES}-byte limit: ${records.length} rows, ${lastBytes} bytes.`);
+  return null;
 }
 
-function writePage(filename, options) {
-  const { html, rows, bytes, descriptionLimit } = buildHtml(options);
-  fs.mkdirSync(path.dirname(filename), { recursive: true });
-  fs.writeFileSync(filename, html);
-  console.log(`Wrote ${path.relative(ROOT, filename)}: ${rows} rows, ${bytes} bytes${descriptionLimit ? ` (descriptions capped at ${descriptionLimit} characters)` : ''}.`);
+function pageFilename(page) {
+  return page === 1 ? 'index.html' : `page-${page}.html`;
+}
+
+function pageNavigation(page, count, total) {
+  const previous = page > 1 ? `<a href="${pageFilename(page - 1)}" rel="prev">Previous page</a> · ` : '';
+  const next = page < count ? ` · <a href="${pageFilename(page + 1)}" rel="next">Next page</a>` : '';
+  return `<nav class="meta" aria-label="Feed pages" data-feed-pages="${count}">${previous}Page ${page} of ${count} · ${total.toLocaleString('en-AU')} updates across all pages${next}<br>Search and counts apply to this page.</nav>`;
+}
+
+function splitPoint(records) {
+  const middle = Math.floor(records.length / 2);
+  // Prefer a day boundary near the middle; a single busy day can still span pages.
+  for (let offset = 0; offset < Math.max(1, Math.floor(records.length / 4)); offset++) {
+    for (const i of [middle - offset, middle + offset]) {
+      if (i > 0 && i < records.length && records[i - 1].logged_date !== records[i].logged_date) return i;
+    }
+  }
+  return middle;
+}
+
+function buildPages(options) {
+  const single = options.records.length <= MAX_ROWS && buildHtml(options);
+  if (single) return [single];
+  const chunks = [];
+  // Leave room for both copies of the pagination controls before page numbers are known.
+  const budget = MAX_BYTES - 2048;
+  function partition(records) {
+    if (records.length <= MAX_ROWS && buildHtml({ ...options, records }, '', budget)) {
+      chunks.push(records);
+      return;
+    }
+    if (records.length <= 1) throw new Error('A single feed entry exceeds the page size limit.');
+    const cut = splitPoint(records);
+    partition(records.slice(0, cut));
+    partition(records.slice(cut));
+  }
+  partition(options.records);
+  return chunks.map((records, index) => {
+    const pagination = pageNavigation(index + 1, chunks.length, options.records.length);
+    const page = buildHtml({ ...options, records }, pagination);
+    if (!page) throw new Error('Feed pagination controls exceeded the reserved space.');
+    return page;
+  });
+}
+
+function writePages(filename, pages) {
+  const directory = path.dirname(filename);
+  fs.mkdirSync(directory, { recursive: true });
+  pages.forEach(({ html, rows, bytes, descriptionLimit }, index) => {
+    const output = path.join(directory, pageFilename(index + 1));
+    fs.writeFileSync(output, html);
+    console.log(`Wrote ${path.relative(ROOT, output)}: ${rows} rows, ${bytes} bytes${descriptionLimit ? ` (descriptions capped at ${descriptionLimit} characters)` : ''}.`);
+  });
+  // Old rolling continuation files are intentionally left in place, but are
+  // not linked if the new rolling view uses fewer pages.
+}
+
+function writePageSet(filename, options) {
+  writePages(filename, buildPages(options));
 }
 
 function isTracked(filename) {
@@ -214,7 +268,7 @@ const today = melbourneDate();
 const rollingStart = addDays(today, -6);
 const rollingRecords = records.filter((record) => record.logged_date >= rollingStart && record.logged_date <= today);
 const rollingTitle = 'Things people I follow make and star – by @ksouth';
-writePage(path.join(OUTPUT_DIR, 'index.html'), {
+writePageSet(path.join(OUTPUT_DIR, 'index.html'), {
   title: rollingTitle,
   range: `Last seven days: ${rollingStart} to ${today}`,
   nav: '',
@@ -237,11 +291,13 @@ if (records.length) {
       const existingBytes = fs.statSync(filename).size;
       console.log(`Preserved completed week ${start} to ${end}: ${existingBytes} bytes.`);
       const existing = fs.readFileSync(filename, 'utf8');
+      const existingPageCount = Number(existing.match(/data-feed-pages="(\d+)"/)?.[1] || 1);
+      const existingPaths = Array.from({ length: existingPageCount }, (_, i) => path.join(path.dirname(filename), pageFilename(i + 1)));
       if (!existing.includes(`name="feed-layout-version" content="${FEED_LAYOUT_VERSION}"`)) {
         const frozenDataPath = path.join(OUTPUT_DIR, start, 'feed.jsonl');
         if (!fs.existsSync(frozenDataPath)) throw new Error(`Missing frozen data for completed week ${start}.`);
         const frozenRecords = readWeekData(frozenDataPath);
-        const page = buildHtml({
+        const pages = buildPages({
           title: `Things people I follow make and star – by @ksouth – ${start} to ${end}`,
           range: `Friday to Thursday: ${start} to ${end}`,
           nav: weekNavigation(completedWeeks, index),
@@ -249,17 +305,22 @@ if (records.length) {
           dashboardLink: '../../index.html',
           records: frozenRecords,
         });
-        const existingRows = [...existing.matchAll(/<tr data-stream="/g)].length;
-        if (page.rows !== existingRows) throw new Error(`Frozen week ${start} has ${frozenRecords.length} data records but ${existingRows} rendered rows.`);
-        fs.writeFileSync(filename, page.html);
+        const existingRows = existingPaths.reduce((count, pagePath) => {
+          const html = pagePath === filename ? existing : fs.readFileSync(pagePath, 'utf8');
+          return count + [...html.matchAll(/<tr data-stream="/g)].length;
+        }, 0);
+        if (frozenRecords.length !== existingRows) throw new Error(`Frozen week ${start} has ${frozenRecords.length} data records but ${existingRows} rendered rows.`);
+        writePages(filename, pages);
         console.log(`Updated table layout from ${frozenRecords.length} frozen records in ${path.relative(ROOT, filename)}.`);
       } else {
         // Navigation and layout may change; completed-week data must come from its frozen snapshot, never live retention.
-        updateWeekNavigation(filename, weekNavigation(completedWeeks, index), '<a href="../archive/">feed archive</a>');
+        for (const pagePath of existingPaths) {
+          updateWeekNavigation(pagePath, weekNavigation(completedWeeks, index), '<a href="../archive/">feed archive</a>');
+        }
       }
     } else {
       if (!weekRecords.length) continue;
-      writePage(filename, {
+      writePageSet(filename, {
         title: `Things people I follow make and star – by @ksouth – ${start} to ${end}`,
         range: `Friday to Thursday: ${start} to ${end}`,
         nav: weekNavigation(completedWeeks, index),
