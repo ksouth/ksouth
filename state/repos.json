@@ -1758,5 +1758,13 @@
   "R_kgDOWQJHrQ": {
     "name_with_owner": "ksouth/mcpb",
     "first_seen": null
+  },
+  "R_kgDOWQvAXg": {
+    "name_with_owner": "ksouth/DiCE",
+    "first_seen": null
+  },
+  "R_kgDOWQvGgw": {
+    "name_with_owner": "ksouth/stable-worldmodel",
+    "first_seen": null
   }
 }
