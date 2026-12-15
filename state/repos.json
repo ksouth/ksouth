@@ -1766,5 +1766,29 @@
   "R_kgDOWQvGgw": {
     "name_with_owner": "ksouth/stable-worldmodel",
     "first_seen": null
+  },
+  "R_kgDOWUi4_A": {
+    "name_with_owner": "ksouth/fabrice-ai",
+    "first_seen": null
+  },
+  "R_kgDOWUii_g": {
+    "name_with_owner": "ksouth/golf-scanner",
+    "first_seen": null
+  },
+  "R_kgDOWUipmg": {
+    "name_with_owner": "ksouth/crewAI",
+    "first_seen": null
+  },
+  "R_kgDOWUiZPA": {
+    "name_with_owner": "ksouth/golf",
+    "first_seen": null
+  },
+  "R_kgDOWUj06w": {
+    "name_with_owner": "ksouth/photocraft",
+    "first_seen": null
+  },
+  "R_kgDOWUjsKQ": {
+    "name_with_owner": "ksouth/transformers.js",
+    "first_seen": null
   }
 }
