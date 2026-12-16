@@ -1,8 +1,22 @@
 [
   {
     "date": "2026-12-16",
-    "generated_at": "2026-12-15T15:21:09.860Z",
+    "generated_at": "2026-12-16T09:29:04.207Z",
     "items": [
+      {
+        "owner": "0xrlawrence",
+        "name": "wifit3",
+        "url": "https://github.com/0xrlawrence/wifit3",
+        "type": "fork",
+        "parent": "derv82/wifit3",
+        "parent_url": "https://github.com/derv82/wifit3",
+        "parent_stars": 4185,
+        "created_at": "2026-06-20",
+        "language": "Python",
+        "stars": 0,
+        "description": "Wifite but USB-only & cross-platform.",
+        "first_seen": "2026-12-16"
+      },
       {
         "owner": "0xSero",
         "name": "obliterate-model",
@@ -60,6 +74,48 @@
         "first_seen": "2026-12-16"
       },
       {
+        "owner": "2SinceJuly",
+        "name": "open-guardrail",
+        "url": "https://github.com/2SinceJuly/open-guardrail",
+        "type": "fork",
+        "parent": "alibaba/open-guardrail",
+        "parent_url": "https://github.com/alibaba/open-guardrail",
+        "parent_stars": 229,
+        "created_at": "2026-11-04",
+        "language": "Go",
+        "stars": 0,
+        "description": "Don't just filter what AI agents say — gate what they do. Deterministic, evidence-based action guardrails for AI agents & production workflows.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "AdityaxDeore",
+        "name": "cli",
+        "url": "https://github.com/AdityaxDeore/cli",
+        "type": "fork",
+        "parent": "npm/cli",
+        "parent_url": "https://github.com/npm/cli",
+        "parent_stars": 10309,
+        "created_at": "2018-07-05",
+        "language": "JavaScript",
+        "stars": 0,
+        "description": "the package manager for JavaScript",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "AdityaxDeore",
+        "name": "poetry-core",
+        "url": "https://github.com/AdityaxDeore/poetry-core",
+        "type": "fork",
+        "parent": "python-poetry/poetry-core",
+        "parent_url": "https://github.com/python-poetry/poetry-core",
+        "parent_stars": 483,
+        "created_at": "2020-02-07",
+        "language": "Python",
+        "stars": 0,
+        "description": "Poetry PEP 517 Build Backend & Core Utilities",
+        "first_seen": "2026-12-16"
+      },
+      {
         "owner": "Afloat16",
         "name": "adebench",
         "url": "https://github.com/Afloat16/adebench",
@@ -89,6 +145,34 @@
       },
       {
         "owner": "Afloat16",
+        "name": "freefall",
+        "url": "https://github.com/Afloat16/freefall",
+        "type": "fork",
+        "parent": "walidboulanouar/freefall",
+        "parent_url": "https://github.com/walidboulanouar/freefall",
+        "parent_stars": 11909,
+        "created_at": "2026-12-15",
+        "language": "Python",
+        "stars": 0,
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "Afloat16",
+        "name": "harness",
+        "url": "https://github.com/Afloat16/harness",
+        "type": "fork",
+        "parent": "benchdai/harness",
+        "parent_url": "https://github.com/benchdai/harness",
+        "parent_stars": 0,
+        "created_at": "2026-05-11",
+        "language": "Python",
+        "stars": 0,
+        "description": "Neutral benchmark harness for AI memory systems. Run LongMemEval, LoCoMo against any adapter.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "Afloat16",
         "name": "llm.asm",
         "url": "https://github.com/Afloat16/llm.asm",
         "type": "fork",
@@ -99,6 +183,20 @@
         "language": "Assembly",
         "stars": 0,
         "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "Afloat16",
+        "name": "MemoryStackBench",
+        "url": "https://github.com/Afloat16/MemoryStackBench",
+        "type": "fork",
+        "parent": "aetna000/MemoryStackBench",
+        "parent_url": "https://github.com/aetna000/MemoryStackBench",
+        "parent_stars": 6,
+        "created_at": "2026-07-06",
+        "language": "HTML",
+        "stars": 0,
+        "description": "an automated benchmark farm for agent memory frameworks.",
         "first_seen": "2026-12-16"
       },
       {
@@ -116,6 +214,20 @@
         "first_seen": "2026-12-16"
       },
       {
+        "owner": "AgentSparko",
+        "name": "storm-passage",
+        "url": "https://github.com/AgentSparko/storm-passage",
+        "type": "fork",
+        "parent": "heldeneye/storm-passage",
+        "parent_url": "https://github.com/heldeneye/storm-passage",
+        "parent_stars": 129,
+        "created_at": "2026-12-12",
+        "language": "TypeScript",
+        "stars": 0,
+        "description": "Pilot a small boat through a storm at sea in this 3D browser game built with Three.js and WebGL 2.",
+        "first_seen": "2026-12-16"
+      },
+      {
         "owner": "amanharwara",
         "name": "lexical",
         "url": "https://github.com/amanharwara/lexical",
@@ -130,6 +242,20 @@
         "first_seen": "2026-12-16"
       },
       {
+        "owner": "AndrewBrown-USDA",
+        "name": "SSURGO-Portal",
+        "url": "https://github.com/AndrewBrown-USDA/SSURGO-Portal",
+        "type": "fork",
+        "parent": "kylestephens-USDA/SSURGO-Portal",
+        "parent_url": "https://github.com/kylestephens-USDA/SSURGO-Portal",
+        "parent_stars": 1,
+        "created_at": "2026-12-07",
+        "language": "JavaScript",
+        "stars": 0,
+        "description": "Official source code and release repository for the USDA SSURGO Portal application.",
+        "first_seen": "2026-12-16"
+      },
+      {
         "owner": "anomalyco",
         "name": "baku-upstream-mirror",
         "url": "https://github.com/anomalyco/baku-upstream-mirror",
@@ -141,6 +267,20 @@
         "language": "",
         "stars": 0,
         "description": "SHA-256 pinned upstream dependency mirror for anomalyco/baku builds",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "anomalyco",
+        "name": "bpack",
+        "url": "https://github.com/anomalyco/bpack",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-16",
+        "language": "Python",
+        "stars": 3,
+        "description": "Build Linux container images with Blood. Native scratch builds and a BuildKit backend for full Dockerfiles.",
         "first_seen": "2026-12-16"
       },
       {
@@ -172,6 +312,20 @@
         "first_seen": "2026-12-16"
       },
       {
+        "owner": "anomalyco",
+        "name": "thorn-packages",
+        "url": "https://github.com/anomalyco/thorn-packages",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-15",
+        "language": "JavaScript",
+        "stars": 0,
+        "description": "the default package registry for thorn",
+        "first_seen": "2026-12-16"
+      },
+      {
         "owner": "AnswerDotAI",
         "name": "jety",
         "url": "https://github.com/AnswerDotAI/jety",
@@ -197,6 +351,76 @@
         "language": "C++",
         "stars": 0,
         "description": "uvdbproxy — MySQL 主从代理测试与路由（MIT / C++ / libuvcpp；从库可选 MySQL 协议兼容引擎）",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "api-evangelist",
+        "name": "flowglad",
+        "url": "https://github.com/api-evangelist/flowglad",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-16",
+        "language": "",
+        "stars": 0,
+        "description": "Company profile (portfolio lead) — Flowglad",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "api-evangelist",
+        "name": "floworks",
+        "url": "https://github.com/api-evangelist/floworks",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-16",
+        "language": "",
+        "stars": 0,
+        "description": "Company profile (portfolio lead) — Floworks AI",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "api-evangelist",
+        "name": "flowspace",
+        "url": "https://github.com/api-evangelist/flowspace",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-16",
+        "language": "",
+        "stars": 0,
+        "description": "Company profile (portfolio lead) — Flowspace",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "api-evangelist",
+        "name": "flowtel",
+        "url": "https://github.com/api-evangelist/flowtel",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-16",
+        "language": "",
+        "stars": 0,
+        "description": "Company profile (portfolio lead) — Flowtel",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "api-evangelist",
+        "name": "fluently",
+        "url": "https://github.com/api-evangelist/fluently",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-16",
+        "language": "",
+        "stars": 0,
+        "description": "Company profile (portfolio lead) — Fluently",
         "first_seen": "2026-12-16"
       },
       {
@@ -312,6 +536,20 @@
         "first_seen": "2026-12-16"
       },
       {
+        "owner": "beardthelion",
+        "name": "faultline",
+        "url": "https://github.com/beardthelion/faultline",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-15",
+        "language": "Python",
+        "stars": 0,
+        "description": "Long-context fault correlation for hardware and edge fleets: pack 72h of logs, configs, datasheets and tickets into one prompt and rank root causes with SubQ Savant 1.4.",
+        "first_seen": "2026-12-16"
+      },
+      {
         "owner": "beaugunderson",
         "name": "frigate-hass-integration",
         "url": "https://github.com/beaugunderson/frigate-hass-integration",
@@ -340,6 +578,34 @@
         "first_seen": "2026-12-16"
       },
       {
+        "owner": "ben-gy",
+        "name": "incite-concept",
+        "url": "https://github.com/ben-gy/incite-concept",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-15",
+        "language": "",
+        "stars": 0,
+        "description": "Incite, money tools for Up bank customers: its home page, kept as a shelved concept",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "ben-gy",
+        "name": "kestrel-concept",
+        "url": "https://github.com/ben-gy/kestrel-concept",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-15",
+        "language": "",
+        "stars": 0,
+        "description": "Kestrel, an AI travel agent for Australian companies: its home page, kept as a shelved concept",
+        "first_seen": "2026-12-16"
+      },
+      {
         "owner": "BeqaKs",
         "name": "go-concurrency-talk",
         "url": "https://github.com/BeqaKs/go-concurrency-talk",
@@ -351,6 +617,34 @@
         "language": "CSS",
         "stars": 0,
         "description": "Interactive presentation: Concurrency in Go",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "bytedance",
+        "name": "Invariant-kernel",
+        "url": "https://github.com/bytedance/Invariant-kernel",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-14",
+        "language": "Python",
+        "stars": 2,
+        "description": "Fast and bitwise-consistent kernels for LLM reinforcement learning, training, and inference",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "bytedance",
+        "name": "OpsHarness",
+        "url": "https://github.com/bytedance/OpsHarness",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-15",
+        "language": "Python",
+        "stars": 2,
+        "description": "A self-evolving root cause analysis (RCA) plugin for general coding agent",
         "first_seen": "2026-12-16"
       },
       {
@@ -410,6 +704,20 @@
         "first_seen": "2026-12-16"
       },
       {
+        "owner": "comfuture",
+        "name": "hamchi",
+        "url": "https://github.com/comfuture/hamchi",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-16",
+        "language": "Dart",
+        "stars": 0,
+        "description": "Hamchi · A Flutter AI agent with OpenAI Realtime voice, Cloudflare Browser Run and an encrypted Cloud Vault.",
+        "first_seen": "2026-12-16"
+      },
+      {
         "owner": "Deicyde",
         "name": "alpoge-dec14",
         "url": "https://github.com/Deicyde/alpoge-dec14",
@@ -425,6 +733,34 @@
       },
       {
         "owner": "Deicyde",
+        "name": "alpoge-lean-deobfuscated",
+        "url": "https://github.com/Deicyde/alpoge-lean-deobfuscated",
+        "type": "fork",
+        "parent": "1337isnot1337/alpoge-lean-deobfuscated",
+        "parent_url": "https://github.com/1337isnot1337/alpoge-lean-deobfuscated",
+        "parent_stars": 17,
+        "created_at": "2026-12-14",
+        "language": "Lean",
+        "stars": 0,
+        "description": "Work in progress · An independent, annotated reading edition of the Alpöge–Anonymous–Claude Lean proofs, starting with rational abc.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "Deicyde",
+        "name": "astra-6-3-math",
+        "url": "https://github.com/Deicyde/astra-6-3-math",
+        "type": "fork",
+        "parent": "elliotglazer/astra-6-3-math",
+        "parent_url": "https://github.com/elliotglazer/astra-6-3-math",
+        "parent_stars": 10,
+        "created_at": "2026-12-12",
+        "language": "TeX",
+        "stars": 0,
+        "description": "Math papers by GPT-6.3 Astra which have been thoroughly audited and documented per the Protocol A framework.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "Deicyde",
         "name": "cohen-tauceti",
         "url": "https://github.com/Deicyde/cohen-tauceti",
         "type": "source",
@@ -435,6 +771,20 @@
         "language": "Python",
         "stars": 0,
         "description": "The Cohen structure theorem: an informal companion to TauCeti, annotated with Literature Links.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "Deicyde",
+        "name": "math-1",
+        "url": "https://github.com/Deicyde/math-1",
+        "type": "fork",
+        "parent": "kzoacn/math",
+        "parent_url": "https://github.com/kzoacn/math",
+        "parent_stars": 58,
+        "created_at": "2026-12-13",
+        "language": "Lean",
+        "stars": 0,
+        "description": "Mathematical preprints, Lean formalizations, and reproducible experiments.",
         "first_seen": "2026-12-16"
       },
       {
@@ -480,6 +830,20 @@
         "first_seen": "2026-12-16"
       },
       {
+        "owner": "EOL",
+        "name": "user_feedback",
+        "url": "https://github.com/EOL/user_feedback",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-15",
+        "language": "",
+        "stars": 0,
+        "description": "",
+        "first_seen": "2026-12-16"
+      },
+      {
         "owner": "erkamyaman",
         "name": "Cap",
         "url": "https://github.com/erkamyaman/Cap",
@@ -494,6 +858,34 @@
         "first_seen": "2026-12-16"
       },
       {
+        "owner": "erkamyaman",
+        "name": "transloco-rs",
+        "url": "https://github.com/erkamyaman/transloco-rs",
+        "type": "fork",
+        "parent": "jsverse/transloco",
+        "parent_url": "https://github.com/jsverse/transloco",
+        "parent_stars": 2288,
+        "created_at": "2019-08-09",
+        "language": "TypeScript",
+        "stars": 1,
+        "description": "🚀 😍 The internationalization (i18n) library for Angular (rust port)",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "facebookresearch",
+        "name": "finding-visibility-replay",
+        "url": "https://github.com/facebookresearch/finding-visibility-replay",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-14",
+        "language": "Python",
+        "stars": 0,
+        "description": "Offline replay of recorded aggregate findings across narrower and broader review scopes. Does not run a scanner.",
+        "first_seen": "2026-12-16"
+      },
+      {
         "owner": "facebookresearch",
         "name": "gate-delivery-control-replay",
         "url": "https://github.com/facebookresearch/gate-delivery-control-replay",
@@ -505,6 +897,48 @@
         "language": "Python",
         "stars": 0,
         "description": "Python tools for replaying recorded repeatability and recording-fidelity checks offline, without running the original gate or experiments.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "facebookresearch",
+        "name": "recorded-output-agreement-replay",
+        "url": "https://github.com/facebookresearch/recorded-output-agreement-replay",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-12",
+        "language": "Python",
+        "stars": 0,
+        "description": "Recompute recorded output agreement from aggregate counts without running a judge or replaying inputs.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "facebookresearch",
+        "name": "reply-provenance-count-replay",
+        "url": "https://github.com/facebookresearch/reply-provenance-count-replay",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-14",
+        "language": "Python",
+        "stars": 0,
+        "description": "Offline replay that verifies recorded reply-to-read provenance counts without running an agent or its tools.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "facebookresearch",
+        "name": "watermark-cohort-count-replay",
+        "url": "https://github.com/facebookresearch/watermark-cohort-count-replay",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-12",
+        "language": "Python",
+        "stars": 0,
+        "description": "Verify recorded document counts across language cohorts in a text-watermark study. Does not run a detector or recalculate cutoffs.",
         "first_seen": "2026-12-16"
       },
       {
@@ -564,6 +998,48 @@
         "first_seen": "2026-12-16"
       },
       {
+        "owner": "github",
+        "name": "pr-artifacts-getting-started",
+        "url": "https://github.com/github/pr-artifacts-getting-started",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-14",
+        "language": "JavaScript",
+        "stars": 16,
+        "description": "Getting started with PR artifacts: a task-board demo, a Markdown assessment, and an interactive visual diff.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "Houyunyun",
+        "name": "daily-checkin",
+        "url": "https://github.com/Houyunyun/daily-checkin",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-16",
+        "language": "HTML",
+        "stars": 0,
+        "description": "",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "htlou",
+        "name": "CausalIH",
+        "url": "https://github.com/htlou/CausalIH",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-16",
+        "language": "",
+        "stars": 0,
+        "description": "",
+        "first_seen": "2026-12-16"
+      },
+      {
         "owner": "IAlibay",
         "name": "kartograf-feedstock",
         "url": "https://github.com/IAlibay/kartograf-feedstock",
@@ -603,6 +1079,76 @@
         "language": "Python",
         "stars": 0,
         "description": "A collective list of free APIs",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "ishandutta2007",
+        "name": "Awesome-People-Analytics",
+        "url": "https://github.com/ishandutta2007/Awesome-People-Analytics",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-16",
+        "language": "",
+        "stars": 0,
+        "description": "Top People Analytics (Opensource)  Star if you like it! ",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "ishandutta2007",
+        "name": "Awesome-People-Workforce-Analytics",
+        "url": "https://github.com/ishandutta2007/Awesome-People-Workforce-Analytics",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-16",
+        "language": "",
+        "stars": 0,
+        "description": "Top People Workforce Analytics (Opensource)  Star if you like it! ",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "ishandutta2007",
+        "name": "Awesome-Performance-Reviews-Management",
+        "url": "https://github.com/ishandutta2007/Awesome-Performance-Reviews-Management",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-16",
+        "language": "",
+        "stars": 0,
+        "description": "Top Performance Reviews Management (Opensource)  Star if you like it! ",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "ishandutta2007",
+        "name": "Awesome-Performance-Talent-Management",
+        "url": "https://github.com/ishandutta2007/Awesome-Performance-Talent-Management",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-16",
+        "language": "",
+        "stars": 0,
+        "description": "Top Performance Talent Management (Opensource)  Star if you like it! ",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "ishandutta2007",
+        "name": "Awesome-Personal-Finance-Credit-Monitoring",
+        "url": "https://github.com/ishandutta2007/Awesome-Personal-Finance-Credit-Monitoring",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-16",
+        "language": "",
+        "stars": 0,
+        "description": "Top Personal Finance Credit Monitoring (Opensource)  Star if you like it! ",
         "first_seen": "2026-12-16"
       },
       {
@@ -676,6 +1222,20 @@
         "first_seen": "2026-12-16"
       },
       {
+        "owner": "itsJai42",
+        "name": "poe2-overlay",
+        "url": "https://github.com/itsJai42/poe2-overlay",
+        "type": "fork",
+        "parent": "andre-lund/poe2-overlay",
+        "parent_url": "https://github.com/andre-lund/poe2-overlay",
+        "parent_stars": 5,
+        "created_at": "2026-07-02",
+        "language": "Rust",
+        "stars": 0,
+        "description": "Wayland-native Path of Exile 2 trade overlay for KDE Plasma — layer-shell price checks over the fullscreen game (Tauri 2 + Rust + Vue)",
+        "first_seen": "2026-12-16"
+      },
+      {
         "owner": "janbam",
         "name": "pi-clarify",
         "url": "https://github.com/janbam/pi-clarify",
@@ -687,6 +1247,20 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Pi extension: rewrite rough prompts into precise technical prompts before send",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "jay23606",
+        "name": "FrieghtFlow",
+        "url": "https://github.com/jay23606/FrieghtFlow",
+        "type": "fork",
+        "parent": "CodeGirlsInc/FrieghtFlow",
+        "parent_url": "https://github.com/CodeGirlsInc/FrieghtFlow",
+        "parent_stars": 20,
+        "created_at": "2025-02-09",
+        "language": "TypeScript",
+        "stars": 0,
+        "description": "A Web3-enabled logistics and supply chain platform built on the Stellar ecosystem, designed to streamline freight and cargo operations for small businesses, large enterprises, and independent shippers.",
         "first_seen": "2026-12-16"
       },
       {
@@ -705,6 +1279,20 @@
       },
       {
         "owner": "jay23606",
+        "name": "Kenri",
+        "url": "https://github.com/jay23606/Kenri",
+        "type": "fork",
+        "parent": "SynthReaper/Kenri",
+        "parent_url": "https://github.com/SynthReaper/Kenri",
+        "parent_stars": 14,
+        "created_at": "2026-12-02",
+        "language": "Go",
+        "stars": 0,
+        "description": "A public benefits directory with private eligibility checks.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "jay23606",
         "name": "omna-plugin",
         "url": "https://github.com/jay23606/omna-plugin",
         "type": "fork",
@@ -715,6 +1303,20 @@
         "language": "Python",
         "stars": 0,
         "description": "Omna — mask secrets and PII before your prompt leaves the machine. One local proxy for Claude Code, aider, Codex CLI and the Anthropic/OpenAI SDKs.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "jay23606",
+        "name": "phantom",
+        "url": "https://github.com/jay23606/phantom",
+        "type": "fork",
+        "parent": "alok-108/phantom",
+        "parent_url": "https://github.com/alok-108/phantom",
+        "parent_stars": 6,
+        "created_at": "2026-10-21",
+        "language": "Python",
+        "stars": 0,
+        "description": "Phantom: dual-layer Python language — structured instructions in ordinary Python source. Beginner-friendly open source with good first issues!",
         "first_seen": "2026-12-16"
       },
       {
@@ -747,6 +1349,20 @@
       },
       {
         "owner": "jay23606",
+        "name": "Simple-Organizer",
+        "url": "https://github.com/jay23606/Simple-Organizer",
+        "type": "fork",
+        "parent": "FreakySneaky787/Simple-Organizer",
+        "parent_url": "https://github.com/FreakySneaky787/Simple-Organizer",
+        "parent_stars": 15,
+        "created_at": "2026-08-12",
+        "language": "Python",
+        "stars": 0,
+        "description": "Sort a messy folder into Images, Documents, Archives and more – with preview, undo, duplicate finder and auto-organize. Windows & Linux.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "jay23606",
         "name": "sleepytoken",
         "url": "https://github.com/jay23606/sleepytoken",
         "type": "fork",
@@ -757,6 +1373,20 @@
         "language": "Rust",
         "stars": 0,
         "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "jay23606",
+        "name": "topo",
+        "url": "https://github.com/jay23606/topo",
+        "type": "fork",
+        "parent": "finwitz/topo",
+        "parent_url": "https://github.com/finwitz/topo",
+        "parent_stars": 7,
+        "created_at": "2026-11-24",
+        "language": "Python",
+        "stars": 0,
+        "description": "Zoomable maps of software systems, read from their code",
         "first_seen": "2026-12-16"
       },
       {
@@ -858,6 +1488,20 @@
         "first_seen": "2026-12-16"
       },
       {
+        "owner": "LaansDole",
+        "name": "mio-macos-fix",
+        "url": "https://github.com/LaansDole/mio-macos-fix",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-16",
+        "language": "Shell",
+        "stars": 0,
+        "description": "Fix MIO: Memories in Orbit 'Incompatible GPU' / crash on Mac (CrossOver, NotProton) with D3DMetal 4",
+        "first_seen": "2026-12-16"
+      },
+      {
         "owner": "LiorZ",
         "name": "freespace3",
         "url": "https://github.com/LiorZ/freespace3",
@@ -872,6 +1516,20 @@
         "first_seen": "2026-12-16"
       },
       {
+        "owner": "lizTheDeveloper",
+        "name": "my_cool_game",
+        "url": "https://github.com/lizTheDeveloper/my_cool_game",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-15",
+        "language": "",
+        "stars": 0,
+        "description": "",
+        "first_seen": "2026-12-16"
+      },
+      {
         "owner": "Magicianhax",
         "name": "stax-kids",
         "url": "https://github.com/Magicianhax/stax-kids",
@@ -883,6 +1541,20 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Children do chores and get paid in small pieces of companies they know. Android app for Solana Seeker.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "manncodes",
+        "name": "open-skydive",
+        "url": "https://github.com/manncodes/open-skydive",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-16",
+        "language": "Python",
+        "stars": 0,
+        "description": "A local computer-use agent for Windows and Linux. Watch it work in a disposable Ubuntu VM, take control, and inspect each decision.",
         "first_seen": "2026-12-16"
       },
       {
@@ -984,6 +1656,76 @@
         "first_seen": "2026-12-16"
       },
       {
+        "owner": "mccalpink",
+        "name": "pyjson5",
+        "url": "https://github.com/mccalpink/pyjson5",
+        "type": "fork",
+        "parent": "dpranke/pyjson5",
+        "parent_url": "https://github.com/dpranke/pyjson5",
+        "parent_stars": 286,
+        "created_at": "2015-03-26",
+        "language": "Python",
+        "stars": 0,
+        "description": "A Python implementation of the JSON5 data format",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "mccalpink",
+        "name": "volvo2mqtt",
+        "url": "https://github.com/mccalpink/volvo2mqtt",
+        "type": "fork",
+        "parent": "Dielee/volvo2mqtt",
+        "parent_url": "https://github.com/Dielee/volvo2mqtt",
+        "parent_stars": 180,
+        "created_at": "2023-06-18",
+        "language": "Python",
+        "stars": 0,
+        "description": "Home Assistant addon for connecting AAOS Volvos",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "mdjastrzebski",
+        "name": "e2e-repro-gliding-tap",
+        "url": "https://github.com/mdjastrzebski/e2e-repro-gliding-tap",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-15",
+        "language": "TypeScript",
+        "stars": 0,
+        "description": "Repro: e2e actions on a gliding iOS list (scrollUntilVisible returns mid-glide)",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "mdjastrzebski",
+        "name": "e2e-repro-scroll-transition",
+        "url": "https://github.com/mdjastrzebski/e2e-repro-scroll-transition",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-16",
+        "language": "TypeScript",
+        "stars": 0,
+        "description": "Repro: e2e scrollUntilVisible swipes on an outdated read and scrolls away from a visible target",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "mdjastrzebski",
+        "name": "testing-oracles-ref",
+        "url": "https://github.com/mdjastrzebski/testing-oracles-ref",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-15",
+        "language": "TypeScript",
+        "stars": 0,
+        "description": "",
+        "first_seen": "2026-12-16"
+      },
+      {
         "owner": "METR",
         "name": "kestrel-assets",
         "url": "https://github.com/METR/kestrel-assets",
@@ -1026,6 +1768,34 @@
         "first_seen": "2026-12-16"
       },
       {
+        "owner": "muellerberndt",
+        "name": "learning-physical-spider",
+        "url": "https://github.com/muellerberndt/learning-physical-spider",
+        "type": "fork",
+        "parent": "blumenkistl/learning-physical-spider",
+        "parent_url": "https://github.com/blumenkistl/learning-physical-spider",
+        "parent_stars": 0,
+        "created_at": "2026-11-15",
+        "language": "Python",
+        "stars": 0,
+        "description": "A Cadence brain learning to walk in an eight-legged MuJoCo body",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "mukul975",
+        "name": "BHEU26-Anthropic-Cybersecurity-Skills",
+        "url": "https://github.com/mukul975/BHEU26-Anthropic-Cybersecurity-Skills",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-15",
+        "language": "Python",
+        "stars": 0,
+        "description": "",
+        "first_seen": "2026-12-16"
+      },
+      {
         "owner": "mvanhorn",
         "name": "dotdot",
         "url": "https://github.com/mvanhorn/dotdot",
@@ -1037,6 +1807,48 @@
         "language": "Rust",
         "stars": 0,
         "description": "Turn a 2nd-gen Amazon Echo Dot (postmarketOS/Nura) into a Wi-Fi voice satellite for ChatGPT Dot or any open voice AI stack — single Rust binary.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "mvanhorn",
+        "name": "reav",
+        "url": "https://github.com/mvanhorn/reav",
+        "type": "fork",
+        "parent": "kunchenguid/reav",
+        "parent_url": "https://github.com/kunchenguid/reav",
+        "parent_stars": 236,
+        "created_at": "2026-12-12",
+        "language": "Python",
+        "stars": 3,
+        "description": "Agent skill that reverse engineers any video - its hook, pacing, edit, camera, look, text and sound - with timecoded evidence, and writes a recipe to make one like it.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "mvanhorn",
+        "name": "rust-anything",
+        "url": "https://github.com/mvanhorn/rust-anything",
+        "type": "fork",
+        "parent": "erkamyaman/rust-anything",
+        "parent_url": "https://github.com/erkamyaman/rust-anything",
+        "parent_stars": 16975,
+        "created_at": "2026-11-16",
+        "language": "Rust",
+        "stars": 1,
+        "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "mvanhorn",
+        "name": "rusty-teams",
+        "url": "https://github.com/mvanhorn/rusty-teams",
+        "type": "fork",
+        "parent": "danieldaeschle/rusty-teams",
+        "parent_url": "https://github.com/danieldaeschle/rusty-teams",
+        "parent_stars": 2147,
+        "created_at": "2026-10-07",
+        "language": "Rust",
+        "stars": 0,
+        "description": "A fast, native Microsoft Teams chat client.",
         "first_seen": "2026-12-16"
       },
       {
@@ -1124,6 +1936,20 @@
         "first_seen": "2026-12-16"
       },
       {
+        "owner": "Nasaltron",
+        "name": "recipe-lab-mt",
+        "url": "https://github.com/Nasaltron/recipe-lab-mt",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-16",
+        "language": "HTML",
+        "stars": 0,
+        "description": "scratch",
+        "first_seen": "2026-12-16"
+      },
+      {
         "owner": "nplresearch",
         "name": "congress-coalition-size",
         "url": "https://github.com/nplresearch/congress-coalition-size",
@@ -1149,6 +1975,34 @@
         "language": "",
         "stars": 0,
         "description": "Releases of the NutriTrack Android app (APKs and the signed update manifest the app checks)",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "Patrick-Erichsen",
+        "name": "mapbox-agent-skills",
+        "url": "https://github.com/Patrick-Erichsen/mapbox-agent-skills",
+        "type": "fork",
+        "parent": "mapbox/mapbox-agent-skills",
+        "parent_url": "https://github.com/mapbox/mapbox-agent-skills",
+        "parent_stars": 93,
+        "created_at": "2026-01-29",
+        "language": "JavaScript",
+        "stars": 0,
+        "description": "",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "Patrick-Erichsen",
+        "name": "youdotcom-agent-skills",
+        "url": "https://github.com/Patrick-Erichsen/youdotcom-agent-skills",
+        "type": "fork",
+        "parent": "youdotcom-oss/agent-skills",
+        "parent_url": "https://github.com/youdotcom-oss/agent-skills",
+        "parent_stars": 112,
+        "created_at": "2026-01-26",
+        "language": "TypeScript",
+        "stars": 0,
+        "description": "You.com skills and plugins for web search, content extraction, research, finance, and integration discovery, helping AI agents build with up-to-date web context.",
         "first_seen": "2026-12-16"
       },
       {
@@ -1222,6 +2076,34 @@
         "first_seen": "2026-12-16"
       },
       {
+        "owner": "rehtse-Z",
+        "name": "Portfolio",
+        "url": "https://github.com/rehtse-Z/Portfolio",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-15",
+        "language": "HTML",
+        "stars": 0,
+        "description": "",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "richinseattle",
+        "name": "zword",
+        "url": "https://github.com/richinseattle/zword",
+        "type": "fork",
+        "parent": "sai2fast/zword",
+        "parent_url": "https://github.com/sai2fast/zword",
+        "parent_stars": 3113,
+        "created_at": "2026-12-07",
+        "language": "Rust",
+        "stars": 0,
+        "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+        "first_seen": "2026-12-16"
+      },
+      {
         "owner": "robert3005",
         "name": "Curator",
         "url": "https://github.com/robert3005/Curator",
@@ -1289,6 +2171,20 @@
         "language": "C++",
         "stars": 0,
         "description": "An Open Source Machine Learning Framework for Everyone",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "rohanarun",
+        "name": "super-vision-paper",
+        "url": "https://github.com/rohanarun/super-vision-paper",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-15",
+        "language": "TeX",
+        "stars": 0,
+        "description": "Super-Vision: Unified Token-Native Spatial and Logical-Reasoning Computer Vision via Multi-Round VLM Post-Training (arXiv Preprint Draft)",
         "first_seen": "2026-12-16"
       },
       {
@@ -1390,6 +2286,48 @@
         "first_seen": "2026-12-16"
       },
       {
+        "owner": "SauersML",
+        "name": "gam-sae",
+        "url": "https://github.com/SauersML/gam-sae",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-16",
+        "language": "Rust",
+        "stars": 1,
+        "description": "Sparse autoencoders with manifold-valued latents, dictionaries and a torch bridge, on the gam engine",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "sharifhsn",
+        "name": "azure-activedirectory-identitymodel-extensions-for-dotnet",
+        "url": "https://github.com/sharifhsn/azure-activedirectory-identitymodel-extensions-for-dotnet",
+        "type": "fork",
+        "parent": "AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet",
+        "parent_url": "https://github.com/AzureAD/azure-activedirectory-identitymodel-extensions-for-dotnet",
+        "parent_stars": 1162,
+        "created_at": "2014-03-06",
+        "language": "C#",
+        "stars": 0,
+        "description": "IdentityModel extensions for .NET",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "sijial430",
+        "name": "PostTrainBench-fork",
+        "url": "https://github.com/sijial430/PostTrainBench-fork",
+        "type": "fork",
+        "parent": "aisa-group/PostTrainBench",
+        "parent_url": "https://github.com/aisa-group/PostTrainBench",
+        "parent_stars": 636,
+        "created_at": "2025-11-28",
+        "language": "Python",
+        "stars": 0,
+        "description": "Measuring how well CLI agents like Claude Code or Codex CLI can post-train base LLMs on a single H100 GPU in 10 hours",
+        "first_seen": "2026-12-16"
+      },
+      {
         "owner": "simplexai-labs",
         "name": "open-skydive",
         "url": "https://github.com/simplexai-labs/open-skydive",
@@ -1446,6 +2384,34 @@
         "first_seen": "2026-12-16"
       },
       {
+        "owner": "trukhinyuri",
+        "name": "monstarx-studio",
+        "url": "https://github.com/trukhinyuri/monstarx-studio",
+        "type": "fork",
+        "parent": "saadkamal/monstarx-studio",
+        "parent_url": "https://github.com/saadkamal/monstarx-studio",
+        "parent_stars": 6,
+        "created_at": "2026-12-10",
+        "language": "TypeScript",
+        "stars": 0,
+        "description": "Run a local model from a folder, with an optional adapter, behind a clean chat window and a local OpenAI-compatible API.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "trukhinyuri",
+        "name": "opensky",
+        "url": "https://github.com/trukhinyuri/opensky",
+        "type": "fork",
+        "parent": "saadkamal/opensky",
+        "parent_url": "https://github.com/saadkamal/opensky",
+        "parent_stars": 1471,
+        "created_at": "2026-12-14",
+        "language": "JavaScript",
+        "stars": 0,
+        "description": "An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
+        "first_seen": "2026-12-16"
+      },
+      {
         "owner": "vercel-labs",
         "name": "ai-startup",
         "url": "https://github.com/vercel-labs/ai-startup",
@@ -1471,6 +2437,34 @@
         "language": "TypeScript",
         "stars": 0,
         "description": "Sandbox Credential Binding (SCB) v0.1 — draft specification, conformance suite, and documentation",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "vercel-labs",
+        "name": "serena",
+        "url": "https://github.com/vercel-labs/serena",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-15",
+        "language": "Swift",
+        "stars": 0,
+        "description": "A native desktop UI framework for Swift on macOS, Linux, and Windows",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "vercel-labs",
+        "name": "serena-bench",
+        "url": "https://github.com/vercel-labs/serena-bench",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-15",
+        "language": "Swift",
+        "stars": 0,
+        "description": "Reproducible desktop UI benchmarks for Serena, SwiftUI and optional Rune",
         "first_seen": "2026-12-16"
       },
       {
@@ -1558,6 +2552,20 @@
         "first_seen": "2026-12-16"
       },
       {
+        "owner": "vincentkoc",
+        "name": "token-core-monorepo",
+        "url": "https://github.com/vincentkoc/token-core-monorepo",
+        "type": "fork",
+        "parent": "consenlabs/token-core-monorepo",
+        "parent_url": "https://github.com/consenlabs/token-core-monorepo",
+        "parent_stars": 34,
+        "created_at": "2022-10-17",
+        "language": "C",
+        "stars": 0,
+        "description": "Monorepo which contains token-core and imkey-core",
+        "first_seen": "2026-12-16"
+      },
+      {
         "owner": "Wanli-Lee",
         "name": "awesome-skydive",
         "url": "https://github.com/Wanli-Lee/awesome-skydive",
@@ -1569,6 +2577,104 @@
         "language": "Python",
         "stars": 6,
         "description": "A community collection of real-world OpenAI Skydive use cases, videos, and firsthand reports.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "Wanli-Lee",
+        "name": "freefall",
+        "url": "https://github.com/Wanli-Lee/freefall",
+        "type": "fork",
+        "parent": "walidboulanouar/freefall",
+        "parent_url": "https://github.com/walidboulanouar/freefall",
+        "parent_stars": 11908,
+        "created_at": "2026-12-15",
+        "language": "Python",
+        "stars": 0,
+        "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "wshobson",
+        "name": "decision-index",
+        "url": "https://github.com/wshobson/decision-index",
+        "type": "fork",
+        "parent": "apolinario/decision-index",
+        "parent_url": "https://github.com/apolinario/decision-index",
+        "parent_stars": 132,
+        "created_at": "2026-09-22",
+        "language": "Python",
+        "stars": 1,
+        "description": "Decision Index: reproduce the Jev decision-model benchmark suite locally or as one HF Job",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "zkasuran",
+        "name": "bond-markets",
+        "url": "https://github.com/zkasuran/bond-markets",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-11",
+        "language": "TypeScript",
+        "stars": 0,
+        "description": "The Seeker group chat where every price, call and PnL comes with a receipt. Coingecko API data, Mobile Wallet Adapter, Solana. Long Tail hackathon, Seeker Mobile Apps track.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "zkasuran",
+        "name": "breaking-changes",
+        "url": "https://github.com/zkasuran/breaking-changes",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-11",
+        "language": "TypeScript",
+        "stars": 0,
+        "description": "Your 2026 on Bluesky, written as release notes: what you shipped, what you read and the views you changed. Three models on Netlify AI Gateway.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "zkasuran",
+        "name": "dailymerge",
+        "url": "https://github.com/zkasuran/dailymerge",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-10",
+        "language": "TypeScript",
+        "stars": 0,
+        "description": "Yesterday's merged pull requests, as this morning's crossword. Built on Netlify AI Gateway.",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "zkasuran",
+        "name": "handover-fiber",
+        "url": "https://github.com/zkasuran/handover-fiber",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-12",
+        "language": "TypeScript",
+        "stars": 0,
+        "description": "Pay on delivery without cash: buyers lock payments on Fiber Network, couriers release them at the door",
+        "first_seen": "2026-12-16"
+      },
+      {
+        "owner": "zkasuran",
+        "name": "quorum",
+        "url": "https://github.com/zkasuran/quorum",
+        "type": "source",
+        "parent": null,
+        "parent_url": null,
+        "parent_stars": null,
+        "created_at": "2026-12-15",
+        "language": "TypeScript",
+        "stars": 0,
+        "description": "A camera helper for blind and low vision people that speaks only when vision models from ten AI labs agree. Built on Convex for Build Break.",
         "first_seen": "2026-12-16"
       }
     ]
