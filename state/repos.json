@@ -1203,6 +1203,30 @@
     "name_with_owner": "ksouth/scudbot",
     "first_seen": null
   },
+  "R_kgDOWaMeTQ": {
+    "name_with_owner": "ksouth/ichat2json",
+    "first_seen": null
+  },
+  "R_kgDOWaMfTw": {
+    "name_with_owner": "ksouth/convert-ichat-files",
+    "first_seen": null
+  },
+  "R_kgDOWaMZYw": {
+    "name_with_owner": "ksouth/ichat_recovery_tool",
+    "first_seen": null
+  },
+  "R_kgDOWao1QA": {
+    "name_with_owner": "ksouth/gedcom-to-visualmap",
+    "first_seen": null
+  },
+  "R_kgDOWao2zQ": {
+    "name_with_owner": "ksouth/obsidian-charted-roots",
+    "first_seen": null
+  },
+  "R_kgDOWao4Lg": {
+    "name_with_owner": "ksouth/gramps-web",
+    "first_seen": null
+  },
   "R_kgDOWBaGww": {
     "name_with_owner": "ksouth/star-history",
     "first_seen": null
