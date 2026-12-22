@@ -1227,6 +1227,14 @@
     "name_with_owner": "ksouth/gramps-web",
     "first_seen": null
   },
+  "R_kgDOWb3CIQ": {
+    "name_with_owner": "ksouth/cortex-artificial-cognition",
+    "first_seen": null
+  },
+  "R_kgDOWb3RhQ": {
+    "name_with_owner": "ksouth/pretrain-index",
+    "first_seen": null
+  },
   "R_kgDOWBaGww": {
     "name_with_owner": "ksouth/star-history",
     "first_seen": null
@@ -1257,6 +1265,10 @@
   },
   "R_kgDOWBgPAQ": {
     "name_with_owner": "ksouth/deepchem",
+    "first_seen": null
+  },
+  "R_kgDOWbS-_Q": {
+    "name_with_owner": "ksouth/elihei2.github.io",
     "first_seen": null
   },
   "R_kgDOWDjq2Q": {
