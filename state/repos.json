@@ -1271,12 +1271,32 @@
     "name_with_owner": "ksouth/elihei2.github.io",
     "first_seen": null
   },
+  "R_kgDOWcvE0g": {
+    "name_with_owner": "ksouth/claude-code",
+    "first_seen": null
+  },
+  "R_kgDOWcvGVw": {
+    "name_with_owner": "ksouth/claude-cookbooks",
+    "first_seen": null
+  },
+  "R_kgDOWcvJgw": {
+    "name_with_owner": "ksouth/ClaudeForFoundationModels",
+    "first_seen": null
+  },
+  "R_kgDOWcvLvQ": {
+    "name_with_owner": "ksouth/claude-agent-sdk-python",
+    "first_seen": null
+  },
   "R_kgDOWDjq2Q": {
     "name_with_owner": "ksouth/youtube-scout",
     "first_seen": null
   },
   "R_kgDOWDjugg": {
     "name_with_owner": "ksouth/deeptime",
+    "first_seen": null
+  },
+  "R_kgDOWdPitQ": {
+    "name_with_owner": "ksouth/rattle",
     "first_seen": null
   },
   "R_kgDOWDTOLA": {
