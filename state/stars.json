@@ -74,6 +74,11 @@
     "starred_by": "0x61nas",
     "starred_at": "2026-11-20T18:16:17Z"
   },
+  "0x61nas/DavHau/nix-portable": {
+    "first_seen": "2026-12-24",
+    "starred_by": "0x61nas",
+    "starred_at": "2026-12-23T22:13:45Z"
+  },
   "0x61nas/edubart/minicoro": {
     "first_seen": "2026-12-16",
     "starred_by": "0x61nas",
@@ -313,6 +318,11 @@
     "first_seen": "2026-12-16",
     "starred_by": "0xWDG",
     "starred_at": "2026-12-15T05:49:54Z"
+  },
+  "0xWDG/ihou/DiffCode": {
+    "first_seen": "2026-12-24",
+    "starred_by": "0xWDG",
+    "starred_at": "2026-12-23T13:24:04Z"
   },
   "0xWDG/Mx-Iris/swift-device-use": {
     "first_seen": "2026-12-17",
@@ -1499,6 +1509,11 @@
     "starred_by": "aiko-chan-ai",
     "starred_at": "2026-11-20T16:03:14Z"
   },
+  "aiko-chan-ai/nullmoth/1401": {
+    "first_seen": "2026-12-24",
+    "starred_by": "aiko-chan-ai",
+    "starred_at": "2026-12-23T14:20:36Z"
+  },
   "aiko-chan-ai/tiann/iDroid": {
     "first_seen": "2026-12-16",
     "starred_by": "aiko-chan-ai",
@@ -1733,6 +1748,11 @@
     "first_seen": "2026-12-23",
     "starred_by": "allisoneer",
     "starred_at": "2026-12-22T22:33:06Z"
+  },
+  "allisoneer/anomalyco/opentunnel": {
+    "first_seen": "2026-12-24",
+    "starred_by": "allisoneer",
+    "starred_at": "2026-12-23T22:37:45Z"
   },
   "allisoneer/anthropics/rattle": {
     "first_seen": "2026-12-19",
@@ -3409,6 +3429,11 @@
     "starred_by": "arshiaafzal",
     "starred_at": "2026-09-22T12:55:55Z"
   },
+  "arshiaafzal/goombalab/ark": {
+    "first_seen": "2026-12-24",
+    "starred_by": "arshiaafzal",
+    "starred_at": "2026-12-23T11:26:35Z"
+  },
   "arshiaafzal/LIONS-EPFL/LION": {
     "first_seen": "2026-12-12",
     "starred_by": "arshiaafzal",
@@ -3428,6 +3453,11 @@
     "first_seen": "2026-12-12",
     "starred_by": "arshiaafzal",
     "starred_at": "2026-06-02T16:52:46Z"
+  },
+  "arshiaafzal/timurcarstensen/selective-rope": {
+    "first_seen": "2026-12-24",
+    "starred_by": "arshiaafzal",
+    "starred_at": "2026-12-23T11:29:16Z"
   },
   "ArthurSpirling/prodriguezsosa/EmbeddingRegression": {
     "first_seen": "2025-01-15",
@@ -4164,6 +4194,11 @@
     "starred_by": "b1tg",
     "starred_at": "2026-11-10T03:23:53Z"
   },
+  "b1tg/zhen8838/foundry-whisper-apple": {
+    "first_seen": "2026-12-24",
+    "starred_by": "b1tg",
+    "starred_at": "2026-12-23T15:22:33Z"
+  },
   "BaaRai/AgentCyberRange/WebExploitBench": {
     "first_seen": "2026-12-18",
     "starred_by": "BaaRai",
@@ -4224,10 +4259,20 @@
     "starred_by": "BafS",
     "starred_at": "2026-11-20T20:52:46Z"
   },
+  "BafS/huacnlee/nex": {
+    "first_seen": "2026-12-24",
+    "starred_by": "BafS",
+    "starred_at": "2026-12-23T10:56:53Z"
+  },
   "BafS/ruimartins23/xm6-control": {
     "first_seen": "2026-11-09",
     "starred_by": "BafS",
     "starred_at": "2026-11-09T23:14:59Z"
+  },
+  "BafS/SuperNSH/secure-storage": {
+    "first_seen": "2026-12-24",
+    "starred_by": "BafS",
+    "starred_at": "2026-12-23T01:14:14Z"
   },
   "BafS/ytkimirti/jazzbook": {
     "first_seen": "2026-12-16",
@@ -5189,6 +5234,11 @@
     "starred_by": "Blackfrost-AI",
     "starred_at": "2026-12-22T20:49:57Z"
   },
+  "Blackfrost-AI/jacksonjp0311-gif/Cortex": {
+    "first_seen": "2026-12-24",
+    "starred_by": "Blackfrost-AI",
+    "starred_at": "2026-12-23T17:37:41Z"
+  },
   "Blackfrost-AI/JoasASantos/awesome-cybersecurity-MCP": {
     "first_seen": "2026-12-06",
     "starred_by": "Blackfrost-AI",
@@ -5323,6 +5373,11 @@
     "first_seen": "2026-12-14",
     "starred_by": "bozaah",
     "starred_at": "2026-12-14T08:47:57Z"
+  },
+  "bozaah/PycKamil/skyfall": {
+    "first_seen": "2026-12-24",
+    "starred_by": "bozaah",
+    "starred_at": "2026-12-23T12:57:12Z"
   },
   "bracesproul/gastownhall/beads": {
     "first_seen": "2025-12-18",
@@ -6234,6 +6289,11 @@
     "starred_by": "ChetasLua",
     "starred_at": "2026-10-08T15:43:03Z"
   },
+  "ChetasLua/MDX-Tom/gpt-instruct": {
+    "first_seen": "2026-12-24",
+    "starred_by": "ChetasLua",
+    "starred_at": "2026-12-23T14:00:30Z"
+  },
   "ChetasLua/togg53192-cmd/jailbreaks": {
     "first_seen": "2026-11-29",
     "starred_by": "ChetasLua",
@@ -6243,6 +6303,11 @@
     "first_seen": "2026-11-07",
     "starred_by": "ChetasLua",
     "starred_at": "2026-11-07T17:04:33Z"
+  },
+  "ChetasLua/Xieshenhao-god/Shenghao-breaker-v2": {
+    "first_seen": "2026-12-24",
+    "starred_by": "ChetasLua",
+    "starred_at": "2026-12-23T14:00:36Z"
   },
   "ChetasLua/yynxxxxx/Codex-X": {
     "first_seen": "2026-07-23",
@@ -6519,6 +6584,11 @@
     "starred_by": "clux",
     "starred_at": "2025-09-12T19:39:17Z"
   },
+  "clux/MindFlavor/prometheus_wireguard_exporter": {
+    "first_seen": "2026-12-24",
+    "starred_by": "clux",
+    "starred_at": "2026-12-23T21:12:17Z"
+  },
   "clux/zensical/zensical": {
     "first_seen": "2026-12-12",
     "starred_by": "clux",
@@ -6664,6 +6734,11 @@
     "starred_by": "comfuture",
     "starred_at": "2026-11-10T02:32:03Z"
   },
+  "comfuture/jvisualschool/LemmingsR": {
+    "first_seen": "2026-12-24",
+    "starred_by": "comfuture",
+    "starred_at": "2026-12-23T05:50:56Z"
+  },
   "comfuture/karolpiczak/ESC-50": {
     "first_seen": "2026-11-25",
     "starred_by": "comfuture",
@@ -6803,6 +6878,11 @@
     "first_seen": "2024-02-12",
     "starred_by": "corradomonti",
     "starred_at": "2024-02-12T23:43:31Z"
+  },
+  "corradomonti/quanliew28/baremetal.llm": {
+    "first_seen": "2026-12-24",
+    "starred_by": "corradomonti",
+    "starred_at": "2026-12-23T15:50:40Z"
   },
   "corradomonti/rocket/rocket": {
     "first_seen": "2024-02-12",
@@ -7009,6 +7089,11 @@
     "starred_by": "coygeek",
     "starred_at": "2026-12-19T16:11:07Z"
   },
+  "coygeek/kevintngo/handcraft": {
+    "first_seen": "2026-12-24",
+    "starred_by": "coygeek",
+    "starred_at": "2026-12-23T22:31:46Z"
+  },
   "coygeek/kunchenguid/reav": {
     "first_seen": "2026-12-16",
     "starred_by": "coygeek",
@@ -7033,6 +7118,11 @@
     "first_seen": "2026-12-21",
     "starred_by": "coygeek",
     "starred_at": "2026-12-20T08:21:00Z"
+  },
+  "coygeek/maria-korosteleva/GarmentCode": {
+    "first_seen": "2026-12-24",
+    "starred_by": "coygeek",
+    "starred_at": "2026-12-23T22:31:43Z"
   },
   "coygeek/mattpocock/cookout": {
     "first_seen": "2026-11-26",
@@ -7189,6 +7279,11 @@
     "starred_by": "coygeek",
     "starred_at": "2026-12-03T20:21:47Z"
   },
+  "coygeek/Sujalx77/Rustyrar": {
+    "first_seen": "2026-12-24",
+    "starred_by": "coygeek",
+    "starred_at": "2026-12-24T00:28:55Z"
+  },
   "coygeek/sybil-solutions/canvi": {
     "first_seen": "2026-12-12",
     "starred_by": "coygeek",
@@ -7203,6 +7298,11 @@
     "first_seen": "2026-11-21",
     "starred_by": "coygeek",
     "starred_at": "2026-11-21T08:02:30Z"
+  },
+  "coygeek/synvia-corp/Open-Higgsfield": {
+    "first_seen": "2026-12-24",
+    "starred_by": "coygeek",
+    "starred_at": "2026-12-24T00:46:21Z"
   },
   "coygeek/the-shop/mitnc": {
     "first_seen": "2026-12-21",
@@ -7238,6 +7338,11 @@
     "first_seen": "2026-12-16",
     "starred_by": "coygeek",
     "starred_at": "2026-12-15T08:48:10Z"
+  },
+  "coygeek/vibegameengine/mesh-2-hair": {
+    "first_seen": "2026-12-24",
+    "starred_by": "coygeek",
+    "starred_at": "2026-12-23T22:31:35Z"
   },
   "coygeek/vincentkoc/overprint": {
     "first_seen": "2026-12-23",
@@ -7444,6 +7549,11 @@
     "starred_by": "cx9941",
     "starred_at": "2026-02-28T02:58:27Z"
   },
+  "cx9941/cx9941/Pre-DyGAE": {
+    "first_seen": "2026-12-24",
+    "starred_by": "cx9941",
+    "starred_at": "2026-12-23T08:59:18Z"
+  },
   "cx9941/FrontierVideo/FrontierVideo": {
     "first_seen": "2026-12-06",
     "starred_by": "cx9941",
@@ -7538,6 +7648,11 @@
     "first_seen": "2026-12-17",
     "starred_by": "dahlia",
     "starred_at": "2026-12-16T16:26:01Z"
+  },
+  "dahlia/shageman/pubshoal": {
+    "first_seen": "2026-12-24",
+    "starred_by": "dahlia",
+    "starred_at": "2026-12-23T04:02:14Z"
   },
   "dahlia/shuymn/kopje": {
     "first_seen": "2026-11-17",
@@ -7914,6 +8029,11 @@
     "starred_by": "davanstrien",
     "starred_at": "2026-11-05T17:49:59Z"
   },
+  "davanstrien/hitmannoob/cohere-transcribe-ctc-spec": {
+    "first_seen": "2026-12-24",
+    "starred_by": "davanstrien",
+    "starred_at": "2026-12-23T12:20:55Z"
+  },
   "davanstrien/Knowledgator/FlashDeBERTa": {
     "first_seen": "2026-11-27",
     "starred_by": "davanstrien",
@@ -7933,6 +8053,11 @@
     "first_seen": "2026-11-25",
     "starred_by": "davanstrien",
     "starred_at": "2026-11-05T14:22:45Z"
+  },
+  "davanstrien/lightseekorg/tokenspeed": {
+    "first_seen": "2026-12-24",
+    "starred_by": "davanstrien",
+    "starred_at": "2026-12-23T16:37:45Z"
   },
   "davanstrien/michaelsauter/crane": {
     "first_seen": "2026-11-27",
@@ -8544,6 +8669,11 @@
     "starred_by": "DIYgod",
     "starred_at": "2026-12-13T05:16:04Z"
   },
+  "DIYgod/anthropics/crypto-notes": {
+    "first_seen": "2026-12-24",
+    "starred_by": "DIYgod",
+    "starred_at": "2026-12-23T02:32:05Z"
+  },
   "DIYgod/Azzurriii/egron": {
     "first_seen": "2026-12-17",
     "starred_by": "DIYgod",
@@ -8779,6 +8909,11 @@
     "starred_by": "dqbd",
     "starred_at": "2026-07-10T20:26:09Z"
   },
+  "dqbd/semistrict/browsish": {
+    "first_seen": "2026-12-24",
+    "starred_by": "dqbd",
+    "starred_at": "2026-12-23T23:44:29Z"
+  },
   "dqbd/speed-highlight/core": {
     "first_seen": "2026-08-05",
     "starred_by": "dqbd",
@@ -8964,6 +9099,21 @@
     "starred_by": "duongductrong",
     "starred_at": "2026-12-19T15:26:19Z"
   },
+  "duongductrong/xikhar/papercraft": {
+    "first_seen": "2026-12-24",
+    "starred_by": "duongductrong",
+    "starred_at": "2026-12-23T11:37:08Z"
+  },
+  "duongductrong/xikhar/papertrails": {
+    "first_seen": "2026-12-24",
+    "starred_by": "duongductrong",
+    "starred_at": "2026-12-23T11:37:02Z"
+  },
+  "duongductrong/xikhar/pixelcore": {
+    "first_seen": "2026-12-24",
+    "starred_by": "duongductrong",
+    "starred_at": "2026-12-23T11:35:20Z"
+  },
   "duongductrong/yuzeguitarist/Deck": {
     "first_seen": "2026-12-12",
     "starred_by": "duongductrong",
@@ -9098,6 +9248,11 @@
     "first_seen": "2026-12-12",
     "starred_by": "ealmloff",
     "starred_at": "2026-10-12T23:05:48Z"
+  },
+  "echelon/anomalyco/rune": {
+    "first_seen": "2026-12-24",
+    "starred_by": "echelon",
+    "starred_at": "2026-12-23T04:29:11Z"
   },
   "echelon/dnlmlr/cargo-clean-all": {
     "first_seen": "2026-12-16",
@@ -9434,6 +9589,11 @@
     "starred_by": "eliahuhorwitz",
     "starred_at": "2026-11-20T16:49:53Z"
   },
+  "eliahuhorwitz/IsraelBenDavid/StereoGraft": {
+    "first_seen": "2026-12-24",
+    "starred_by": "eliahuhorwitz",
+    "starred_at": "2026-12-23T17:18:40Z"
+  },
   "eliahuhorwitz/pivotlake/pivot": {
     "first_seen": "2026-09-29",
     "starred_by": "eliahuhorwitz",
@@ -9604,6 +9764,11 @@
     "starred_by": "emizzz",
     "starred_at": "2020-10-10T07:37:57Z"
   },
+  "Emp1500/apache/activemq": {
+    "first_seen": "2026-12-24",
+    "starred_by": "Emp1500",
+    "starred_at": "2026-12-23T06:53:35Z"
+  },
   "Emp1500/apache/kafka": {
     "first_seen": "2026-12-07",
     "starred_by": "Emp1500",
@@ -9643,6 +9808,11 @@
     "first_seen": "2026-12-23",
     "starred_by": "Entrpi",
     "starred_at": "2026-12-22T13:01:20Z"
+  },
+  "Entrpi/alesha-pro/llm.asm": {
+    "first_seen": "2026-12-24",
+    "starred_by": "Entrpi",
+    "starred_at": "2026-12-23T03:26:17Z"
   },
   "Entrpi/alesha-pro/weird-silicon": {
     "first_seen": "2026-12-19",
@@ -9969,10 +10139,25 @@
     "starred_by": "erkamyaman",
     "starred_at": "2026-12-10T15:58:04Z"
   },
+  "erkamyaman/AndreaGriffiths11/blood-mcp": {
+    "first_seen": "2026-12-24",
+    "starred_by": "erkamyaman",
+    "starred_at": "2026-12-23T21:50:51Z"
+  },
+  "erkamyaman/anomalyco/blood": {
+    "first_seen": "2026-12-24",
+    "starred_by": "erkamyaman",
+    "starred_at": "2026-12-23T13:49:22Z"
+  },
   "erkamyaman/anonrig/rogue-unit": {
     "first_seen": "2026-12-12",
     "starred_by": "erkamyaman",
     "starred_at": "2026-12-11T21:13:35Z"
+  },
+  "erkamyaman/antfu/inbox": {
+    "first_seen": "2026-12-24",
+    "starred_by": "erkamyaman",
+    "starred_at": "2026-12-23T07:47:19Z"
   },
   "erkamyaman/anthropics/anthropic-sdk-rust": {
     "first_seen": "2026-12-17",
@@ -10094,6 +10279,11 @@
     "starred_by": "erkamyaman",
     "starred_at": "2026-12-20T13:20:58Z"
   },
+  "erkamyaman/mstrYoda/goraphdb": {
+    "first_seen": "2026-12-24",
+    "starred_by": "erkamyaman",
+    "starred_at": "2026-12-23T20:36:12Z"
+  },
   "erkamyaman/oneilltomhq/three-rs": {
     "first_seen": "2026-12-13",
     "starred_by": "erkamyaman",
@@ -10113,6 +10303,11 @@
     "first_seen": "2026-12-13",
     "starred_by": "erkamyaman",
     "starred_at": "2026-12-12T20:15:41Z"
+  },
+  "erkamyaman/poyrazavsever/copy-any-ui": {
+    "first_seen": "2026-12-24",
+    "starred_by": "erkamyaman",
+    "starred_at": "2026-12-23T16:03:33Z"
   },
   "erkamyaman/project-oxreact/jsc-rs": {
     "first_seen": "2026-12-16",
@@ -10588,6 +10783,16 @@
     "first_seen": "2026-10-27",
     "starred_by": "fedebotu",
     "starred_at": "2026-10-27T07:21:44Z"
+  },
+  "fedebotu/omelet-ai/OptiLIR": {
+    "first_seen": "2026-12-24",
+    "starred_by": "fedebotu",
+    "starred_at": "2026-12-23T09:25:42Z"
+  },
+  "fedebotu/omelet-ai/optimization-context-protocol": {
+    "first_seen": "2026-12-24",
+    "starred_by": "fedebotu",
+    "starred_at": "2026-12-23T09:25:51Z"
   },
   "fedebotu/PrefectHQ/prefect": {
     "first_seen": "2026-11-04",
@@ -12084,6 +12289,11 @@
     "starred_by": "hbizi",
     "starred_at": "2026-05-09T04:16:56Z"
   },
+  "hecrj/airstrike/canard": {
+    "first_seen": "2026-12-24",
+    "starred_by": "hecrj",
+    "starred_at": "2026-12-23T07:01:31Z"
+  },
   "hecrj/airstrike/rawr": {
     "first_seen": "2026-12-12",
     "starred_by": "hecrj",
@@ -13479,6 +13689,11 @@
     "starred_by": "itsJai42",
     "starred_at": "2026-10-12T17:06:22Z"
   },
+  "itsJai42/JoeMarsh/Pathofexile2BuildEngine": {
+    "first_seen": "2026-12-24",
+    "starred_by": "itsJai42",
+    "starred_at": "2026-12-23T12:47:35Z"
+  },
   "itsJai42/milind-soni/OpenMausBot": {
     "first_seen": "2026-10-03",
     "starred_by": "itsJai42",
@@ -14073,6 +14288,11 @@
     "first_seen": "2026-12-06",
     "starred_by": "JasonWei05",
     "starred_at": "2026-05-28T23:17:36Z"
+  },
+  "jaumebonet/Graphify-Labs/graphify": {
+    "first_seen": "2026-12-24",
+    "starred_by": "jaumebonet",
+    "starred_at": "2026-12-23T16:18:44Z"
   },
   "jaumebonet/hanjinliu/himena": {
     "first_seen": "2026-05-10",
@@ -14768,6 +14988,11 @@
     "first_seen": "2026-12-12",
     "starred_by": "jkelleyrtp",
     "starred_at": "2026-11-30T17:46:39Z"
+  },
+  "jkelleyrtp/0xtlt/forge": {
+    "first_seen": "2026-12-24",
+    "starred_by": "jkelleyrtp",
+    "starred_at": "2026-12-23T05:59:05Z"
   },
   "jkelleyrtp/anshpay/simbox": {
     "first_seen": "2026-12-12",
@@ -15663,6 +15888,11 @@
     "first_seen": "2026-11-10",
     "starred_by": "Junyoungpark",
     "starred_at": "2026-11-10T02:27:18Z"
+  },
+  "Junyoungpark/LewisOrton/tailremote": {
+    "first_seen": "2026-12-24",
+    "starred_by": "Junyoungpark",
+    "starred_at": "2026-12-23T21:53:39Z"
   },
   "Junyoungpark/loupistai/loupist": {
     "first_seen": "2026-12-22",
@@ -16644,6 +16874,11 @@
     "starred_by": "kimdn",
     "starred_at": "2026-11-24T04:48:29Z"
   },
+  "kimdn/DivergenceLabs/promera2": {
+    "first_seen": "2026-12-24",
+    "starred_by": "kimdn",
+    "starred_at": "2026-12-23T22:33:06Z"
+  },
   "kimdn/ginkgobioworks/gdpa4_bispecifics_developability": {
     "first_seen": "2026-12-16",
     "starred_by": "kimdn",
@@ -17404,6 +17639,11 @@
     "starred_by": "kocaemre",
     "starred_at": "2026-12-07T10:41:30Z"
   },
+  "kocaemre/xikhar/papercraft": {
+    "first_seen": "2026-12-24",
+    "starred_by": "kocaemre",
+    "starred_at": "2026-12-23T16:08:20Z"
+  },
   "kokoISnoTarget/denoland/rusty_v8": {
     "first_seen": "2026-12-12",
     "starred_by": "kokoISnoTarget",
@@ -17583,6 +17823,11 @@
     "first_seen": "2026-11-09",
     "starred_by": "kshitijk4poor",
     "starred_at": "2026-11-09T23:09:01Z"
+  },
+  "KSroido/ajayyy/SponsorBlock": {
+    "first_seen": "2026-12-24",
+    "starred_by": "KSroido",
+    "starred_at": "2026-12-23T16:21:24Z"
   },
   "KSroido/CodebuffAI/freebuff": {
     "first_seen": "2026-12-21",
@@ -19704,6 +19949,11 @@
     "starred_by": "manncodes",
     "starred_at": "2026-10-17T18:49:13Z"
   },
+  "manncodes/thinking-machines-lab/alignment-evals": {
+    "first_seen": "2026-12-24",
+    "starred_by": "manncodes",
+    "starred_at": "2026-12-24T01:24:22Z"
+  },
   "manncodes/VincentHancoder/RAP": {
     "first_seen": "2026-12-22",
     "starred_by": "manncodes",
@@ -19843,6 +20093,16 @@
     "first_seen": "2012-07-06",
     "starred_by": "marcoscoffier",
     "starred_at": "2012-07-06T03:22:40Z"
+  },
+  "maria-rcks/anomalyco/blood": {
+    "first_seen": "2026-12-24",
+    "starred_by": "maria-rcks",
+    "starred_at": "2026-12-23T07:53:59Z"
+  },
+  "maria-rcks/ExtraBinoss/awesome-blood": {
+    "first_seen": "2026-12-24",
+    "starred_by": "maria-rcks",
+    "starred_at": "2026-12-23T13:44:37Z"
   },
   "maria-rcks/Infrawrench/schist": {
     "first_seen": "2026-12-03",
@@ -20488,6 +20748,11 @@
     "first_seen": "2026-12-06",
     "starred_by": "mdsumner",
     "starred_at": "2026-12-05T08:57:31Z"
+  },
+  "mdsumner/mdsumner/tasfirewx": {
+    "first_seen": "2026-12-24",
+    "starred_by": "mdsumner",
+    "starred_at": "2026-12-23T18:15:35Z"
   },
   "mdsumner/mdsumner/trend.t2m": {
     "first_seen": "2026-12-06",
@@ -21274,6 +21539,11 @@
     "starred_by": "mlodic",
     "starred_at": "2026-12-07T13:56:29Z"
   },
+  "mlodic/openai/jillclimb": {
+    "first_seen": "2026-12-24",
+    "starred_by": "mlodic",
+    "starred_at": "2026-12-23T16:20:38Z"
+  },
   "mlodic/ParityLock/VoidBox": {
     "first_seen": "2026-12-08",
     "starred_by": "mlodic",
@@ -21868,6 +22138,11 @@
     "first_seen": "2026-12-22",
     "starred_by": "mrxiaozhuox",
     "starred_at": "2026-12-21T03:39:56Z"
+  },
+  "mrxiaozhuox/vitali87/croft": {
+    "first_seen": "2026-12-24",
+    "starred_by": "mrxiaozhuox",
+    "starred_at": "2026-12-23T12:02:55Z"
   },
   "mrxiaozhuox/walidboulanouar/freefall": {
     "first_seen": "2026-12-19",
@@ -22829,6 +23104,11 @@
     "starred_by": "nfcampos",
     "starred_at": "2026-05-10T19:30:19Z"
   },
+  "nfcampos/benthecarman/spellbreaker": {
+    "first_seen": "2026-12-24",
+    "starred_by": "nfcampos",
+    "starred_at": "2026-12-23T04:22:15Z"
+  },
   "nfcampos/ghostty-org/ghostling": {
     "first_seen": "2026-04-07",
     "starred_by": "nfcampos",
@@ -23764,6 +24044,11 @@
     "starred_by": "Panniantong",
     "starred_at": "2026-10-13T09:05:09Z"
   },
+  "ParthJadhav/doop-design/doop": {
+    "first_seen": "2026-12-24",
+    "starred_by": "ParthJadhav",
+    "starred_at": "2026-12-23T07:21:13Z"
+  },
   "ParthJadhav/EvanBacon/serve-sim": {
     "first_seen": "2026-11-25",
     "starred_by": "ParthJadhav",
@@ -24553,6 +24838,11 @@
     "first_seen": "2026-11-25",
     "starred_by": "popmechanic",
     "starred_at": "2026-11-24T22:09:47Z"
+  },
+  "popmechanic/anomalyco/blood": {
+    "first_seen": "2026-12-24",
+    "starred_by": "popmechanic",
+    "starred_at": "2026-12-23T04:36:22Z"
   },
   "popmechanic/cjpais/Handy": {
     "first_seen": "2026-10-11",
@@ -26094,6 +26384,11 @@
     "starred_by": "rohanarun",
     "starred_at": "2026-11-23T20:36:54Z"
   },
+  "rohanarun/rohanarun/superpowers-osworld-verification": {
+    "first_seen": "2026-12-24",
+    "starred_by": "rohanarun",
+    "starred_at": "2026-12-23T14:25:58Z"
+  },
   "rohanarun/rohanarun/tauceti-bsd-formalization-plan": {
     "first_seen": "2026-12-03",
     "starred_by": "rohanarun",
@@ -26603,6 +26898,11 @@
     "first_seen": "2024-10-03",
     "starred_by": "S-Lykles",
     "starred_at": "2024-10-03T16:02:14Z"
+  },
+  "saariuslystoned/anthropics/crypto-notes": {
+    "first_seen": "2026-12-24",
+    "starred_by": "saariuslystoned",
+    "starred_at": "2026-12-23T04:47:09Z"
   },
   "saariuslystoned/derekross/omamobile": {
     "first_seen": "2026-12-03",
@@ -27589,6 +27889,11 @@
     "starred_by": "shannonsands",
     "starred_at": "2026-12-14T06:16:09Z"
   },
+  "shannonsands/anthropics/crypto-notes": {
+    "first_seen": "2026-12-24",
+    "starred_by": "shannonsands",
+    "starred_at": "2026-12-23T04:10:45Z"
+  },
   "shannonsands/arnab-api/goals": {
     "first_seen": "2026-11-20",
     "starred_by": "shannonsands",
@@ -27904,10 +28209,20 @@
     "starred_by": "SharkEzz",
     "starred_at": "2026-12-21T18:58:35Z"
   },
+  "SharkEzz/Panchovix/nvidia-asic-quality": {
+    "first_seen": "2026-12-24",
+    "starred_by": "SharkEzz",
+    "starred_at": "2026-12-23T04:33:43Z"
+  },
   "SharkEzz/Panchovix/nvidia-linux-vbios-vix-loader": {
     "first_seen": "2026-12-08",
     "starred_by": "SharkEzz",
     "starred_at": "2026-12-07T05:31:29Z"
+  },
+  "SharkEzz/Panchovix/nvidia-vbios-vix-editor": {
+    "first_seen": "2026-12-24",
+    "starred_by": "SharkEzz",
+    "starred_at": "2026-12-23T04:30:39Z"
   },
   "SharkEzz/pithings/unkernel": {
     "first_seen": "2026-11-30",
@@ -28799,6 +29114,11 @@
     "starred_by": "Sudhendra",
     "starred_at": "2026-12-10T06:41:02Z"
   },
+  "Sudhendra/PrimeIntellect-ai/prime-agent": {
+    "first_seen": "2026-12-24",
+    "starred_by": "Sudhendra",
+    "starred_at": "2026-12-23T01:52:40Z"
+  },
   "Sudhendra/Sudhendra/infer-climb": {
     "first_seen": "2026-12-22",
     "starred_by": "Sudhendra",
@@ -28908,6 +29228,11 @@
     "first_seen": "2026-09-27",
     "starred_by": "sususu98",
     "starred_at": "2026-09-27T01:26:37Z"
+  },
+  "sususu98/GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
+    "first_seen": "2026-12-24",
+    "starred_by": "sususu98",
+    "starred_at": "2026-12-23T03:37:45Z"
   },
   "sususu98/QuantumNous/new-api": {
     "first_seen": "2026-09-21",
@@ -29394,6 +29719,11 @@
     "starred_by": "tandpfun",
     "starred_at": "2025-09-13T20:37:09Z"
   },
+  "Tarquinen/anomalyco/blood": {
+    "first_seen": "2026-12-24",
+    "starred_by": "Tarquinen",
+    "starred_at": "2026-12-23T02:17:20Z"
+  },
   "Tarquinen/anomalyco/hex": {
     "first_seen": "2026-11-12",
     "starred_by": "Tarquinen",
@@ -29408,6 +29738,11 @@
     "first_seen": "2026-12-12",
     "starred_by": "Tarquinen",
     "starred_at": "2026-12-11T06:18:41Z"
+  },
+  "Tarquinen/Artemis-Development-Group/slice": {
+    "first_seen": "2026-12-24",
+    "starred_by": "Tarquinen",
+    "starred_at": "2026-12-23T21:09:55Z"
   },
   "Tarquinen/levtechs/superjam": {
     "first_seen": "2026-12-20",
@@ -29634,6 +29969,11 @@
     "starred_by": "telegraphic",
     "starred_at": "2026-01-08T01:54:22Z"
   },
+  "telegraphic/NaoiseL/bliss-broadened-signals": {
+    "first_seen": "2026-12-24",
+    "starred_by": "telegraphic",
+    "starred_at": "2026-12-23T23:50:36Z"
+  },
   "telegraphic/NEOAdvancedTechnology/MinimalDPDKExamples": {
     "first_seen": "2025-06-08",
     "starred_by": "telegraphic",
@@ -29653,6 +29993,11 @@
     "first_seen": "2025-01-06",
     "starred_by": "telegraphic",
     "starred_at": "2025-01-06T03:07:31Z"
+  },
+  "telegraphic/zachtheyek/Aetherscan": {
+    "first_seen": "2026-12-24",
+    "starred_by": "telegraphic",
+    "starred_at": "2026-12-23T23:50:45Z"
   },
   "temporaer/ha-parcel-integrations/ha-dhl": {
     "first_seen": "2026-09-27",
@@ -29768,6 +30113,11 @@
     "first_seen": "2026-04-06",
     "starred_by": "th0rOdinson",
     "starred_at": "2026-04-06T16:41:34Z"
+  },
+  "thdxr/anomalyco/blood": {
+    "first_seen": "2026-12-24",
+    "starred_by": "thdxr",
+    "starred_at": "2026-12-23T20:04:23Z"
   },
   "thdxr/anomalyco/models.dev": {
     "first_seen": "2025-07-31",
@@ -30884,6 +31234,11 @@
     "starred_by": "victorm-lc",
     "starred_at": "2026-11-25T19:32:04Z"
   },
+  "vimtor/anomalyco/blood": {
+    "first_seen": "2026-12-24",
+    "starred_by": "vimtor",
+    "starred_at": "2026-12-23T20:35:52Z"
+  },
   "vimtor/anomalyco/hex": {
     "first_seen": "2026-11-29",
     "starred_by": "vimtor",
@@ -31038,6 +31393,11 @@
     "first_seen": "2026-12-19",
     "starred_by": "vincentkoc",
     "starred_at": "2026-12-18T16:28:45Z"
+  },
+  "vincentkoc/vincentkoc/blood-anything": {
+    "first_seen": "2026-12-24",
+    "starred_by": "vincentkoc",
+    "starred_at": "2026-12-23T10:22:49Z"
   },
   "vincentkoc/vincentkoc/overprint": {
     "first_seen": "2026-12-23",
@@ -31509,6 +31869,11 @@
     "starred_by": "Wanli-Lee",
     "starred_at": "2026-12-15T09:21:08Z"
   },
+  "Wanli-Lee/OrangeRangeAngeNge/Demo2Skill": {
+    "first_seen": "2026-12-24",
+    "starred_by": "Wanli-Lee",
+    "starred_at": "2026-12-23T14:47:49Z"
+  },
   "Wanli-Lee/pingdotgg/t3code": {
     "first_seen": "2026-12-08",
     "starred_by": "Wanli-Lee",
@@ -31548,6 +31913,11 @@
     "first_seen": "2026-12-08",
     "starred_by": "Wanli-Lee",
     "starred_at": "2026-12-07T12:07:44Z"
+  },
+  "Wanli-Lee/theseus-labs-rsi/deliverbench": {
+    "first_seen": "2026-12-24",
+    "starred_by": "Wanli-Lee",
+    "starred_at": "2026-12-23T11:41:24Z"
   },
   "Wanli-Lee/walidboulanouar/freefall": {
     "first_seen": "2026-12-16",
@@ -31763,6 +32133,11 @@
     "first_seen": "2026-12-12",
     "starred_by": "wheregmis",
     "starred_at": "2026-12-05T18:14:45Z"
+  },
+  "wheregmis/AashishTangnami/magar-bhasa-sikha": {
+    "first_seen": "2026-12-24",
+    "starred_by": "wheregmis",
+    "starred_at": "2026-12-23T17:49:38Z"
   },
   "wheregmis/anomalyco/blood": {
     "first_seen": "2026-12-13",
@@ -32268,6 +32643,11 @@
     "first_seen": "2026-12-16",
     "starred_by": "XiaoBinGan",
     "starred_at": "2026-12-15T06:15:44Z"
+  },
+  "XiaoBinGan/NVIDIA/NOCA": {
+    "first_seen": "2026-12-24",
+    "starred_by": "XiaoBinGan",
+    "starred_at": "2026-12-23T11:19:34Z"
   },
   "XiaoBinGan/tangency-labs/solidcraft": {
     "first_seen": "2026-12-12",
@@ -32814,6 +33194,11 @@
     "starred_by": "yehui-tang",
     "starred_at": "2026-11-21T05:52:12Z"
   },
+  "yehui-tang/dream-num/openworkspace": {
+    "first_seen": "2026-12-24",
+    "starred_by": "yehui-tang",
+    "starred_at": "2026-12-23T12:26:01Z"
+  },
   "yehui-tang/lemomo-ai/lemo-opuscar": {
     "first_seen": "2026-12-12",
     "starred_by": "yehui-tang",
@@ -32914,6 +33299,11 @@
     "starred_by": "yifanzhang-pro",
     "starred_at": "2026-12-18T19:50:00Z"
   },
+  "yifanzhang-pro/formal-math-library/quantum-topology": {
+    "first_seen": "2026-12-24",
+    "starred_by": "yifanzhang-pro",
+    "starred_at": "2026-12-24T00:30:26Z"
+  },
   "yifanzhang-pro/FrontierCS/FrontierCS-2": {
     "first_seen": "2026-11-26",
     "starred_by": "yifanzhang-pro",
@@ -32928,6 +33318,11 @@
     "first_seen": "2026-12-06",
     "starred_by": "yifanzhang-pro",
     "starred_at": "2026-12-05T19:32:18Z"
+  },
+  "yifanzhang-pro/Jellyfish042/uncheatable_eval": {
+    "first_seen": "2026-12-24",
+    "starred_by": "yifanzhang-pro",
+    "starred_at": "2026-12-23T01:41:25Z"
   },
   "yifanzhang-pro/leezhuuuuu/Skydive-Research": {
     "first_seen": "2026-12-17",
@@ -32999,6 +33394,11 @@
     "starred_by": "Yoosseph",
     "starred_at": "2026-10-18T22:39:00Z"
   },
+  "Yoosseph/Yoosseph/electricity-advisor": {
+    "first_seen": "2026-12-24",
+    "starred_by": "Yoosseph",
+    "starred_at": "2026-12-23T22:16:29Z"
+  },
   "Yoosseph/Yoosseph/nvidia-model-rankings": {
     "first_seen": "2026-10-25",
     "starred_by": "Yoosseph",
@@ -33018,6 +33418,11 @@
     "first_seen": "2026-12-12",
     "starred_by": "yzhangcs",
     "starred_at": "2026-11-09T09:12:48Z"
+  },
+  "yzhangcs/DAGroup-PKU/ResearchBoost-Agent": {
+    "first_seen": "2026-12-24",
+    "starred_by": "yzhangcs",
+    "starred_at": "2026-12-23T09:36:33Z"
   },
   "yzhangcs/davidgonmar/depth-memory": {
     "first_seen": "2026-12-12",
